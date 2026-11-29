@@ -45,7 +45,7 @@ class ParamsTests(unittest.TestCase):
         self.assertEqual(p["max_duration"], 1440)
         self.assertEqual(p["type"], 1)
         self.assertEqual(p["currency"], "PLN")
-        self.assertEqual(p["include_airlines"], "STAR_ALLIANCE,ONEWORLD,EK,EY")
+        self.assertEqual(p["include_airlines"], "EK,EY,QR")
         self.assertNotIn("exclude_airlines", p)
 
 
@@ -62,15 +62,15 @@ class DryRunTests(unittest.TestCase):
 
         self.assertEqual(len(latest["results"]), 3)
         opts = latest["results"][0]["options"]
-        self.assertEqual([o["price"] for o in opts], [8120, 9870, 10450])  # cheapest first
-        self.assertEqual(opts[0]["baggage_flag"], "extra")          # flydubai
-        self.assertEqual(opts[1]["baggage_flag"], "fare-dependent")  # Etihad
-        self.assertEqual(opts[2]["baggage_flag"], "included")       # Qatar
-        self.assertEqual(opts[0]["price_per_person"], 2707)
-        self.assertEqual(opts[0]["destination"], "DMK")
+        # cheapest first; the 8120 flydubai option is dropped by only_carriers (EK/EY/QR)
+        self.assertEqual([o["price"] for o in opts], [9870, 10450])
+        self.assertEqual(latest["results"][0]["excluded_options"], 1)
+        self.assertEqual(opts[0]["baggage_flag"], "fare-dependent")  # Etihad
+        self.assertEqual(opts[1]["baggage_flag"], "included")       # Qatar
+        self.assertEqual(opts[0]["price_per_person"], 3290)
         self.assertEqual(len(history["entries"]), 3)
-        self.assertEqual(history["entries"][0]["min_price_by_origin"], {"BER": 8120, "PRG": 9870, "WAW": 10450})
-        self.assertEqual(index["routes"][0]["latest_min_price"], 8120)
+        self.assertEqual(history["entries"][0]["min_price_by_origin"], {"PRG": 9870, "WAW": 10450})
+        self.assertEqual(index["routes"][0]["latest_min_price"], 9870)
 
 
 class LongTripTests(unittest.TestCase):
@@ -105,3 +105,40 @@ class NoResultsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CarrierFilterTests(unittest.TestCase):
+    ROUTE = {"only_carriers": ["Emirates", "Etihad", "Qatar Airways", "EK", "EY", "QR"],
+             "exclude_carriers": ["Condor", "Iberia", "DE", "IB", "I2"]}
+
+    @staticmethod
+    def opt(*legs):
+        return {"airlines": list(dict.fromkeys(l[0] for l in legs)),
+                "legs": [{"airline": a, "flight_number": n, "operated_by": op} for a, n, op in legs]}
+
+    def test_allowed_airlines_pass(self):
+        o = self.opt(("Qatar Airways", "QR 80", None), ("Qatar Airways", "QR 830", None))
+        self.assertIsNone(fp.carrier_filter_reason(o, self.ROUTE))
+        o = self.opt(("Etihad", "EY 2", None), ("Emirates", "EK 1", None))
+        self.assertIsNone(fp.carrier_filter_reason(o, self.ROUTE))
+
+    def test_condor_codeshare_with_etihad_is_dropped(self):
+        o = self.opt(("Condor", "DE 2552", None), ("Etihad", "EY 404", None))
+        self.assertIn("Condor", fp.carrier_filter_reason(o, self.ROUTE))
+
+    def test_other_operator_is_dropped(self):
+        o = self.opt(("Qatar Airways", "QR 80", "Operated by Iberia"), ("Qatar Airways", "QR 830", None))
+        self.assertIsNotNone(fp.carrier_filter_reason(o, self.ROUTE))
+
+    def test_blocklist_alone_matches_names_and_codes(self):
+        route = {"exclude_carriers": ["Condor", "Iberia", "DE", "IB", "I2"]}
+        self.assertIsNotNone(fp.carrier_filter_reason(self.opt(("Iberia Express", "I2 3800", None)), route))
+        self.assertIsNotNone(fp.carrier_filter_reason(self.opt(("Lufthansa", "IB 7001", None)), route))
+        self.assertIsNone(fp.carrier_filter_reason(self.opt(("Lufthansa", "LH 772", None)), route))
+
+    def test_scraper_options_use_airline_names(self):
+        self.assertIsNone(fp.carrier_filter_reason({"airlines": ["Emirates"], "legs": [{"from": "WAW"}]}, self.ROUTE))
+        self.assertIsNotNone(fp.carrier_filter_reason({"airlines": ["Condor", "Etihad"], "legs": []}, self.ROUTE))
+
+    def test_empty_rules_allow_everything(self):
+        self.assertIsNone(fp.carrier_filter_reason(self.opt(("Condor", "DE 1", None)), {}))

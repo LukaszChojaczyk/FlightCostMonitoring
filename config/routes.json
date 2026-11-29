@@ -24,15 +24,19 @@
       "max_duration_minutes": 1440,
       "long_trip_minutes": 960,
       "max_duration_note": "Search allows up to 24 h per direction; options over long_trip_minutes (16 h) get long_trip=true and a duration_label. A 16 h cap hid every Qatar option (return via Doha is 17h40).",
-      "include_airlines": ["STAR_ALLIANCE", "ONEWORLD", "EK", "EY"],
+      "include_airlines": ["EK", "EY", "QR"],
+      "only_carriers": ["Emirates", "Etihad", "Qatar Airways", "EK", "EY", "QR"],
+      "only_carriers_note": "Allowlist, applied after the search by the fetcher, the scraper and the dashboard: every flight in an itinerary must be marketed and operated by one of these (names match airline text, two-letter codes match flight numbers). Google's include_airlines filter alone still lets codeshares through, such as a Condor flight sold with Etihad. Leave empty to allow any airline.",
       "scraper": {
         "enabled": true,
-        "airlines": ["STAR_ALLIANCE", "ONEWORLD", "EK", "EY"],
+        "airlines": ["EK", "EY", "QR"],
         "destination": "BKK",
         "outbound_flex_days": 2,
-        "note": "Free second source. Checks outbound_date +/- outbound_flex_days (17-21 Jan) x every return date x every origin, about 60 requests a day, same premium airlines as the API search (Qatar is in oneworld)."
+        "note": "Free second source. Checks outbound_date +/- outbound_flex_days (17-21 Jan) x every return date x every origin, about 60 requests a day, same airlines as the API search (Emirates, Etihad, Qatar Airways)."
       },
-      "include_airlines_note": "Premium carriers only: Star Alliance (LOT, Lufthansa, Turkish, Thai, Swiss, Austrian, Singapore...), oneworld (Qatar, Finnair, BA, Cathay, Oman Air...), Emirates and Etihad. Google Flights then shows only itineraries flown by these airlines.",
+      "exclude_carriers": ["Condor", "Iberia", "DE", "IB", "I2"],
+      "exclude_carriers_note": "Blocklist on top of only_carriers: itineraries with any flight marketed or operated by these carriers are dropped by the fetcher, the scraper and the dashboard. Names match airline / operated-by text (Iberia also covers Iberia Express and Iberia Regional); two-letter IATA codes match flight numbers (DE Condor, IB Iberia, I2 Iberia Express). Edit this list to change it.",
+      "include_airlines_note": "Emirates, Etihad and Qatar Airways only (Lukasz, 2026-11-29). Condor and Iberia are also on exclude_carriers as a second guard.",
       "checked_bags_needed": 3,
       "return_details_top_n": 3
     }

@@ -147,12 +147,51 @@
     return `https://www.google.com/travel/flights?hl=en&curr=PLN&q=${encodeURIComponent(q)}`;
   }
 
+  /* Carrier rules from config/routes.json (mirrors carrier_filter_reason in scripts/fetch_prices.py),
+     so older snapshots are filtered too, not only checks made after the rules changed. */
+  function carrierRules() {
+    const cfg = (config?.routes || []).find((r) => r.id === bundle.id) || bundle.latest?.route || {};
+    const split = (list) => {
+      const items = (list || []).map((x) => String(x).trim()).filter(Boolean);
+      const isCode = (x) => x.length === 2 && /^[a-z0-9]{2}$/i.test(x);
+      return { names: items.filter((x) => !isCode(x)).map((x) => x.toLowerCase()), codes: new Set(items.filter(isCode).map((x) => x.toUpperCase())) };
+    };
+    return { only: split(cfg.only_carriers), exclude: split(cfg.exclude_carriers) };
+  }
+  function legCode(l) {
+    const n = String(l.flight_number || "").trim().toUpperCase();
+    return n.includes(" ") ? n.split(" ")[0] : n.slice(0, 2);
+  }
+  function carrierAllowed(o, rules) {
+    const has = (names, t) => names.some((n) => String(t || "").toLowerCase().includes(n));
+    const legs = o.legs || [];
+    const detailed = legs.some((l) => "airline" in l);
+    const { only, exclude } = rules;
+    if (only.names.length || only.codes.size) {
+      if (detailed) {
+        for (const l of legs) {
+          if (!(has(only.names, l.airline) || only.codes.has(legCode(l)))) return false;
+          if (l.operated_by && !has(only.names, l.operated_by)) return false;
+        }
+      } else if ((o.airlines || []).some((a) => !has(only.names, a))) return false;
+    }
+    if (exclude.names.length || exclude.codes.size) {
+      const texts = [...(o.airlines || []), ...(o.extensions || [])];
+      for (const l of legs) texts.push(l.airline, l.operated_by, ...(l.also_sold_by || []), ...(l.extensions || []));
+      if (texts.some((t) => has(exclude.names, t))) return false;
+      if (legs.some((l) => exclude.codes.has(legCode(l)))) return false;
+    }
+    return true;
+  }
+
   function buildOptions(b) {
     const pax = paxCount();
     const info = routeInfo();
+    const rules = carrierRules();
     const out = [];
     for (const r of b.latest?.results || []) {
       for (const o of r.options || []) {
+        if (!carrierAllowed(o, rules)) continue;
         const urlGroup = (r.google_flights_urls || []).find((g) => (g.origins || []).includes(o.origin)) || (r.google_flights_urls || [])[0];
         out.push({
           source: "api",
@@ -177,7 +216,7 @@
           bag: o.baggage_flag || "unknown",
           longTrip: typeof o.long_trip === "boolean" ? o.long_trip : null,
           durationLabel: o.duration_label || null,
-          ret: o.return_leg || null,
+          ret: o.return_leg && carrierAllowed(o.return_leg, rules) ? o.return_leg : null,
           url: urlGroup?.url || gfSearchUrl(o.origin, o.destination, r.outbound_date || info.outbound_date, r.return_date),
           exactLink: !!urlGroup,
         });
@@ -185,7 +224,7 @@
     }
     for (const r of b.scraped?.results || []) {
       for (const o of r.options || []) {
-        if (!o.price) continue;
+        if (!o.price || !carrierAllowed(o, rules)) continue;
         out.push({
           source: "scraper",
           fetchedAt: b.scraped.fetched_at,
@@ -651,7 +690,8 @@
 
   function renderInfo() {
     const r = routeInfo();
-    const scr = (config?.routes || []).find((x) => x.id === bundle.id)?.scraper;
+    const cfgRoute = (config?.routes || []).find((x) => x.id === bundle.id) || r;
+    const scr = cfgRoute.scraper;
     const settings = config?.settings || {};
     const month = new Date().toISOString().slice(0, 7);
     const used = usage?.[month];
@@ -662,7 +702,9 @@
       ["To", (r.destinations || []).join(", ")],
       ["Passengers", r.passenger_note || `${paxCount()}`],
       ["Limits", [r.max_stops != null ? `max ${r.max_stops} stop${r.max_stops === 1 ? "" : "s"}` : "", r.max_duration_minutes ? `max ${Math.round(r.max_duration_minutes / 60)} h per direction` : "", r.travel_class || ""].filter(Boolean).join(" · ")],
-      ["Airlines", r.include_airlines_note || (r.include_airlines || []).join(", ") || "Any"],
+      ["Airlines", cfgRoute.include_airlines_note || (cfgRoute.include_airlines || []).join(", ") || "Any"],
+      (cfgRoute.only_carriers || []).length ? ["Only", cfgRoute.only_carriers.filter((x) => String(x).length > 2).join(", ")] : null,
+      (cfgRoute.exclude_carriers || []).length ? ["Never", cfgRoute.exclude_carriers.filter((x) => String(x).length > 2).join(", ")] : null,
       scr?.enabled ? ["Scraper", `${(scr.airlines || []).join(", ")} to ${scr.destination || (r.destinations || [])[0]}`] : null,
       used != null ? ["API quota", `${used} searches used this month${settings.monthly_search_budget ? ` of ${settings.monthly_search_budget}` : ""}`] : null,
     ].filter(Boolean);
