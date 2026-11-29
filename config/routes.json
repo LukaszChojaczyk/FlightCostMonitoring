@@ -24,15 +24,15 @@
       "max_duration_minutes": 1440,
       "long_trip_minutes": 960,
       "max_duration_note": "Search allows up to 24 h per direction; options over long_trip_minutes (16 h) get long_trip=true and a duration_label. A 16 h cap hid every Qatar option (return via Doha is 17h40).",
-      "include_airlines": ["EK", "EY", "QR"],
+      "include_airlines": ["ONEWORLD", "EK", "EY"],
       "only_carriers": ["Emirates", "Etihad", "Qatar Airways", "EK", "EY", "QR"],
       "only_carriers_note": "Allowlist, applied after the search by the fetcher, the scraper and the dashboard: every flight in an itinerary must be marketed and operated by one of these (names match airline text, two-letter codes match flight numbers). Google's include_airlines filter alone still lets codeshares through, such as a Condor flight sold with Etihad. Leave empty to allow any airline.",
       "scraper": {
         "enabled": true,
-        "airlines": ["EK", "EY", "QR"],
+        "airlines": ["ONEWORLD", "EK", "EY"],
         "destination": "BKK",
         "outbound_flex_days": 2,
-        "note": "Free second source. Checks outbound_date +/- outbound_flex_days (17-21 Jan) x every return date x every origin, about 60 requests a day, same airlines as the API search (Emirates, Etihad, Qatar Airways)."
+        "note": "Free second source. Checks outbound_date +/- outbound_flex_days (17-21 Jan) x every return date x every origin, about 60 requests a day, Google-side filter is oneworld + EK + EY because a plain EK,EY,QR list returned nothing from Google (run 2026-11-29); only_carriers then keeps Emirates, Etihad and Qatar Airways only."
       },
       "exclude_carriers": ["Condor", "Iberia", "DE", "IB", "I2"],
       "exclude_carriers_note": "Blocklist on top of only_carriers: itineraries with any flight marketed or operated by these carriers are dropped by the fetcher, the scraper and the dashboard. Names match airline / operated-by text (Iberia also covers Iberia Express and Iberia Regional); two-letter IATA codes match flight numbers (DE Condor, IB Iberia, I2 Iberia Express). Edit this list to change it.",

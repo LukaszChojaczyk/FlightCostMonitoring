@@ -45,7 +45,7 @@ class ParamsTests(unittest.TestCase):
         self.assertEqual(p["max_duration"], 1440)
         self.assertEqual(p["type"], 1)
         self.assertEqual(p["currency"], "PLN")
-        self.assertEqual(p["include_airlines"], "EK,EY,QR")
+        self.assertEqual(p["include_airlines"], "ONEWORLD,EK,EY")
         self.assertNotIn("exclude_airlines", p)
 
 
