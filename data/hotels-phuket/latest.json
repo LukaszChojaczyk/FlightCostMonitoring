@@ -1,6 +1,6 @@
 {
   "source": "xotelo (Tripadvisor rates)",
-  "fetched_at": "2026-11-28T16:36:48+00:00",
+  "fetched_at": "2026-11-29T16:42:14+00:00",
   "currency": "EUR",
   "pln_rate": 4.4673,
   "pln_rate_source": "NBP table 231/A/NBP/2026 of 2026-11-27",
@@ -20,8 +20,8 @@
       "tripadvisor_name": "Katathani Phuket Beach Resort",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g7847985-d540134-Reviews-Katathani_Phuket_Beach_Resort-Kata_Noi_Beach_Karon_Phuket.html",
       "rating": 4.4,
-      "reviews": 6817,
-      "popularity_rank": 164,
+      "reviews": 6818,
+      "popularity_rank": 165,
       "typical_price_range": null
     },
     {
@@ -53,8 +53,8 @@
       "tripadvisor_name": "InterContinental Phuket Resort by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1379324-d16711842-Reviews-InterContinental_Phuket_Resort_by_IHG-Kamala_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 2846,
-      "popularity_rank": 42,
+      "reviews": 2848,
+      "popularity_rank": 43,
       "typical_price_range": null
     },
     {
@@ -75,7 +75,7 @@
       "tripadvisor_name": "Pullman Phuket Arcadia Naithon Beach",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g2315813-d3217202-Reviews-Pullman_Phuket_Arcadia_Naithon_Beach-Sakhu_Thalang_District_Phuket.html",
       "rating": 4.6,
-      "reviews": 4671,
+      "reviews": 4674,
       "popularity_rank": 56,
       "typical_price_range": null
     },
@@ -86,7 +86,7 @@
       "tripadvisor_name": "Le Méridien Phuket Beach Resort",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1215780-d302525-Reviews-Le_Meridien_Phuket_Beach_Resort-Karon_Phuket.html",
       "rating": 4.4,
-      "reviews": 4737,
+      "reviews": 4736,
       "popularity_rank": 175,
       "typical_price_range": null
     },
@@ -109,7 +109,7 @@
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d305178-Reviews-Amari_Phuket-Patong_Kathu_Phuket.html",
       "rating": 4.7,
       "reviews": 11055,
-      "popularity_rank": 162,
+      "popularity_rank": 163,
       "typical_price_range": null
     },
     {
@@ -119,7 +119,7 @@
       "tripadvisor_name": "La Flora Resort Patong",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d1098621-Reviews-La_Flora_Resort_Patong-Patong_Kathu_Phuket.html",
       "rating": 4.5,
-      "reviews": 1261,
+      "reviews": 1262,
       "popularity_rank": 50,
       "typical_price_range": null
     },
@@ -130,8 +130,8 @@
       "tripadvisor_name": "Kalima Resort & Spa Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d2542406-Reviews-Kalima_Resort_Spa_Phuket-Patong_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 1584,
-      "popularity_rank": 23,
+      "reviews": 1585,
+      "popularity_rank": 22,
       "typical_price_range": null
     },
     {
@@ -141,7 +141,7 @@
       "tripadvisor_name": "Hotel Indigo Phuket Patong by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d14076704-Reviews-Hotel_Indigo_Phuket_Patong_by_IHG-Patong_Kathu_Phuket.html",
       "rating": 4.9,
-      "reviews": 2053,
+      "reviews": 2056,
       "popularity_rank": 7,
       "typical_price_range": null
     }
@@ -175,14 +175,9 @@
           "rate": 290.0
         },
         {
-          "code": "Vio",
-          "name": "Vio.com",
-          "rate": 291.0
-        },
-        {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 339.0
+          "rate": 340.0
         },
         {
           "code": "BookingCom",
@@ -249,14 +244,14 @@
       "nights": 8,
       "rates": [
         {
-          "code": "Vio",
-          "name": "Vio.com",
-          "rate": 289.0
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 290.0
         },
         {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 339.0
+          "rate": 340.0
         },
         {
           "code": "BookingCom",
@@ -269,10 +264,10 @@
           "rate": 342.0
         }
       ],
-      "min_rate": 289.0,
-      "min_site": "Vio.com",
-      "total": 2312,
-      "total_pln": 10328,
+      "min_rate": 290.0,
+      "min_site": "Agoda.com",
+      "total": 2320,
+      "total_pln": 10364,
       "error": null
     },
     {
@@ -325,7 +320,7 @@
         {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 339.0
+          "rate": 340.0
         },
         {
           "code": "BookingCom",
@@ -343,10 +338,10 @@
           "rate": 342.0
         }
       ],
-      "min_rate": 339.0,
+      "min_rate": 340.0,
       "min_site": "Hyatt.com",
-      "total": 3051,
-      "total_pln": 13630,
+      "total": 3060,
+      "total_pln": 13670,
       "error": null
     },
     {
@@ -463,7 +458,7 @@
         {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 339.0
+          "rate": 340.0
         },
         {
           "code": "BookingCom",
@@ -535,14 +530,9 @@
           "rate": 290.0
         },
         {
-          "code": "Vio",
-          "name": "Vio.com",
-          "rate": 291.0
-        },
-        {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 339.0
+          "rate": 340.0
         },
         {
           "code": "BookingCom",
@@ -734,7 +724,7 @@
         {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 339.0
+          "rate": 340.0
         },
         {
           "code": "BookingCom",
@@ -787,6 +777,11 @@
       "nights": 7,
       "rates": [
         {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 1045.0
+        },
+        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 1202.0
@@ -797,10 +792,10 @@
           "rate": 1211.0
         }
       ],
-      "min_rate": 1202.0,
-      "min_site": "Agoda.com",
-      "total": 8414,
-      "total_pln": 37588,
+      "min_rate": 1045.0,
+      "min_site": "Vio.com",
+      "total": 7315,
+      "total_pln": 32678,
       "error": null
     },
     {
@@ -814,7 +809,7 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 409.0
+          "rate": 410.0
         },
         {
           "code": "Agoda",
@@ -824,7 +819,7 @@
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 453.0
+          "rate": 454.0
         },
         {
           "code": "CtripTA",
@@ -832,10 +827,10 @@
           "rate": 454.0
         }
       ],
-      "min_rate": 409.0,
+      "min_rate": 410.0,
       "min_site": "Pullman",
-      "total": 2863,
-      "total_pln": 12790,
+      "total": 2870,
+      "total_pln": 12821,
       "error": null
     },
     {
@@ -869,7 +864,7 @@
         {
           "code": "Accor",
           "name": "Movenpick",
-          "rate": 1093.0
+          "rate": 1095.0
         },
         {
           "code": "Agoda",
@@ -882,10 +877,10 @@
           "rate": 1211.0
         }
       ],
-      "min_rate": 1093.0,
+      "min_rate": 1095.0,
       "min_site": "Movenpick",
-      "total": 8744,
-      "total_pln": 39062,
+      "total": 8760,
+      "total_pln": 39134,
       "error": null
     },
     {
@@ -899,12 +894,12 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 406.0
+          "rate": 407.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 406.0
+          "rate": 407.0
         },
         {
           "code": "BookingCom",
@@ -914,13 +909,13 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 450.0
+          "rate": 451.0
         }
       ],
-      "min_rate": 406.0,
+      "min_rate": 407.0,
       "min_site": "Pullman",
-      "total": 3248,
-      "total_pln": 14510,
+      "total": 3256,
+      "total_pln": 14546,
       "error": null
     },
     {
@@ -954,7 +949,7 @@
         {
           "code": "Accor",
           "name": "Movenpick",
-          "rate": 1093.0
+          "rate": 1095.0
         },
         {
           "code": "Agoda",
@@ -967,10 +962,10 @@
           "rate": 1211.0
         }
       ],
-      "min_rate": 1093.0,
+      "min_rate": 1095.0,
       "min_site": "Movenpick",
-      "total": 9837,
-      "total_pln": 43945,
+      "total": 9855,
+      "total_pln": 44025,
       "error": null
     },
     {
@@ -982,14 +977,14 @@
       "nights": 9,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 403.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 404.0
+        },
+        {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 405.0
         },
         {
           "code": "BookingCom",
@@ -1002,10 +997,10 @@
           "rate": 447.0
         }
       ],
-      "min_rate": 403.0,
-      "min_site": "Pullman",
-      "total": 3627,
-      "total_pln": 16203,
+      "min_rate": 404.0,
+      "min_site": "Agoda.com",
+      "total": 3636,
+      "total_pln": 16243,
       "error": null
     },
     {
@@ -1019,13 +1014,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 356.0
+          "rate": 367.0
         }
       ],
-      "min_rate": 356.0,
+      "min_rate": 367.0,
       "min_site": "Agoda.com",
-      "total": 3204,
-      "total_pln": 14313,
+      "total": 3303,
+      "total_pln": 14755,
       "error": null
     },
     {
@@ -1062,14 +1057,14 @@
       "nights": 6,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 410.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 410.0
+        },
+        {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 411.0
         },
         {
           "code": "BookingCom",
@@ -1078,7 +1073,7 @@
         }
       ],
       "min_rate": 410.0,
-      "min_site": "Pullman",
+      "min_site": "Agoda.com",
       "total": 2460,
       "total_pln": 10990,
       "error": null
@@ -1090,17 +1085,11 @@
       "chk_in": "2027-01-24",
       "chk_out": "2027-01-30",
       "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 360.0
-        }
-      ],
-      "min_rate": 360.0,
-      "min_site": "Agoda.com",
-      "total": 2160,
-      "total_pln": 9649,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
       "error": null
     },
     {
@@ -1137,14 +1126,14 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 387.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 387.0
+        },
+        {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 388.0
         },
         {
           "code": "BookingCom",
@@ -1154,11 +1143,11 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 430.0
+          "rate": 429.0
         }
       ],
       "min_rate": 387.0,
-      "min_site": "Pullman",
+      "min_site": "Agoda.com",
       "total": 2709,
       "total_pln": 12102,
       "error": null
@@ -1174,13 +1163,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 359.0
+          "rate": 368.0
         }
       ],
-      "min_rate": 359.0,
+      "min_rate": 368.0,
       "min_site": "Agoda.com",
-      "total": 2513,
-      "total_pln": 11226,
+      "total": 2576,
+      "total_pln": 11508,
       "error": null
     },
     {
@@ -1194,7 +1183,7 @@
         {
           "code": "Accor",
           "name": "Movenpick",
-          "rate": 1093.0
+          "rate": 1095.0
         },
         {
           "code": "Agoda",
@@ -1207,10 +1196,10 @@
           "rate": 1211.0
         }
       ],
-      "min_rate": 1093.0,
+      "min_rate": 1095.0,
       "min_site": "Movenpick",
-      "total": 8744,
-      "total_pln": 39062,
+      "total": 8760,
+      "total_pln": 39134,
       "error": null
     },
     {
@@ -1224,7 +1213,7 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 386.0
+          "rate": 387.0
         },
         {
           "code": "Agoda",
@@ -1235,12 +1224,17 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 428.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 429.0
         }
       ],
-      "min_rate": 386.0,
+      "min_rate": 387.0,
       "min_site": "Pullman",
-      "total": 3088,
-      "total_pln": 13795,
+      "total": 3096,
+      "total_pln": 13831,
       "error": null
     },
     {
@@ -1254,13 +1248,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 354.0
+          "rate": 366.0
         }
       ],
-      "min_rate": 354.0,
+      "min_rate": 366.0,
       "min_site": "Agoda.com",
-      "total": 2832,
-      "total_pln": 12651,
+      "total": 2928,
+      "total_pln": 13080,
       "error": null
     },
     {
@@ -1299,7 +1293,7 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 411.0
+          "rate": 412.0
         },
         {
           "code": "Agoda",
@@ -1317,10 +1311,10 @@
           "rate": 456.0
         }
       ],
-      "min_rate": 411.0,
+      "min_rate": 412.0,
       "min_site": "Pullman",
-      "total": 2055,
-      "total_pln": 9180,
+      "total": 2060,
+      "total_pln": 9203,
       "error": null
     },
     {
@@ -1373,23 +1367,23 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 410.0
+          "rate": 411.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 410.0
+          "rate": 411.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 454.0
+          "rate": 455.0
         }
       ],
-      "min_rate": 410.0,
+      "min_rate": 411.0,
       "min_site": "Pullman",
-      "total": 2460,
-      "total_pln": 10990,
+      "total": 2466,
+      "total_pln": 11016,
       "error": null
     },
     {
@@ -1399,17 +1393,11 @@
       "chk_in": "2027-01-25",
       "chk_out": "2027-01-31",
       "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 356.0
-        }
-      ],
-      "min_rate": 356.0,
-      "min_site": "Agoda.com",
-      "total": 2136,
-      "total_pln": 9542,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
       "error": null
     },
     {
@@ -1446,14 +1434,14 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 387.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 387.0
+        },
+        {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 388.0
         },
         {
           "code": "BookingCom",
@@ -1467,7 +1455,7 @@
         }
       ],
       "min_rate": 387.0,
-      "min_site": "Pullman",
+      "min_site": "Agoda.com",
       "total": 2709,
       "total_pln": 12102,
       "error": null
@@ -1483,13 +1471,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 354.0
+          "rate": 365.0
         }
       ],
-      "min_rate": 354.0,
+      "min_rate": 365.0,
       "min_site": "Agoda.com",
-      "total": 2478,
-      "total_pln": 11070,
+      "total": 2555,
+      "total_pln": 11414,
       "error": null
     },
     {
@@ -1501,13 +1489,13 @@
       "nights": 7,
       "rates": [
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
+          "code": "Agoda",
+          "name": "Agoda.com",
           "rate": 462.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
+          "code": "BookingCom",
+          "name": "Booking.com",
           "rate": 462.0
         },
         {
@@ -1517,7 +1505,7 @@
         }
       ],
       "min_rate": 462.0,
-      "min_site": "Booking.com",
+      "min_site": "Agoda.com",
       "total": 3234,
       "total_pln": 14447,
       "error": null
@@ -1536,6 +1524,11 @@
           "rate": 363.0
         },
         {
+          "code": "Vio",
+          "name": "Vio.com",
+          "rate": 364.0
+        },
+        {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 440.0
@@ -1548,7 +1541,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         }
       ],
       "min_rate": 363.0,
@@ -1631,14 +1624,14 @@
           "rate": 440.0
         },
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 441.0
-        },
-        {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1037.0
         }
       ],
       "min_rate": 363.0,
@@ -1659,11 +1652,6 @@
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 220.0
-        },
-        {
-          "code": "Vio",
-          "name": "Vio.com",
-          "rate": 223.0
         },
         {
           "code": "BookingCom",
@@ -1728,7 +1716,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         }
       ],
       "min_rate": 363.0,
@@ -1746,20 +1734,20 @@
       "nights": 9,
       "rates": [
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 219.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 220.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 250.0
         }
       ],
-      "min_rate": 219.0,
-      "min_site": "Booking.com",
-      "total": 1971,
-      "total_pln": 8805,
+      "min_rate": 220.0,
+      "min_site": "Agoda.com",
+      "total": 1980,
+      "total_pln": 8845,
       "error": null
     },
     {
@@ -1818,7 +1806,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         }
       ],
       "min_rate": 363.0,
@@ -1903,7 +1891,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         },
         {
           "code": "CtripTA",
@@ -1959,6 +1947,11 @@
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 474.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1207.0
         }
       ],
       "min_rate": 474.0,
@@ -1988,7 +1981,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         }
       ],
       "min_rate": 363.0,
@@ -2078,7 +2071,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         }
       ],
       "min_rate": 363.0,
@@ -2168,7 +2161,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         }
       ],
       "min_rate": 363.0,
@@ -2258,7 +2251,7 @@
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 442.0
+          "rate": 443.0
         }
       ],
       "min_rate": 363.0,
@@ -2303,28 +2296,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 639.0
+          "rate": 638.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 774.0
+          "rate": 775.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 780.0
+          "rate": 779.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 781.0
+          "rate": 780.0
         }
       ],
-      "min_rate": 639.0,
+      "min_rate": 638.0,
       "min_site": "Agoda.com",
-      "total": 4473,
-      "total_pln": 19982,
+      "total": 4466,
+      "total_pln": 19951,
       "error": null
     },
     {
@@ -2348,7 +2341,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 487.0
+          "rate": 488.0
         }
       ],
       "min_rate": 468.0,
@@ -2373,7 +2366,7 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 269.0
+          "rate": 270.0
         },
         {
           "code": "BookingCom",
@@ -2403,28 +2396,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 638.0
+          "rate": 637.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 773.0
+          "rate": 774.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 779.0
+          "rate": 778.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 780.0
+          "rate": 779.0
         }
       ],
-      "min_rate": 638.0,
+      "min_rate": 637.0,
       "min_site": "Agoda.com",
-      "total": 5104,
-      "total_pln": 22801,
+      "total": 5096,
+      "total_pln": 22765,
       "error": null
     },
     {
@@ -2448,7 +2441,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 486.0
+          "rate": 488.0
         }
       ],
       "min_rate": 467.0,
@@ -2473,12 +2466,17 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 268.0
+          "rate": 269.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 270.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 271.0
         }
       ],
       "min_rate": 215.0,
@@ -2498,28 +2496,23 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 634.0
+          "rate": 633.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 768.0
+          "rate": 769.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 774.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 775.0
+          "rate": 773.0
         }
       ],
-      "min_rate": 634.0,
+      "min_rate": 633.0,
       "min_site": "Agoda.com",
-      "total": 5706,
-      "total_pln": 25490,
+      "total": 5697,
+      "total_pln": 25450,
       "error": null
     },
     {
@@ -2543,7 +2536,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 491.0
+          "rate": 492.0
         }
       ],
       "min_rate": 472.0,
@@ -2574,6 +2567,11 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 270.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 270.0
         }
       ],
       "min_rate": 215.0,
@@ -2593,28 +2591,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 639.0
+          "rate": 638.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 774.0
+          "rate": 775.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 780.0
+          "rate": 779.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 781.0
+          "rate": 780.0
         }
       ],
-      "min_rate": 639.0,
+      "min_rate": 638.0,
       "min_site": "Agoda.com",
-      "total": 3834,
-      "total_pln": 17128,
+      "total": 3828,
+      "total_pln": 17101,
       "error": null
     },
     {
@@ -2638,7 +2636,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 485.0
+          "rate": 486.0
         }
       ],
       "min_rate": 466.0,
@@ -2663,7 +2661,7 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 269.0
+          "rate": 270.0
         },
         {
           "code": "BookingCom",
@@ -2693,28 +2691,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 638.0
+          "rate": 637.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 773.0
+          "rate": 774.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 779.0
+          "rate": 778.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 780.0
+          "rate": 779.0
         }
       ],
-      "min_rate": 638.0,
+      "min_rate": 637.0,
       "min_site": "Agoda.com",
-      "total": 4466,
-      "total_pln": 19951,
+      "total": 4459,
+      "total_pln": 19920,
       "error": null
     },
     {
@@ -2738,7 +2736,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 485.0
+          "rate": 486.0
         }
       ],
       "min_rate": 466.0,
@@ -2763,7 +2761,7 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 268.0
+          "rate": 269.0
         },
         {
           "code": "BookingCom",
@@ -2793,28 +2791,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 633.0
+          "rate": 632.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 767.0
+          "rate": 768.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 773.0
+          "rate": 772.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 774.0
+          "rate": 773.0
         }
       ],
-      "min_rate": 633.0,
+      "min_rate": 632.0,
       "min_site": "Agoda.com",
-      "total": 5064,
-      "total_pln": 22622,
+      "total": 5056,
+      "total_pln": 22587,
       "error": null
     },
     {
@@ -2838,7 +2836,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 490.0
+          "rate": 491.0
         }
       ],
       "min_rate": 471.0,
@@ -2863,12 +2861,17 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 267.0
+          "rate": 268.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 269.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 270.0
         }
       ],
       "min_rate": 215.0,
@@ -2888,28 +2891,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 649.0
+          "rate": 648.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 786.0
+          "rate": 787.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 792.0
+          "rate": 791.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 793.0
+          "rate": 792.0
         }
       ],
-      "min_rate": 649.0,
+      "min_rate": 648.0,
       "min_site": "Agoda.com",
-      "total": 3245,
-      "total_pln": 14496,
+      "total": 3240,
+      "total_pln": 14474,
       "error": null
     },
     {
@@ -2933,7 +2936,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 483.0
+          "rate": 484.0
         }
       ],
       "min_rate": 463.0,
@@ -2958,7 +2961,7 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 269.0
+          "rate": 270.0
         },
         {
           "code": "BookingCom",
@@ -2993,17 +2996,17 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 783.0
+          "rate": 784.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 789.0
+          "rate": 788.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 790.0
+          "rate": 789.0
         }
       ],
       "min_rate": 646.0,
@@ -3033,7 +3036,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 483.0
+          "rate": 484.0
         }
       ],
       "min_rate": 463.0,
@@ -3058,7 +3061,7 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 268.0
+          "rate": 269.0
         },
         {
           "code": "BookingCom",
@@ -3088,28 +3091,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 640.0
+          "rate": 639.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 775.0
+          "rate": 776.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 781.0
+          "rate": 780.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 782.0
+          "rate": 781.0
         }
       ],
-      "min_rate": 640.0,
+      "min_rate": 639.0,
       "min_site": "Agoda.com",
-      "total": 4480,
-      "total_pln": 20014,
+      "total": 4473,
+      "total_pln": 19982,
       "error": null
     },
     {
@@ -3133,7 +3136,7 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 489.0
+          "rate": 490.0
         }
       ],
       "min_rate": 470.0,
@@ -3158,7 +3161,7 @@
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 267.0
+          "rate": 268.0
         },
         {
           "code": "BookingCom",
