@@ -103,7 +103,11 @@ get a challenge or a 403. It is therefore not fetched; each hotel has a Stayforl
 ## Adding or changing a route
 
 Add an object to `routes` in `config/routes.json` with a new `id`. Limit airlines with `include_airlines` (2-letter IATA codes and/or `STAR_ALLIANCE`,
-`SKYTEAM`, `ONEWORLD`) or `exclude_airlines`; Google Flights allows one or the other. Set `"enabled": false`
+`SKYTEAM`, `ONEWORLD`) or `exclude_airlines`; Google Flights allows one or the other. Google still lets
+codeshares through, so two lists are applied after the search by the fetcher, the scraper and the dashboard:
+`only_carriers` (every flight must be marketed and operated by one of these) and `exclude_carriers` (drop any
+itinerary that touches one of these). Entries are airline names (matched case-insensitively against airline and
+"operated by" text) or two-letter IATA codes (matched against flight numbers). Leave a list empty to turn it off. Set `"enabled": false`
 to pause a route without deleting its history. Each return date costs one search per run,
 so check the budget: runs per day x airport groups x return dates x 31 should stay under the monthly quota.
 

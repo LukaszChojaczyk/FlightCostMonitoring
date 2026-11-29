@@ -21,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from fetch_prices import (  # noqa: E402
-    BAGGAGE_PATH, CONFIG_PATH, DATA_DIR, MAX_HISTORY_ENTRIES, baggage_for, label_long_trip, load_json, save_json,
+    BAGGAGE_PATH, CONFIG_PATH, DATA_DIR, MAX_HISTORY_ENTRIES, baggage_for, carrier_filter_reason, label_long_trip, load_json, save_json,
     worst_baggage,
 )
 
@@ -82,7 +82,7 @@ def scrape_route(ff, route: dict, settings: dict, bag_table: dict, now_iso: str,
     results = []
     first = True
     for od, rd in [(od, rd) for od in outbound_dates(route) for rd in route["return_dates"]]:
-        options, errors = [], []
+        options, errors, excluded = [], [], 0
         for origin in sc.get("origins") or route["origins"]:
             if not first:
                 time.sleep(pause)
@@ -113,15 +113,21 @@ def scrape_route(ff, route: dict, settings: dict, bag_table: dict, now_iso: str,
             for f in found or []:
                 if f.price:
                     o = normalize(f, pax, bag_table)
+                    if carrier_filter_reason(o, route):
+                        excluded += 1
+                        continue
                     # flying time only (layovers unknown here), so this label can miss some long trips
                     label_long_trip(o, route.get("long_trip_minutes"), "flying_minutes")
                     options.append(o)
         options.sort(key=lambda o: o["price"])
-        results.append({"outbound_date": od, "return_date": rd, "errors": errors, "options": options})
+        results.append({"outbound_date": od, "return_date": rd, "errors": errors,
+                        "excluded_options": excluded, "options": options})
     return {
         "source": "google-flights-scrape",
         "fetched_at": now_iso,
         "airlines_filter": sc.get("airlines"),
+        "only_carriers": route.get("only_carriers") or [],
+        "exclude_carriers": route.get("exclude_carriers") or [],
         "outbound_dates": outbound_dates(route),
         "destination": dest,
         "price_note": "Round-trip totals for all passengers as shown on Google Flights, outbound flights only.",

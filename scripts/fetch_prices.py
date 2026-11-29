@@ -156,6 +156,9 @@ def normalize_option(opt: dict, pax: int, bag_table: dict) -> dict:
                 "duration_minutes": f.get("duration"),
                 "airplane": f.get("airplane"),
                 "overnight": bool(f.get("overnight")),
+                "operated_by": f.get("plane_and_crew_by"),
+                "also_sold_by": f.get("ticket_also_sold_by") or [],
+                "extensions": f.get("extensions") or [],
             }
             for f in flights
         ],
@@ -168,6 +171,81 @@ def normalize_option(opt: dict, pax: int, bag_table: dict) -> dict:
         "baggage_flag": worst_baggage(baggage),
         "extensions": opt.get("extensions", []),
     }
+
+
+def excluded_carrier(option: dict, exclude: list[str] | None) -> str | None:
+    """Return the first entry of `exclude` that this option touches, else None.
+
+    An entry of two letters/digits (e.g. "DE", "IB") is an IATA code and is matched
+    against each leg's flight number. A longer entry (e.g. "Condor", "Iberia") is a
+    name and is matched, case-insensitively, against the airline of every leg, the
+    "operated by" carrier, airlines that also sell the ticket, and leg notes. So a
+    codeshare marketed or operated by an excluded carrier is caught either way.
+    """
+    if not exclude:
+        return None
+    texts = list(option.get("airlines") or []) + list(option.get("extensions") or [])
+    codes = set()
+    for leg in option.get("legs") or []:
+        texts += [leg.get("airline") or "", leg.get("operated_by") or ""]
+        texts += list(leg.get("also_sold_by") or []) + list(leg.get("extensions") or [])
+        num = (leg.get("flight_number") or "").strip().upper()
+        if num:
+            codes.add(num.split()[0] if " " in num else num[:2])
+    texts = [t.lower() for t in texts if isinstance(t, str) and t]
+    for entry in exclude:
+        e = entry.strip()
+        if len(e) == 2 and e.isalnum():
+            if e.upper() in codes:
+                return entry
+        elif e and any(e.lower() in t for t in texts):
+            return entry
+    return None
+
+
+def disallowed_carrier(option: dict, allowed: list[str] | None) -> str | None:
+    """With an allowlist, return the first carrier on this option that is not on it, else None.
+
+    Every leg must be flown by an allowed airline (name match, or a two-letter IATA code
+    matching the flight number), and its "operated by" carrier, when Google shows one,
+    must be allowed too. Options without per-leg data (the scraper) are checked by their
+    airline names. Google's own include_airlines filter lets codeshares through, so this
+    catches e.g. a Condor flight sold together with Etihad.
+    """
+    if not allowed:
+        return None
+    names = [a.strip().lower() for a in allowed if a.strip() and not (len(a.strip()) == 2 and a.strip().isalnum())]
+    codes = {a.strip().upper() for a in allowed if len(a.strip()) == 2 and a.strip().isalnum()}
+
+    def name_ok(text: str) -> bool:
+        t = text.lower()
+        return any(n in t for n in names)
+
+    legs = option.get("legs") or []
+    if legs and any("airline" in l for l in legs):
+        for leg in legs:
+            num = (leg.get("flight_number") or "").strip().upper()
+            code = num.split()[0] if " " in num else num[:2]
+            airline = leg.get("airline") or ""
+            if not (name_ok(airline) or (code and code in codes)):
+                return airline or num or "?"
+            op = leg.get("operated_by")
+            if op and not name_ok(op):
+                return op
+        return None
+    for airline in option.get("airlines") or []:
+        if not name_ok(airline):
+            return airline
+    return None
+
+
+def carrier_filter_reason(option: dict, route: dict) -> str | None:
+    """Why this option is hidden by the route's carrier rules (only_carriers, exclude_carriers), or None."""
+    bad = disallowed_carrier(option, route.get("only_carriers"))
+    if bad:
+        return f"not allowed: {bad}"
+    bad = excluded_carrier(option, route.get("exclude_carriers"))
+    return f"excluded: {bad}" if bad else None
 
 
 def label_long_trip(option: dict, threshold: int | None, minutes_key: str = "total_duration_minutes") -> None:
@@ -264,12 +342,17 @@ def fetch_route(client: SerpApiClient, route: dict, settings: dict, bag_table: d
                 urls.append({"origins": group, "url": url})
             insights = insights or resp.get("price_insights")
         raw.sort(key=lambda o: o.get("price") or 10**12)
-        options = []
+        options, kept_raw, excluded = [], [], 0
         for o in raw:
             n = normalize_option(o, pax, bag_table)
+            if carrier_filter_reason(n, route):
+                excluded += 1
+                continue
             n["google_best"] = o["_best"]
             n["return_leg"] = None
             options.append(n)
+            kept_raw.append(o)
+        raw = kept_raw
         raw_by_date.append((rd, raw, options))
         results.append({
             "return_date": rd,
@@ -278,6 +361,7 @@ def fetch_route(client: SerpApiClient, route: dict, settings: dict, bag_table: d
             "origin_groups_without_results": empty,
             "google_flights_urls": urls,
             "price_insights": insights,
+            "excluded_options": excluded,
             "options": options,
         })
 
@@ -297,8 +381,9 @@ def fetch_route(client: SerpApiClient, route: dict, settings: dict, bag_table: d
             continue
         used_extra += 1
         legs = sorted(collect_options(resp), key=lambda o: o.get("price") or 10**12)
-        if legs:
-            back = normalize_option(legs[0], pax, bag_table)
+        backs = [b for b in (normalize_option(l, pax, bag_table) for l in legs) if not carrier_filter_reason(b, route)]
+        if backs:
+            back = backs[0]
             no["return_leg"] = back
             all_bags = no["baggage"] + [b for b in back["baggage"] if b["airline"] not in no["airlines"]]
             no["baggage"] = all_bags
@@ -314,6 +399,8 @@ def fetch_route(client: SerpApiClient, route: dict, settings: dict, bag_table: d
         "fetched_at": now_iso,
         "passengers_total": pax,
         "price_note": "Prices are round-trip totals for all passengers, as shown by Google Flights.",
+        "only_carriers": route.get("only_carriers") or [],
+        "exclude_carriers": route.get("exclude_carriers") or [],
         "results": results,
     }
     return snapshot, used_extra
