@@ -1,6 +1,6 @@
 {
   "source": "google-flights-scrape",
-  "fetched_at": "2026-11-30T23:50:23+00:00",
+  "fetched_at": "2026-12-02T08:22:32+00:00",
   "airlines_filter": [
     "ONEWORLD",
     "EK",
@@ -34,12 +34,14 @@
     {
       "outbound_date": "2027-01-17",
       "return_date": "2027-02-03",
-      "errors": [],
-      "excluded_options": 3,
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'"
+      ],
+      "excluded_options": 2,
       "options": [
         {
-          "price": 14034,
-          "price_per_person": 4678,
+          "price": 13741,
+          "price_per_person": 4580,
           "origin": "PRG",
           "destination": "BKK",
           "departure_time": "2027-01-17 14:25",
@@ -82,8 +84,8 @@
           "duration_label": null
         },
         {
-          "price": 15661,
-          "price_per_person": 5220,
+          "price": 14419,
+          "price_per_person": 4806,
           "origin": "PRG",
           "destination": "BKK",
           "departure_time": "2027-01-17 14:25",
@@ -126,8 +128,52 @@
           "duration_label": null
         },
         {
-          "price": 19489,
-          "price_per_person": 6496,
+          "price": 14454,
+          "price_per_person": 4818,
+          "origin": "PRG",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 14:25",
+          "arrival_time": "2027-01-18 18:50",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DOH",
+              "departure_time": "2027-01-17 14:25",
+              "arrival_time": "2027-01-17 22:05",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 08:35",
+              "arrival_time": "2027-01-18 18:50",
+              "duration_minutes": 375,
+              "airplane": "Airbus A350"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 19433,
+          "price_per_person": 6478,
           "origin": "PRG",
           "destination": "BKK",
           "departure_time": "2027-01-17 10:20",
@@ -178,238 +224,8 @@
       "excluded_options": 3,
       "options": [
         {
-          "price": 13564,
-          "price_per_person": 4521,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-17 14:25",
-          "arrival_time": "2027-01-18 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-17 14:25",
-              "arrival_time": "2027-01-17 22:05",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 09:10",
-              "arrival_time": "2027-01-18 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14034,
-          "price_per_person": 4678,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-17 14:25",
-          "arrival_time": "2027-01-18 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-17 14:25",
-              "arrival_time": "2027-01-17 22:05",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 08:35",
-              "arrival_time": "2027-01-18 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 18111,
-          "price_per_person": 6037,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-17 10:20",
-          "arrival_time": "2027-01-18 06:35",
-          "flying_minutes": 730,
-          "stops": 1,
-          "via": [
-            "AUH"
-          ],
-          "airlines": [
-            "Etihad"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "AUH",
-              "departure_time": "2027-01-17 10:20",
-              "arrival_time": "2027-01-17 19:15",
-              "duration_minutes": 355,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "AUH",
-              "to": "BKK",
-              "departure_time": "2027-01-17 21:20",
-              "arrival_time": "2027-01-18 06:35",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Etihad",
-              "status": "fare-dependent",
-              "note": "Economy Basic may exclude a checked bag on some routes."
-            }
-          ],
-          "baggage_flag": "fare-dependent",
-          "long_trip": false,
-          "duration_label": null
-        }
-      ]
-    },
-    {
-      "outbound_date": "2027-01-17",
-      "return_date": "2027-02-05",
-      "errors": [
-        "WRO: TypeError: 'NoneType' object is not subscriptable"
-      ],
-      "excluded_options": 7,
-      "options": [
-        {
-          "price": 13448,
-          "price_per_person": 4483,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-17 14:25",
-          "arrival_time": "2027-01-18 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-17 14:25",
-              "arrival_time": "2027-01-17 22:05",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 09:10",
-              "arrival_time": "2027-01-18 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 13918,
-          "price_per_person": 4639,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-17 14:25",
-          "arrival_time": "2027-01-18 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-17 14:25",
-              "arrival_time": "2027-01-17 22:05",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 08:35",
-              "arrival_time": "2027-01-18 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14224,
-          "price_per_person": 4741,
+          "price": 14055,
+          "price_per_person": 4685,
           "origin": "WAW",
           "destination": "BKK",
           "departure_time": "2027-01-17 14:40",
@@ -452,8 +268,52 @@
           "duration_label": null
         },
         {
-          "price": 15695,
-          "price_per_person": 5232,
+          "price": 14981,
+          "price_per_person": 4994,
+          "origin": "WAW",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 13:40",
+          "arrival_time": "2027-01-18 18:40",
+          "flying_minutes": 710,
+          "stops": 1,
+          "via": [
+            "DXB"
+          ],
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DXB",
+              "departure_time": "2027-01-17 13:40",
+              "arrival_time": "2027-01-17 22:20",
+              "duration_minutes": 340,
+              "airplane": "Boeing 777"
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-18 09:30",
+              "arrival_time": "2027-01-18 18:40",
+              "duration_minutes": 370,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 15180,
+          "price_per_person": 5060,
           "origin": "WAW",
           "destination": "BKK",
           "departure_time": "2027-01-17 14:40",
@@ -496,8 +356,8 @@
           "duration_label": null
         },
         {
-          "price": 16837,
-          "price_per_person": 5612,
+          "price": 15915,
+          "price_per_person": 5305,
           "origin": "WAW",
           "destination": "BKK",
           "departure_time": "2027-01-17 14:40",
@@ -538,64 +398,34 @@
           "baggage_flag": "included",
           "long_trip": false,
           "duration_label": null
-        },
-        {
-          "price": 18283,
-          "price_per_person": 6094,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-17 10:20",
-          "arrival_time": "2027-01-18 06:35",
-          "flying_minutes": 730,
-          "stops": 1,
-          "via": [
-            "AUH"
-          ],
-          "airlines": [
-            "Etihad"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "AUH",
-              "departure_time": "2027-01-17 10:20",
-              "arrival_time": "2027-01-17 19:15",
-              "duration_minutes": 355,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "AUH",
-              "to": "BKK",
-              "departure_time": "2027-01-17 21:20",
-              "arrival_time": "2027-01-18 06:35",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Etihad",
-              "status": "fare-dependent",
-              "note": "Economy Basic may exclude a checked bag on some routes."
-            }
-          ],
-          "baggage_flag": "fare-dependent",
-          "long_trip": false,
-          "duration_label": null
         }
       ]
+    },
+    {
+      "outbound_date": "2027-01-17",
+      "return_date": "2027-02-05",
+      "errors": [],
+      "excluded_options": 0,
+      "options": []
     },
     {
       "outbound_date": "2027-01-18",
       "return_date": "2027-02-03",
       "errors": [
-        "WRO: TypeError: 'NoneType' object is not subscriptable"
+        "WRO: AttributeError: 'NoneType' object has no attribute 'text'"
       ],
-      "excluded_options": 4,
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-18",
+      "return_date": "2027-02-04",
+      "errors": [],
+      "excluded_options": 3,
       "options": [
         {
-          "price": 10700,
-          "price_per_person": 3567,
+          "price": 10413,
+          "price_per_person": 3471,
           "origin": "BER",
           "destination": "BKK",
           "departure_time": "2027-01-18 15:15",
@@ -638,96 +468,8 @@
           "duration_label": null
         },
         {
-          "price": 11364,
-          "price_per_person": 3788,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 14:45",
-          "arrival_time": "2027-01-19 18:05",
-          "flying_minutes": 725,
-          "stops": 1,
-          "via": [
-            "DXB"
-          ],
-          "airlines": [
-            "Emirates"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DXB",
-              "departure_time": "2027-01-18 14:45",
-              "arrival_time": "2027-01-18 23:40",
-              "duration_minutes": 355,
-              "airplane": "Airbus A380"
-            },
-            {
-              "from": "DXB",
-              "to": "BKK",
-              "departure_time": "2027-01-19 08:55",
-              "arrival_time": "2027-01-19 18:05",
-              "duration_minutes": 370,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Emirates",
-              "status": "included",
-              "note": "Economy fares include checked baggage (20-30 kg by fare)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11611,
-          "price_per_person": 3870,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 15:15",
-          "arrival_time": "2027-01-19 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-18 15:15",
-              "arrival_time": "2027-01-18 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-19 09:10",
-              "arrival_time": "2027-01-19 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12093,
-          "price_per_person": 4031,
+          "price": 11839,
+          "price_per_person": 3946,
           "origin": "BER",
           "destination": "BKK",
           "departure_time": "2027-01-18 08:50",
@@ -770,11 +512,11 @@
           "duration_label": null
         },
         {
-          "price": 13314,
-          "price_per_person": 4438,
-          "origin": "PRG",
+          "price": 12385,
+          "price_per_person": 4128,
+          "origin": "BER",
           "destination": "BKK",
-          "departure_time": "2027-01-18 09:00",
+          "departure_time": "2027-01-18 08:50",
           "arrival_time": "2027-01-19 06:05",
           "flying_minutes": 715,
           "stops": 1,
@@ -786,153 +528,11 @@
           ],
           "legs": [
             {
-              "from": "PRG",
+              "from": "BER",
               "to": "DOH",
-              "departure_time": "2027-01-18 09:00",
-              "arrival_time": "2027-01-18 16:40",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 19:50",
-              "arrival_time": "2027-01-19 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        }
-      ]
-    },
-    {
-      "outbound_date": "2027-01-18",
-      "return_date": "2027-02-04",
-      "errors": [
-        "WRO: TypeError: 'NoneType' object is not subscriptable"
-      ],
-      "excluded_options": 6,
-      "options": [
-        {
-          "price": 14176,
-          "price_per_person": 4725,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 09:00",
-          "arrival_time": "2027-01-19 13:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-18 09:00",
+              "departure_time": "2027-01-18 08:50",
               "arrival_time": "2027-01-18 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-19 02:50",
-              "arrival_time": "2027-01-19 13:05",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14217,
-          "price_per_person": 4739,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 13:40",
-          "arrival_time": "2027-01-19 12:05",
-          "flying_minutes": 700,
-          "stops": 1,
-          "via": [
-            "DXB"
-          ],
-          "airlines": [
-            "Emirates"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DXB",
-              "departure_time": "2027-01-18 13:40",
-              "arrival_time": "2027-01-18 22:20",
               "duration_minutes": 340,
-              "airplane": "Boeing 777"
-            },
-            {
-              "from": "DXB",
-              "to": "BKK",
-              "departure_time": "2027-01-19 03:05",
-              "arrival_time": "2027-01-19 12:05",
-              "duration_minutes": 360,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Emirates",
-              "status": "included",
-              "note": "Economy fares include checked baggage (20-30 kg by fare)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14701,
-          "price_per_person": 4900,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 09:00",
-          "arrival_time": "2027-01-19 06:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-18 09:00",
-              "arrival_time": "2027-01-18 16:30",
-              "duration_minutes": 330,
               "airplane": "Boeing 787"
             },
             {
@@ -960,274 +560,11 @@
     {
       "outbound_date": "2027-01-18",
       "return_date": "2027-02-05",
-      "errors": [],
-      "excluded_options": 11,
-      "options": [
-        {
-          "price": 12308,
-          "price_per_person": 4103,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 08:50",
-          "arrival_time": "2027-01-19 06:40",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-18 08:50",
-              "arrival_time": "2027-01-18 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 20:25",
-              "arrival_time": "2027-01-19 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12857,
-          "price_per_person": 4286,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 08:50",
-          "arrival_time": "2027-01-19 06:05",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-18 08:50",
-              "arrival_time": "2027-01-18 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 19:50",
-              "arrival_time": "2027-01-19 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 13333,
-          "price_per_person": 4444,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 14:45",
-          "arrival_time": "2027-01-19 18:05",
-          "flying_minutes": 725,
-          "stops": 1,
-          "via": [
-            "DXB"
-          ],
-          "airlines": [
-            "Emirates"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DXB",
-              "departure_time": "2027-01-18 14:45",
-              "arrival_time": "2027-01-18 23:40",
-              "duration_minutes": 355,
-              "airplane": "Airbus A380"
-            },
-            {
-              "from": "DXB",
-              "to": "BKK",
-              "departure_time": "2027-01-19 08:55",
-              "arrival_time": "2027-01-19 18:05",
-              "duration_minutes": 370,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Emirates",
-              "status": "included",
-              "note": "Economy fares include checked baggage (20-30 kg by fare)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14570,
-          "price_per_person": 4857,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 09:00",
-          "arrival_time": "2027-01-19 13:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-18 09:00",
-              "arrival_time": "2027-01-18 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-19 02:50",
-              "arrival_time": "2027-01-19 13:05",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 15095,
-          "price_per_person": 5032,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 09:00",
-          "arrival_time": "2027-01-19 06:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-18 09:00",
-              "arrival_time": "2027-01-18 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 19:50",
-              "arrival_time": "2027-01-19 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 15253,
-          "price_per_person": 5084,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-18 10:30",
-          "arrival_time": "2027-01-19 06:35",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "AUH"
-          ],
-          "airlines": [
-            "Etihad"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "AUH",
-              "departure_time": "2027-01-18 10:30",
-              "arrival_time": "2027-01-18 19:10",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "AUH",
-              "to": "BKK",
-              "departure_time": "2027-01-18 21:20",
-              "arrival_time": "2027-01-19 06:35",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Etihad",
-              "status": "fare-dependent",
-              "note": "Economy Basic may exclude a checked bag on some routes."
-            }
-          ],
-          "baggage_flag": "fare-dependent",
-          "long_trip": false,
-          "duration_label": null
-        }
-      ]
+      "errors": [
+        "WRO: TypeError: 'NoneType' object is not subscriptable"
+      ],
+      "excluded_options": 0,
+      "options": []
     },
     {
       "outbound_date": "2027-01-19",
@@ -1241,14 +578,144 @@
     {
       "outbound_date": "2027-01-19",
       "return_date": "2027-02-04",
-      "errors": [
-        "WRO: TypeError: 'NoneType' object is not subscriptable"
-      ],
+      "errors": [],
       "excluded_options": 8,
       "options": [
         {
-          "price": 11893,
-          "price_per_person": 3964,
+          "price": 11559,
+          "price_per_person": 3853,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 08:50",
+          "arrival_time": "2027-01-20 13:05",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-19 08:50",
+              "arrival_time": "2027-01-19 16:30",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-20 02:50",
+              "arrival_time": "2027-01-20 13:05",
+              "duration_minutes": 375,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 12039,
+          "price_per_person": 4013,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 08:50",
+          "arrival_time": "2027-01-20 06:40",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-19 08:50",
+              "arrival_time": "2027-01-19 16:30",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-19 20:25",
+              "arrival_time": "2027-01-20 06:40",
+              "duration_minutes": 375,
+              "airplane": "Boeing 777"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 12039,
+          "price_per_person": 4013,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 15:15",
+          "arrival_time": "2027-01-20 13:05",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-19 15:15",
+              "arrival_time": "2027-01-19 22:55",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-20 02:50",
+              "arrival_time": "2027-01-20 13:05",
+              "duration_minutes": 375,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 12585,
+          "price_per_person": 4195,
           "origin": "BER",
           "destination": "BKK",
           "departure_time": "2027-01-19 08:50",
@@ -1291,8 +758,8 @@
           "duration_label": null
         },
         {
-          "price": 12442,
-          "price_per_person": 4147,
+          "price": 12585,
+          "price_per_person": 4195,
           "origin": "BER",
           "destination": "BKK",
           "departure_time": "2027-01-19 15:15",
@@ -1335,13 +802,13 @@
           "duration_label": null
         },
         {
-          "price": 13375,
-          "price_per_person": 4458,
-          "origin": "WAW",
+          "price": 13097,
+          "price_per_person": 4366,
+          "origin": "PRG",
           "destination": "BKK",
-          "departure_time": "2027-01-19 14:40",
-          "arrival_time": "2027-01-20 13:05",
-          "flying_minutes": 705,
+          "departure_time": "2027-01-19 14:25",
+          "arrival_time": "2027-01-20 18:50",
+          "flying_minutes": 715,
           "stops": 1,
           "via": [
             "DOH"
@@ -1351,20 +818,20 @@
           ],
           "legs": [
             {
-              "from": "WAW",
+              "from": "PRG",
               "to": "DOH",
-              "departure_time": "2027-01-19 14:40",
-              "arrival_time": "2027-01-19 22:10",
-              "duration_minutes": 330,
+              "departure_time": "2027-01-19 14:25",
+              "arrival_time": "2027-01-19 22:05",
+              "duration_minutes": 340,
               "airplane": "Boeing 787"
             },
             {
               "from": "DOH",
               "to": "BKK",
-              "departure_time": "2027-01-20 02:50",
-              "arrival_time": "2027-01-20 13:05",
+              "departure_time": "2027-01-20 08:35",
+              "arrival_time": "2027-01-20 18:50",
               "duration_minutes": 375,
-              "airplane": "Airbus A380"
+              "airplane": "Airbus A350"
             }
           ],
           "baggage": [
@@ -1379,57 +846,13 @@
           "duration_label": null
         },
         {
-          "price": 14044,
-          "price_per_person": 4681,
-          "origin": "WAW",
+          "price": 13285,
+          "price_per_person": 4428,
+          "origin": "PRG",
           "destination": "BKK",
-          "departure_time": "2027-01-19 14:40",
-          "arrival_time": "2027-01-20 12:15",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-19 14:40",
-              "arrival_time": "2027-01-19 22:10",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 02:00",
-              "arrival_time": "2027-01-20 12:15",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14217,
-          "price_per_person": 4739,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 13:40",
+          "departure_time": "2027-01-19 14:45",
           "arrival_time": "2027-01-20 18:05",
-          "flying_minutes": 710,
+          "flying_minutes": 725,
           "stops": 1,
           "via": [
             "DXB"
@@ -1439,12 +862,12 @@
           ],
           "legs": [
             {
-              "from": "WAW",
+              "from": "PRG",
               "to": "DXB",
-              "departure_time": "2027-01-19 13:40",
-              "arrival_time": "2027-01-19 22:20",
-              "duration_minutes": 340,
-              "airplane": "Boeing 777"
+              "departure_time": "2027-01-19 14:45",
+              "arrival_time": "2027-01-19 23:40",
+              "duration_minutes": 355,
+              "airplane": "Airbus A380"
             },
             {
               "from": "DXB",
@@ -1467,43 +890,87 @@
           "duration_label": null
         },
         {
-          "price": 14772,
-          "price_per_person": 4924,
-          "origin": "WAW",
+          "price": 13757,
+          "price_per_person": 4586,
+          "origin": "PRG",
           "destination": "BKK",
-          "departure_time": "2027-01-19 13:40",
-          "arrival_time": "2027-01-20 12:05",
-          "flying_minutes": 700,
+          "departure_time": "2027-01-19 10:20",
+          "arrival_time": "2027-01-20 11:35",
+          "flying_minutes": 725,
           "stops": 1,
           "via": [
-            "DXB"
+            "AUH"
           ],
           "airlines": [
-            "Emirates"
+            "Etihad"
           ],
           "legs": [
             {
-              "from": "WAW",
-              "to": "DXB",
-              "departure_time": "2027-01-19 13:40",
-              "arrival_time": "2027-01-19 22:20",
-              "duration_minutes": 340,
-              "airplane": "Boeing 777"
+              "from": "PRG",
+              "to": "AUH",
+              "departure_time": "2027-01-19 10:20",
+              "arrival_time": "2027-01-19 19:15",
+              "duration_minutes": 355,
+              "airplane": "Boeing 787"
             },
             {
-              "from": "DXB",
+              "from": "AUH",
               "to": "BKK",
-              "departure_time": "2027-01-20 03:05",
-              "arrival_time": "2027-01-20 12:05",
-              "duration_minutes": 360,
+              "departure_time": "2027-01-20 02:25",
+              "arrival_time": "2027-01-20 11:35",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Etihad",
+              "status": "fare-dependent",
+              "note": "Economy Basic may exclude a checked bag on some routes."
+            }
+          ],
+          "baggage_flag": "fare-dependent",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 14274,
+          "price_per_person": 4758,
+          "origin": "PRG",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 14:25",
+          "arrival_time": "2027-01-20 12:15",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DOH",
+              "departure_time": "2027-01-19 14:25",
+              "arrival_time": "2027-01-19 22:05",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-20 02:00",
+              "arrival_time": "2027-01-20 12:15",
+              "duration_minutes": 375,
               "airplane": "Airbus A380"
             }
           ],
           "baggage": [
             {
-              "airline": "Emirates",
+              "airline": "Qatar Airways",
               "status": "included",
-              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
             }
           ],
           "baggage_flag": "included",
@@ -1516,11 +983,11 @@
       "outbound_date": "2027-01-19",
       "return_date": "2027-02-05",
       "errors": [],
-      "excluded_options": 5,
+      "excluded_options": 4,
       "options": [
         {
-          "price": 13434,
-          "price_per_person": 4478,
+          "price": 14213,
+          "price_per_person": 4738,
           "origin": "WAW",
           "destination": "BKK",
           "departure_time": "2027-01-19 13:40",
@@ -1563,12 +1030,12 @@
           "duration_label": null
         },
         {
-          "price": 14120,
-          "price_per_person": 4707,
+          "price": 14573,
+          "price_per_person": 4858,
           "origin": "WAW",
           "destination": "BKK",
-          "departure_time": "2027-01-19 14:40",
-          "arrival_time": "2027-01-20 13:05",
+          "departure_time": "2027-01-19 09:00",
+          "arrival_time": "2027-01-20 06:15",
           "flying_minutes": 705,
           "stops": 1,
           "via": [
@@ -1581,18 +1048,18 @@
             {
               "from": "WAW",
               "to": "DOH",
-              "departure_time": "2027-01-19 14:40",
-              "arrival_time": "2027-01-19 22:10",
+              "departure_time": "2027-01-19 09:00",
+              "arrival_time": "2027-01-19 16:30",
               "duration_minutes": 330,
               "airplane": "Boeing 787"
             },
             {
               "from": "DOH",
               "to": "BKK",
-              "departure_time": "2027-01-20 02:50",
-              "arrival_time": "2027-01-20 13:05",
+              "departure_time": "2027-01-19 20:00",
+              "arrival_time": "2027-01-20 06:15",
               "duration_minutes": 375,
-              "airplane": "Airbus A380"
+              "airplane": "Boeing 787"
             }
           ],
           "baggage": [
@@ -1607,8 +1074,8 @@
           "duration_label": null
         },
         {
-          "price": 14570,
-          "price_per_person": 4857,
+          "price": 14573,
+          "price_per_person": 4858,
           "origin": "WAW",
           "destination": "BKK",
           "departure_time": "2027-01-19 14:40",
@@ -1656,1012 +1123,35 @@
       "outbound_date": "2027-01-20",
       "return_date": "2027-02-03",
       "errors": [],
-      "excluded_options": 5,
-      "options": [
-        {
-          "price": 10700,
-          "price_per_person": 3567,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 08:35",
-              "arrival_time": "2027-01-21 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11611,
-          "price_per_person": 3870,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 09:10",
-              "arrival_time": "2027-01-21 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12093,
-          "price_per_person": 4031,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 08:50",
-          "arrival_time": "2027-01-21 06:40",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 08:50",
-              "arrival_time": "2027-01-20 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 20:25",
-              "arrival_time": "2027-01-21 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12093,
-          "price_per_person": 4031,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 12:15",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 02:00",
-              "arrival_time": "2027-01-21 12:15",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14217,
-          "price_per_person": 4739,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 13:40",
-          "arrival_time": "2027-01-21 12:05",
-          "flying_minutes": 700,
-          "stops": 1,
-          "via": [
-            "DXB"
-          ],
-          "airlines": [
-            "Emirates"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DXB",
-              "departure_time": "2027-01-20 13:40",
-              "arrival_time": "2027-01-20 22:20",
-              "duration_minutes": 340,
-              "airplane": "Boeing 777"
-            },
-            {
-              "from": "DXB",
-              "to": "BKK",
-              "departure_time": "2027-01-21 03:05",
-              "arrival_time": "2027-01-21 12:05",
-              "duration_minutes": 360,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Emirates",
-              "status": "included",
-              "note": "Economy fares include checked baggage (20-30 kg by fare)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14398,
-          "price_per_person": 4799,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 09:00",
-          "arrival_time": "2027-01-21 06:40",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-20 09:00",
-              "arrival_time": "2027-01-20 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 20:25",
-              "arrival_time": "2027-01-21 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 15064,
-          "price_per_person": 5021,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 09:00",
-          "arrival_time": "2027-01-21 06:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-20 09:00",
-              "arrival_time": "2027-01-20 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 19:50",
-              "arrival_time": "2027-01-21 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 17779,
-          "price_per_person": 5926,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 10:30",
-          "arrival_time": "2027-01-21 06:35",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "AUH"
-          ],
-          "airlines": [
-            "Etihad"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "AUH",
-              "departure_time": "2027-01-20 10:30",
-              "arrival_time": "2027-01-20 19:10",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "AUH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 21:20",
-              "arrival_time": "2027-01-21 06:35",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Etihad",
-              "status": "fare-dependent",
-              "note": "Economy Basic may exclude a checked bag on some routes."
-            }
-          ],
-          "baggage_flag": "fare-dependent",
-          "long_trip": false,
-          "duration_label": null
-        }
-      ]
+      "excluded_options": 0,
+      "options": []
     },
     {
       "outbound_date": "2027-01-20",
       "return_date": "2027-02-04",
-      "errors": [
-        "WRO: TypeError: 'NoneType' object is not subscriptable"
-      ],
-      "excluded_options": 3,
-      "options": [
-        {
-          "price": 10499,
-          "price_per_person": 3500,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 08:35",
-              "arrival_time": "2027-01-21 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11250,
-          "price_per_person": 3750,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 09:10",
-              "arrival_time": "2027-01-21 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11893,
-          "price_per_person": 3964,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 08:50",
-          "arrival_time": "2027-01-21 06:40",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 08:50",
-              "arrival_time": "2027-01-20 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 20:25",
-              "arrival_time": "2027-01-21 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11893,
-          "price_per_person": 3964,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 12:15",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 02:00",
-              "arrival_time": "2027-01-21 12:15",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        }
-      ]
+      "errors": [],
+      "excluded_options": 0,
+      "options": []
     },
     {
       "outbound_date": "2027-01-20",
       "return_date": "2027-02-05",
-      "errors": [
-        "WRO: TypeError: 'NoneType' object is not subscriptable"
-      ],
-      "excluded_options": 8,
-      "options": [
-        {
-          "price": 10915,
-          "price_per_person": 3638,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 08:35",
-              "arrival_time": "2027-01-21 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11665,
-          "price_per_person": 3888,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 15:15",
-          "arrival_time": "2027-01-21 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 15:15",
-              "arrival_time": "2027-01-20 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 09:10",
-              "arrival_time": "2027-01-21 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12308,
-          "price_per_person": 4103,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 08:50",
-          "arrival_time": "2027-01-21 06:40",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 08:50",
-              "arrival_time": "2027-01-20 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 20:25",
-              "arrival_time": "2027-01-21 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12857,
-          "price_per_person": 4286,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 08:50",
-          "arrival_time": "2027-01-21 06:05",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-20 08:50",
-              "arrival_time": "2027-01-20 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 19:50",
-              "arrival_time": "2027-01-21 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 13788,
-          "price_per_person": 4596,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 09:00",
-          "arrival_time": "2027-01-21 06:05",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-20 09:00",
-              "arrival_time": "2027-01-20 16:40",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 19:50",
-              "arrival_time": "2027-01-21 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14570,
-          "price_per_person": 4857,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 09:00",
-          "arrival_time": "2027-01-21 06:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-20 09:00",
-              "arrival_time": "2027-01-20 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 19:50",
-              "arrival_time": "2027-01-21 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 19636,
-          "price_per_person": 6545,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-20 10:30",
-          "arrival_time": "2027-01-21 06:35",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "AUH"
-          ],
-          "airlines": [
-            "Etihad"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "AUH",
-              "departure_time": "2027-01-20 10:30",
-              "arrival_time": "2027-01-20 19:10",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "AUH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 21:20",
-              "arrival_time": "2027-01-21 06:35",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Etihad",
-              "status": "fare-dependent",
-              "note": "Economy Basic may exclude a checked bag on some routes."
-            }
-          ],
-          "baggage_flag": "fare-dependent",
-          "long_trip": false,
-          "duration_label": null
-        }
-      ]
+      "errors": [],
+      "excluded_options": 0,
+      "options": []
     },
     {
       "outbound_date": "2027-01-21",
       "return_date": "2027-02-03",
-      "errors": [
-        "WRO: TypeError: 'NoneType' object is not subscriptable"
-      ],
-      "excluded_options": 5,
+      "errors": [],
+      "excluded_options": 1,
       "options": [
         {
-          "price": 10700,
-          "price_per_person": 3567,
+          "price": 11565,
+          "price_per_person": 3855,
           "origin": "BER",
           "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
-          "arrival_time": "2027-01-22 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 08:35",
-              "arrival_time": "2027-01-22 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11140,
-          "price_per_person": 3713,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 14:25",
-          "arrival_time": "2027-01-22 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-21 14:25",
-              "arrival_time": "2027-01-21 22:05",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 08:35",
-              "arrival_time": "2027-01-22 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11611,
-          "price_per_person": 3870,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
-          "arrival_time": "2027-01-22 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 09:10",
-              "arrival_time": "2027-01-22 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12093,
-          "price_per_person": 4031,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
+          "departure_time": "2027-01-21 08:50",
           "arrival_time": "2027-01-22 13:05",
           "flying_minutes": 715,
           "stops": 1,
@@ -2675,8 +1165,8 @@
             {
               "from": "BER",
               "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
+              "departure_time": "2027-01-21 08:50",
+              "arrival_time": "2027-01-21 16:30",
               "duration_minutes": 340,
               "airplane": "Boeing 787"
             },
@@ -2701,8 +1191,96 @@
           "duration_label": null
         },
         {
-          "price": 12643,
-          "price_per_person": 4214,
+          "price": 11565,
+          "price_per_person": 3855,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-21 15:15",
+          "arrival_time": "2027-01-22 18:50",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-21 15:15",
+              "arrival_time": "2027-01-21 22:55",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-22 08:35",
+              "arrival_time": "2027-01-22 18:50",
+              "duration_minutes": 375,
+              "airplane": "Airbus A350"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 12045,
+          "price_per_person": 4015,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-21 21:40",
+          "arrival_time": "2027-01-22 18:50",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-21 21:40",
+              "arrival_time": "2027-01-22 05:20",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-22 08:35",
+              "arrival_time": "2027-01-22 18:50",
+              "duration_minutes": 375,
+              "airplane": "Airbus A350"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 12591,
+          "price_per_person": 4197,
           "origin": "BER",
           "destination": "BKK",
           "departure_time": "2027-01-21 08:50",
@@ -2745,8 +1323,8 @@
           "duration_label": null
         },
         {
-          "price": 12643,
-          "price_per_person": 4214,
+          "price": 12591,
+          "price_per_person": 4197,
           "origin": "BER",
           "destination": "BKK",
           "departure_time": "2027-01-21 15:15",
@@ -2789,12 +1367,12 @@
           "duration_label": null
         },
         {
-          "price": 12843,
-          "price_per_person": 4281,
-          "origin": "PRG",
+          "price": 13217,
+          "price_per_person": 4406,
+          "origin": "BER",
           "destination": "BKK",
-          "departure_time": "2027-01-21 14:25",
-          "arrival_time": "2027-01-22 13:05",
+          "departure_time": "2027-01-21 08:50",
+          "arrival_time": "2027-01-22 06:05",
           "flying_minutes": 715,
           "stops": 1,
           "via": [
@@ -2805,20 +1383,20 @@
           ],
           "legs": [
             {
-              "from": "PRG",
+              "from": "BER",
               "to": "DOH",
-              "departure_time": "2027-01-21 14:25",
-              "arrival_time": "2027-01-21 22:05",
+              "departure_time": "2027-01-21 08:50",
+              "arrival_time": "2027-01-21 16:30",
               "duration_minutes": 340,
               "airplane": "Boeing 787"
             },
             {
               "from": "DOH",
               "to": "BKK",
-              "departure_time": "2027-01-22 02:50",
-              "arrival_time": "2027-01-22 13:05",
+              "departure_time": "2027-01-21 19:50",
+              "arrival_time": "2027-01-22 06:05",
               "duration_minutes": 375,
-              "airplane": "Airbus A380"
+              "airplane": "Boeing 787"
             }
           ],
           "baggage": [
@@ -2829,94 +1407,6 @@
             }
           ],
           "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 13314,
-          "price_per_person": 4438,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 14:25",
-          "arrival_time": "2027-01-22 12:15",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-21 14:25",
-              "arrival_time": "2027-01-21 22:05",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 02:00",
-              "arrival_time": "2027-01-22 12:15",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14162,
-          "price_per_person": 4721,
-          "origin": "PRG",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 10:20",
-          "arrival_time": "2027-01-22 06:35",
-          "flying_minutes": 730,
-          "stops": 1,
-          "via": [
-            "AUH"
-          ],
-          "airlines": [
-            "Etihad"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "AUH",
-              "departure_time": "2027-01-21 10:20",
-              "arrival_time": "2027-01-21 19:15",
-              "duration_minutes": 355,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "AUH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 21:20",
-              "arrival_time": "2027-01-22 06:35",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Etihad",
-              "status": "fare-dependent",
-              "note": "Economy Basic may exclude a checked bag on some routes."
-            }
-          ],
-          "baggage_flag": "fare-dependent",
           "long_trip": false,
           "duration_label": null
         }
@@ -2929,11 +1419,11 @@
       "excluded_options": 5,
       "options": [
         {
-          "price": 10459,
-          "price_per_person": 3486,
-          "origin": "BER",
+          "price": 12177,
+          "price_per_person": 4059,
+          "origin": "PRG",
           "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
+          "departure_time": "2027-01-21 14:25",
           "arrival_time": "2027-01-22 18:50",
           "flying_minutes": 715,
           "stops": 1,
@@ -2945,10 +1435,10 @@
           ],
           "legs": [
             {
-              "from": "BER",
+              "from": "PRG",
               "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
+              "departure_time": "2027-01-21 14:25",
+              "arrival_time": "2027-01-21 22:05",
               "duration_minutes": 340,
               "airplane": "Boeing 787"
             },
@@ -2973,12 +1463,56 @@
           "duration_label": null
         },
         {
-          "price": 11183,
-          "price_per_person": 3728,
-          "origin": "BER",
+          "price": 13285,
+          "price_per_person": 4428,
+          "origin": "PRG",
           "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
-          "arrival_time": "2027-01-22 19:25",
+          "departure_time": "2027-01-21 14:45",
+          "arrival_time": "2027-01-22 18:05",
+          "flying_minutes": 725,
+          "stops": 1,
+          "via": [
+            "DXB"
+          ],
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DXB",
+              "departure_time": "2027-01-21 14:45",
+              "arrival_time": "2027-01-21 23:40",
+              "duration_minutes": 355,
+              "airplane": "Airbus A380"
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-22 08:55",
+              "arrival_time": "2027-01-22 18:05",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 13741,
+          "price_per_person": 4580,
+          "origin": "PRG",
+          "destination": "BKK",
+          "departure_time": "2027-01-21 14:25",
+          "arrival_time": "2027-01-22 12:15",
           "flying_minutes": 715,
           "stops": 1,
           "via": [
@@ -2989,20 +1523,72 @@
           ],
           "legs": [
             {
-              "from": "BER",
+              "from": "PRG",
               "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
+              "departure_time": "2027-01-21 14:25",
+              "arrival_time": "2027-01-21 22:05",
               "duration_minutes": 340,
               "airplane": "Boeing 787"
             },
             {
               "from": "DOH",
               "to": "BKK",
-              "departure_time": "2027-01-22 09:10",
-              "arrival_time": "2027-01-22 19:25",
+              "departure_time": "2027-01-22 02:00",
+              "arrival_time": "2027-01-22 12:15",
               "duration_minutes": 375,
-              "airplane": "Boeing 777"
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        }
+      ]
+    },
+    {
+      "outbound_date": "2027-01-21",
+      "return_date": "2027-02-05",
+      "errors": [],
+      "excluded_options": 3,
+      "options": [
+        {
+          "price": 14123,
+          "price_per_person": 4708,
+          "origin": "WAW",
+          "destination": "BKK",
+          "departure_time": "2027-01-21 14:40",
+          "arrival_time": "2027-01-22 18:50",
+          "flying_minutes": 705,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DOH",
+              "departure_time": "2027-01-21 14:40",
+              "arrival_time": "2027-01-21 22:10",
+              "duration_minutes": 330,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-22 08:35",
+              "arrival_time": "2027-01-22 18:50",
+              "duration_minutes": 375,
+              "airplane": "Airbus A350"
             }
           ],
           "baggage": [
@@ -3017,13 +1603,13 @@
           "duration_label": null
         },
         {
-          "price": 11893,
-          "price_per_person": 3964,
-          "origin": "BER",
+          "price": 14235,
+          "price_per_person": 4745,
+          "origin": "WAW",
           "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
-          "arrival_time": "2027-01-22 13:05",
-          "flying_minutes": 715,
+          "departure_time": "2027-01-21 09:00",
+          "arrival_time": "2027-01-22 12:15",
+          "flying_minutes": 705,
           "stops": 1,
           "via": [
             "DOH"
@@ -3033,11 +1619,55 @@
           ],
           "legs": [
             {
-              "from": "BER",
+              "from": "WAW",
               "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
-              "duration_minutes": 340,
+              "departure_time": "2027-01-21 09:00",
+              "arrival_time": "2027-01-21 16:30",
+              "duration_minutes": 330,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-22 02:00",
+              "arrival_time": "2027-01-22 12:15",
+              "duration_minutes": 375,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 15098,
+          "price_per_person": 5033,
+          "origin": "WAW",
+          "destination": "BKK",
+          "departure_time": "2027-01-21 14:40",
+          "arrival_time": "2027-01-22 13:05",
+          "flying_minutes": 705,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DOH",
+              "departure_time": "2027-01-21 14:40",
+              "arrival_time": "2027-01-21 22:10",
+              "duration_minutes": 330,
               "airplane": "Boeing 787"
             },
             {
@@ -3061,57 +1691,13 @@
           "duration_label": null
         },
         {
-          "price": 12442,
-          "price_per_person": 4147,
-          "origin": "BER",
+          "price": 15698,
+          "price_per_person": 5233,
+          "origin": "WAW",
           "destination": "BKK",
-          "departure_time": "2027-01-21 08:50",
-          "arrival_time": "2027-01-22 06:40",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 08:50",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 20:25",
-              "arrival_time": "2027-01-22 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12442,
-          "price_per_person": 4147,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
+          "departure_time": "2027-01-21 14:40",
           "arrival_time": "2027-01-22 12:15",
-          "flying_minutes": 715,
+          "flying_minutes": 705,
           "stops": 1,
           "via": [
             "DOH"
@@ -3121,11 +1707,11 @@
           ],
           "legs": [
             {
-              "from": "BER",
+              "from": "WAW",
               "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
-              "duration_minutes": 340,
+              "departure_time": "2027-01-21 14:40",
+              "arrival_time": "2027-01-21 22:10",
+              "duration_minutes": 330,
               "airplane": "Boeing 787"
             },
             {
@@ -3135,500 +1721,6 @@
               "arrival_time": "2027-01-22 12:15",
               "duration_minutes": 375,
               "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 13071,
-          "price_per_person": 4357,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 08:50",
-          "arrival_time": "2027-01-22 06:05",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 08:50",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 19:50",
-              "arrival_time": "2027-01-22 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 13288,
-          "price_per_person": 4429,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 09:00",
-          "arrival_time": "2027-01-22 06:40",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-21 09:00",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 20:25",
-              "arrival_time": "2027-01-22 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14044,
-          "price_per_person": 4681,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 09:00",
-          "arrival_time": "2027-01-22 06:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-21 09:00",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 19:50",
-              "arrival_time": "2027-01-22 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14217,
-          "price_per_person": 4739,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 13:40",
-          "arrival_time": "2027-01-22 12:05",
-          "flying_minutes": 700,
-          "stops": 1,
-          "via": [
-            "DXB"
-          ],
-          "airlines": [
-            "Emirates"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DXB",
-              "departure_time": "2027-01-21 13:40",
-              "arrival_time": "2027-01-21 22:20",
-              "duration_minutes": 340,
-              "airplane": "Boeing 777"
-            },
-            {
-              "from": "DXB",
-              "to": "BKK",
-              "departure_time": "2027-01-22 03:05",
-              "arrival_time": "2027-01-22 12:05",
-              "duration_minutes": 360,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Emirates",
-              "status": "included",
-              "note": "Economy fares include checked baggage (20-30 kg by fare)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        }
-      ]
-    },
-    {
-      "outbound_date": "2027-01-21",
-      "return_date": "2027-02-05",
-      "errors": [
-        "PRG: AttributeError: 'NoneType' object has no attribute 'text'"
-      ],
-      "excluded_options": 6,
-      "options": [
-        {
-          "price": 10874,
-          "price_per_person": 3625,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
-          "arrival_time": "2027-01-22 18:50",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 08:35",
-              "arrival_time": "2027-01-22 18:50",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 11611,
-          "price_per_person": 3870,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
-          "arrival_time": "2027-01-22 19:25",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 09:10",
-              "arrival_time": "2027-01-22 19:25",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12308,
-          "price_per_person": 4103,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 08:50",
-          "arrival_time": "2027-01-22 12:15",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 08:50",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 02:00",
-              "arrival_time": "2027-01-22 12:15",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12857,
-          "price_per_person": 4286,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 08:50",
-          "arrival_time": "2027-01-22 06:40",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 08:50",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 20:25",
-              "arrival_time": "2027-01-22 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 12857,
-          "price_per_person": 4286,
-          "origin": "BER",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 15:15",
-          "arrival_time": "2027-01-22 12:15",
-          "flying_minutes": 715,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-21 15:15",
-              "arrival_time": "2027-01-21 22:55",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-22 02:00",
-              "arrival_time": "2027-01-22 12:15",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14120,
-          "price_per_person": 4707,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 09:00",
-          "arrival_time": "2027-01-22 06:40",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-21 09:00",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 20:25",
-              "arrival_time": "2027-01-22 06:40",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777"
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14570,
-          "price_per_person": 4857,
-          "origin": "WAW",
-          "destination": "BKK",
-          "departure_time": "2027-01-21 09:00",
-          "arrival_time": "2027-01-22 06:05",
-          "flying_minutes": 705,
-          "stops": 1,
-          "via": [
-            "DOH"
-          ],
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-21 09:00",
-              "arrival_time": "2027-01-21 16:30",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787"
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-21 19:50",
-              "arrival_time": "2027-01-22 06:05",
-              "duration_minutes": 375,
-              "airplane": "Boeing 787"
             }
           ],
           "baggage": [
