@@ -1,6 +1,6 @@
 {
   "source": "xotelo (Tripadvisor rates)",
-  "fetched_at": "2026-12-04T16:38:29+00:00",
+  "fetched_at": "2026-12-05T16:47:22+00:00",
   "currency": "EUR",
   "pln_rate": 4.449,
   "pln_rate_source": "NBP table 236/A/NBP/2026 of 2026-12-04",
@@ -20,8 +20,8 @@
       "tripadvisor_name": "Katathani Phuket Beach Resort",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g7847985-d540134-Reviews-Katathani_Phuket_Beach_Resort-Kata_Noi_Beach_Karon_Phuket.html",
       "rating": 4.4,
-      "reviews": 6820,
-      "popularity_rank": 164,
+      "reviews": 6822,
+      "popularity_rank": 163,
       "typical_price_range": null
     },
     {
@@ -32,7 +32,7 @@
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g2400063-d1503568-Reviews-Movenpick_Phuket_Bangtao-Bang_Tao_Beach_Choeng_Thale_Thalang_District_Phuket.html",
       "rating": 4.7,
       "reviews": 1176,
-      "popularity_rank": 103,
+      "popularity_rank": 104,
       "typical_price_range": null
     },
     {
@@ -42,8 +42,8 @@
       "tripadvisor_name": "Angsana Laguna Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1224250-d304521-Reviews-Angsana_Laguna_Phuket-Choeng_Thale_Thalang_District_Phuket.html",
       "rating": 4.6,
-      "reviews": 6521,
-      "popularity_rank": 1120,
+      "reviews": 6523,
+      "popularity_rank": 1121,
       "typical_price_range": null
     },
     {
@@ -53,7 +53,7 @@
       "tripadvisor_name": "InterContinental Phuket Resort by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1379324-d16711842-Reviews-InterContinental_Phuket_Resort_by_IHG-Kamala_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 2853,
+      "reviews": 2857,
       "popularity_rank": 48,
       "typical_price_range": null
     },
@@ -65,7 +65,7 @@
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1379324-d5861493-Reviews-Hyatt_Regency_Phuket_Resort-Kamala_Kathu_Phuket.html",
       "rating": 4.6,
       "reviews": 1697,
-      "popularity_rank": 135,
+      "popularity_rank": 136,
       "typical_price_range": null
     },
     {
@@ -97,8 +97,8 @@
       "tripadvisor_name": "JW Marriott Phuket Resort & Spa",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1223683-d519702-Reviews-JW_Marriott_Phuket_Resort_Spa-Mai_Khao_Thalang_District_Phuket.html",
       "rating": 4.7,
-      "reviews": 8173,
-      "popularity_rank": 236,
+      "reviews": 8175,
+      "popularity_rank": 235,
       "typical_price_range": null
     },
     {
@@ -108,8 +108,8 @@
       "tripadvisor_name": "Amari Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d305178-Reviews-Amari_Phuket-Patong_Kathu_Phuket.html",
       "rating": 4.7,
-      "reviews": 11058,
-      "popularity_rank": 163,
+      "reviews": 11060,
+      "popularity_rank": 161,
       "typical_price_range": null
     },
     {
@@ -120,7 +120,7 @@
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d1098621-Reviews-La_Flora_Resort_Patong-Patong_Kathu_Phuket.html",
       "rating": 4.5,
       "reviews": 1262,
-      "popularity_rank": 50,
+      "popularity_rank": 51,
       "typical_price_range": null
     },
     {
@@ -130,7 +130,7 @@
       "tripadvisor_name": "Kalima Resort & Spa Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d2542406-Reviews-Kalima_Resort_Spa_Phuket-Patong_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 1589,
+      "reviews": 1593,
       "popularity_rank": 22,
       "typical_price_range": null
     },
@@ -141,7 +141,7 @@
       "tripadvisor_name": "Hotel Indigo Phuket Patong by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d14076704-Reviews-Hotel_Indigo_Phuket_Patong_by_IHG-Patong_Kathu_Phuket.html",
       "rating": 4.9,
-      "reviews": 2059,
+      "reviews": 2060,
       "popularity_rank": 6,
       "typical_price_range": null
     }
@@ -172,28 +172,28 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 337.0
+          "rate": 335.0
         },
         {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 398.0
+          "rate": 397.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 399.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 399.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 401.0
         }
       ],
-      "min_rate": 337.0,
+      "min_rate": 335.0,
       "min_site": "Agoda.com",
-      "total": 2359,
-      "total_pln": 10495,
+      "total": 2345,
+      "total_pln": 10433,
       "error": null
     },
     {
@@ -205,360 +205,10 @@
       "nights": 7,
       "rates": [
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 244.0
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 238.0
         },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 257.0
-        }
-      ],
-      "min_rate": 244.0,
-      "min_site": "Booking.com",
-      "total": 1708,
-      "total_pln": 7599,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 337.0
-        },
-        {
-          "code": "Hyatt",
-          "name": "Hyatt.com",
-          "rate": 398.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 399.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 401.0
-        }
-      ],
-      "min_rate": 337.0,
-      "min_site": "Agoda.com",
-      "total": 2696,
-      "total_pln": 11995,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 216.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 256.0
-        }
-      ],
-      "min_rate": 216.0,
-      "min_site": "Booking.com",
-      "total": 1728,
-      "total_pln": 7688,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Hyatt",
-          "name": "Hyatt.com",
-          "rate": 398.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 399.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 401.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 401.0
-        }
-      ],
-      "min_rate": 398.0,
-      "min_site": "Hyatt.com",
-      "total": 3582,
-      "total_pln": 15936,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 215.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 254.0
-        }
-      ],
-      "min_rate": 215.0,
-      "min_site": "Booking.com",
-      "total": 1935,
-      "total_pln": 8609,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 337.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 401.0
-        }
-      ],
-      "min_rate": 337.0,
-      "min_site": "Agoda.com",
-      "total": 2022,
-      "total_pln": 8996,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 241.0
-        }
-      ],
-      "min_rate": 241.0,
-      "min_site": "Booking.com",
-      "total": 1446,
-      "total_pln": 6433,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 337.0
-        },
-        {
-          "code": "Hyatt",
-          "name": "Hyatt.com",
-          "rate": 398.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 399.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 401.0
-        }
-      ],
-      "min_rate": 337.0,
-      "min_site": "Agoda.com",
-      "total": 2359,
-      "total_pln": 10495,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 240.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 253.0
-        }
-      ],
-      "min_rate": 240.0,
-      "min_site": "Booking.com",
-      "total": 1680,
-      "total_pln": 7474,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 337.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 369.0
-        },
-        {
-          "code": "Hyatt",
-          "name": "Hyatt.com",
-          "rate": 398.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 401.0
-        }
-      ],
-      "min_rate": 337.0,
-      "min_site": "Agoda.com",
-      "total": 2696,
-      "total_pln": 11995,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
         {
           "code": "BookingCom",
           "name": "Booking.com",
@@ -567,22 +217,22 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 252.0
+          "rate": 254.0
         }
       ],
-      "min_rate": 239.0,
-      "min_site": "Booking.com",
-      "total": 1912,
-      "total_pln": 8506,
+      "min_rate": 238.0,
+      "min_site": "Amari.com",
+      "total": 1666,
+      "total_pln": 7412,
       "error": null
     },
     {
       "hotel": "katathani",
       "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
       "rates": [],
       "min_rate": null,
       "min_site": null,
@@ -593,164 +243,278 @@
     {
       "hotel": "hyatt-regency-phuket",
       "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
       "rates": [
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 314.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 374.0
-        }
-      ],
-      "min_rate": 314.0,
-      "min_site": "Agoda.com",
-      "total": 1570,
-      "total_pln": 6985,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 237.0
-        }
-      ],
-      "min_rate": 237.0,
-      "min_site": "Booking.com",
-      "total": 1185,
-      "total_pln": 5272,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 314.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 374.0
-        }
-      ],
-      "min_rate": 314.0,
-      "min_site": "Agoda.com",
-      "total": 1884,
-      "total_pln": 8382,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 237.0
-        }
-      ],
-      "min_rate": 237.0,
-      "min_site": "Booking.com",
-      "total": 1422,
-      "total_pln": 6326,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-02-01",
-      "nights": 7,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-02-01",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 314.0
+          "rate": 335.0
         },
         {
           "code": "Hyatt",
           "name": "Hyatt.com",
-          "rate": 371.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 372.0
+          "rate": 397.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 374.0
+          "rate": 399.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 399.0
         }
       ],
-      "min_rate": 314.0,
+      "min_rate": 335.0,
       "min_site": "Agoda.com",
-      "total": 2198,
-      "total_pln": 9779,
+      "total": 2680,
+      "total_pln": 11923,
       "error": null
     },
     {
       "hotel": "amari-phuket",
       "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 212.0
+        },
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 237.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 253.0
+        }
+      ],
+      "min_rate": 212.0,
+      "min_site": "Booking.com",
+      "total": 1696,
+      "total_pln": 7546,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
       "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "Hyatt",
+          "name": "Hyatt.com",
+          "rate": 397.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 399.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 399.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 399.0
+        }
+      ],
+      "min_rate": 397.0,
+      "min_site": "Hyatt.com",
+      "total": 3573,
+      "total_pln": 15896,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 212.0
+        },
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 236.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 252.0
+        }
+      ],
+      "min_rate": 212.0,
+      "min_site": "Booking.com",
+      "total": 1908,
+      "total_pln": 8489,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 335.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 399.0
+        }
+      ],
+      "min_rate": 335.0,
+      "min_site": "Agoda.com",
+      "total": 2010,
+      "total_pln": 8942,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 236.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 237.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 252.0
+        }
+      ],
+      "min_rate": 236.0,
+      "min_site": "Amari.com",
+      "total": 1416,
+      "total_pln": 6300,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
       "nights": 7,
       "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 335.0
+        },
+        {
+          "code": "Hyatt",
+          "name": "Hyatt.com",
+          "rate": 397.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 399.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 399.0
+        }
+      ],
+      "min_rate": 335.0,
+      "min_site": "Agoda.com",
+      "total": 2345,
+      "total_pln": 10433,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 235.0
+        },
         {
           "code": "BookingCom",
           "name": "Booking.com",
@@ -762,10 +526,306 @@
           "rate": 251.0
         }
       ],
-      "min_rate": 236.0,
+      "min_rate": 235.0,
+      "min_site": "Amari.com",
+      "total": 1645,
+      "total_pln": 7319,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 335.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 369.0
+        },
+        {
+          "code": "Hyatt",
+          "name": "Hyatt.com",
+          "rate": 397.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 399.0
+        }
+      ],
+      "min_rate": 335.0,
+      "min_site": "Agoda.com",
+      "total": 2680,
+      "total_pln": 11923,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 235.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 236.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 250.0
+        }
+      ],
+      "min_rate": 235.0,
+      "min_site": "Amari.com",
+      "total": 1880,
+      "total_pln": 8364,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 313.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 372.0
+        }
+      ],
+      "min_rate": 313.0,
+      "min_site": "Agoda.com",
+      "total": 1565,
+      "total_pln": 6963,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 235.0
+        },
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 235.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 249.0
+        }
+      ],
+      "min_rate": 235.0,
       "min_site": "Booking.com",
-      "total": 1652,
-      "total_pln": 7350,
+      "total": 1175,
+      "total_pln": 5228,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 313.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 372.0
+        }
+      ],
+      "min_rate": 313.0,
+      "min_site": "Agoda.com",
+      "total": 1878,
+      "total_pln": 8355,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 233.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 234.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 247.0
+        }
+      ],
+      "min_rate": 233.0,
+      "min_site": "Amari.com",
+      "total": 1398,
+      "total_pln": 6220,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-02-01",
+      "nights": 7,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-02-01",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 313.0
+        },
+        {
+          "code": "Hyatt",
+          "name": "Hyatt.com",
+          "rate": 370.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 372.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 372.0
+        }
+      ],
+      "min_rate": 313.0,
+      "min_site": "Agoda.com",
+      "total": 2191,
+      "total_pln": 9748,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-02-01",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 233.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 234.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 248.0
+        }
+      ],
+      "min_rate": 233.0,
+      "min_site": "Amari.com",
+      "total": 1631,
+      "total_pln": 7256,
       "error": null
     },
     {
@@ -779,18 +839,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1220.0
+          "rate": 1213.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1228.0
+          "rate": 1222.0
         }
       ],
-      "min_rate": 1220.0,
+      "min_rate": 1213.0,
       "min_site": "Agoda.com",
-      "total": 8540,
-      "total_pln": 37994,
+      "total": 8491,
+      "total_pln": 37776,
       "error": null
     },
     {
@@ -802,28 +862,28 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 431.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 431.0
         },
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 474.0
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 432.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 477.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 478.0
         }
       ],
       "min_rate": 431.0,
-      "min_site": "Pullman",
+      "min_site": "Agoda.com",
       "total": 3017,
       "total_pln": 13423,
       "error": null
@@ -839,13 +899,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 390.0
+          "rate": 388.0
         }
       ],
-      "min_rate": 390.0,
+      "min_rate": 388.0,
       "min_site": "Agoda.com",
-      "total": 2730,
-      "total_pln": 12146,
+      "total": 2716,
+      "total_pln": 12083,
       "error": null
     },
     {
@@ -859,23 +919,23 @@
         {
           "code": "Accor",
           "name": "Movenpick",
-          "rate": 1108.0
+          "rate": 1105.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1220.0
+          "rate": 1213.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1228.0
+          "rate": 1222.0
         }
       ],
-      "min_rate": 1108.0,
+      "min_rate": 1105.0,
       "min_site": "Movenpick",
-      "total": 8864,
-      "total_pln": 39436,
+      "total": 8840,
+      "total_pln": 39329,
       "error": null
     },
     {
@@ -889,7 +949,7 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 425.0
+          "rate": 426.0
         },
         {
           "code": "Agoda",
@@ -897,20 +957,20 @@
           "rate": 426.0
         },
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 468.0
-        },
-        {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 471.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 471.0
         }
       ],
-      "min_rate": 425.0,
+      "min_rate": 426.0,
       "min_site": "Pullman",
-      "total": 3400,
-      "total_pln": 15127,
+      "total": 3408,
+      "total_pln": 15162,
       "error": null
     },
     {
@@ -924,13 +984,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 393.0
+          "rate": 385.0
         }
       ],
-      "min_rate": 393.0,
+      "min_rate": 385.0,
       "min_site": "Agoda.com",
-      "total": 3144,
-      "total_pln": 13988,
+      "total": 3080,
+      "total_pln": 13703,
       "error": null
     },
     {
@@ -944,23 +1004,23 @@
         {
           "code": "Accor",
           "name": "Movenpick",
-          "rate": 1108.0
+          "rate": 1105.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1220.0
+          "rate": 1213.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1228.0
+          "rate": 1222.0
         }
       ],
-      "min_rate": 1108.0,
+      "min_rate": 1105.0,
       "min_site": "Movenpick",
-      "total": 9972,
-      "total_pln": 44365,
+      "total": 9945,
+      "total_pln": 44245,
       "error": null
     },
     {
@@ -972,28 +1032,28 @@
       "nights": 9,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
+          "code": "Agoda",
+          "name": "Agoda.com",
           "rate": 421.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
+          "code": "Accor",
+          "name": "Pullman",
           "rate": 422.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 464.0
+          "rate": 465.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 467.0
+          "rate": 466.0
         }
       ],
       "min_rate": 421.0,
-      "min_site": "Pullman",
+      "min_site": "Agoda.com",
       "total": 3789,
       "total_pln": 16857,
       "error": null
@@ -1009,13 +1069,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 393.0
+          "rate": 383.0
         }
       ],
-      "min_rate": 393.0,
+      "min_rate": 383.0,
       "min_site": "Agoda.com",
-      "total": 3537,
-      "total_pln": 15736,
+      "total": 3447,
+      "total_pln": 15336,
       "error": null
     },
     {
@@ -1029,18 +1089,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1296.0
+          "rate": 1289.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1305.0
+          "rate": 1298.0
         }
       ],
-      "min_rate": 1296.0,
+      "min_rate": 1289.0,
       "min_site": "Agoda.com",
-      "total": 7776,
-      "total_pln": 34595,
+      "total": 7734,
+      "total_pln": 34409,
       "error": null
     },
     {
@@ -1054,23 +1114,23 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 416.0
+          "rate": 415.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 417.0
+          "rate": 415.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 461.0
+          "rate": 459.0
         }
       ],
-      "min_rate": 416.0,
+      "min_rate": 415.0,
       "min_site": "Pullman",
-      "total": 2496,
-      "total_pln": 11105,
+      "total": 2490,
+      "total_pln": 11078,
       "error": null
     },
     {
@@ -1098,18 +1158,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1220.0
+          "rate": 1213.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1228.0
+          "rate": 1222.0
         }
       ],
-      "min_rate": 1220.0,
+      "min_rate": 1213.0,
       "min_site": "Agoda.com",
-      "total": 8540,
-      "total_pln": 37994,
+      "total": 8491,
+      "total_pln": 37776,
       "error": null
     },
     {
@@ -1121,19 +1181,19 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 393.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 393.0
         },
         {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 394.0
+        },
+        {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 433.0
+          "rate": 434.0
         },
         {
           "code": "BookingCom",
@@ -1142,7 +1202,7 @@
         }
       ],
       "min_rate": 393.0,
-      "min_site": "Pullman",
+      "min_site": "Agoda.com",
       "total": 2751,
       "total_pln": 12239,
       "error": null
@@ -1158,13 +1218,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 398.0
+          "rate": 384.0
         }
       ],
-      "min_rate": 398.0,
+      "min_rate": 384.0,
       "min_site": "Agoda.com",
-      "total": 2786,
-      "total_pln": 12395,
+      "total": 2688,
+      "total_pln": 11959,
       "error": null
     },
     {
@@ -1178,23 +1238,23 @@
         {
           "code": "Accor",
           "name": "Movenpick",
-          "rate": 1108.0
+          "rate": 1105.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1220.0
+          "rate": 1213.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1228.0
+          "rate": 1222.0
         }
       ],
-      "min_rate": 1108.0,
+      "min_rate": 1105.0,
       "min_site": "Movenpick",
-      "total": 8864,
-      "total_pln": 39436,
+      "total": 8840,
+      "total_pln": 39329,
       "error": null
     },
     {
@@ -1206,28 +1266,28 @@
       "nights": 8,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
+          "code": "Agoda",
+          "name": "Agoda.com",
           "rate": 392.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
+          "code": "Accor",
+          "name": "Pullman",
           "rate": 393.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 432.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
+          "rate": 434.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
           "rate": 435.0
         }
       ],
       "min_rate": 392.0,
-      "min_site": "Pullman",
+      "min_site": "Agoda.com",
       "total": 3136,
       "total_pln": 13952,
       "error": null
@@ -1243,13 +1303,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 389.0
+          "rate": 382.0
         }
       ],
-      "min_rate": 389.0,
+      "min_rate": 382.0,
       "min_site": "Agoda.com",
-      "total": 3112,
-      "total_pln": 13845,
+      "total": 3056,
+      "total_pln": 13596,
       "error": null
     },
     {
@@ -1263,18 +1323,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1296.0
+          "rate": 1289.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1305.0
+          "rate": 1298.0
         }
       ],
-      "min_rate": 1296.0,
+      "min_rate": 1289.0,
       "min_site": "Agoda.com",
-      "total": 6480,
-      "total_pln": 28830,
+      "total": 6445,
+      "total_pln": 28674,
       "error": null
     },
     {
@@ -1284,80 +1344,6 @@
       "chk_in": "2027-01-25",
       "chk_out": "2027-01-30",
       "nights": 5,
-      "rates": [
-        {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 417.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 418.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 460.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 463.0
-        }
-      ],
-      "min_rate": 417.0,
-      "min_site": "Pullman",
-      "total": 2085,
-      "total_pln": 9276,
-      "error": null
-    },
-    {
-      "hotel": "la-flora-patong",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "movenpick-bangtao",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 1296.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 1305.0
-        }
-      ],
-      "min_rate": 1296.0,
-      "min_site": "Agoda.com",
-      "total": 7776,
-      "total_pln": 34595,
-      "error": null
-    },
-    {
-      "hotel": "pullman-naithon",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
       "rates": [
         {
           "code": "Accor",
@@ -1367,18 +1353,92 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 417.0
+          "rate": 416.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 461.0
+          "rate": 460.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 460.0
         }
       ],
       "min_rate": 416.0,
       "min_site": "Pullman",
-      "total": 2496,
-      "total_pln": 11105,
+      "total": 2080,
+      "total_pln": 9254,
+      "error": null
+    },
+    {
+      "hotel": "la-flora-patong",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "movenpick-bangtao",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 1289.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 1298.0
+        }
+      ],
+      "min_rate": 1289.0,
+      "min_site": "Agoda.com",
+      "total": 7734,
+      "total_pln": 34409,
+      "error": null
+    },
+    {
+      "hotel": "pullman-naithon",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 415.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 415.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 459.0
+        }
+      ],
+      "min_rate": 415.0,
+      "min_site": "Pullman",
+      "total": 2490,
+      "total_pln": 11078,
       "error": null
     },
     {
@@ -1406,18 +1466,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1220.0
+          "rate": 1213.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 1228.0
+          "rate": 1222.0
         }
       ],
-      "min_rate": 1220.0,
+      "min_rate": 1213.0,
       "min_site": "Agoda.com",
-      "total": 8540,
-      "total_pln": 37994,
+      "total": 8491,
+      "total_pln": 37776,
       "error": null
     },
     {
@@ -1429,30 +1489,30 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 393.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 393.0
+          "rate": 391.0
+        },
+        {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 392.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 433.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 433.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 435.0
         }
       ],
-      "min_rate": 393.0,
-      "min_site": "Pullman",
-      "total": 2751,
-      "total_pln": 12239,
+      "min_rate": 391.0,
+      "min_site": "Agoda.com",
+      "total": 2737,
+      "total_pln": 12177,
       "error": null
     },
     {
@@ -1466,13 +1526,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 388.0
+          "rate": 381.0
         }
       ],
-      "min_rate": 388.0,
+      "min_rate": 381.0,
       "min_site": "Agoda.com",
-      "total": 2716,
-      "total_pln": 12083,
+      "total": 2667,
+      "total_pln": 11865,
       "error": null
     },
     {
@@ -1486,23 +1546,23 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 469.0
+          "rate": 466.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 469.0
+          "rate": 466.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 1209.0
+          "rate": 1210.0
         }
       ],
-      "min_rate": 469.0,
+      "min_rate": 466.0,
       "min_site": "Agoda.com",
-      "total": 3283,
-      "total_pln": 14606,
+      "total": 3262,
+      "total_pln": 14513,
       "error": null
     },
     {
@@ -1516,28 +1576,23 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 369.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
+          "rate": 367.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 446.0
+          "rate": 444.0
         },
         {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 448.0
+          "rate": 447.0
         }
       ],
-      "min_rate": 369.0,
+      "min_rate": 367.0,
       "min_site": "Agoda.com",
-      "total": 2583,
-      "total_pln": 11492,
+      "total": 2569,
+      "total_pln": 11429,
       "error": null
     },
     {
@@ -1551,18 +1606,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 258.0
+          "rate": 257.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 281.0
+          "rate": 280.0
         }
       ],
-      "min_rate": 258.0,
+      "min_rate": 257.0,
       "min_site": "Agoda.com",
-      "total": 1806,
-      "total_pln": 8035,
+      "total": 1799,
+      "total_pln": 8004,
       "error": null
     },
     {
@@ -1576,23 +1631,23 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 464.0
+          "rate": 461.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 464.0
+          "rate": 461.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 1180.0
+          "rate": 1181.0
         }
       ],
-      "min_rate": 464.0,
+      "min_rate": 461.0,
       "min_site": "Agoda.com",
-      "total": 3712,
-      "total_pln": 16515,
+      "total": 3688,
+      "total_pln": 16408,
       "error": null
     },
     {
@@ -1606,7 +1661,12 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 369.0
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
         },
         {
           "code": "CtripTA",
@@ -1614,20 +1674,15 @@
           "rate": 444.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 448.0
+          "rate": 447.0
         }
       ],
-      "min_rate": 369.0,
+      "min_rate": 367.0,
       "min_site": "Agoda.com",
-      "total": 2952,
-      "total_pln": 13133,
+      "total": 2936,
+      "total_pln": 13062,
       "error": null
     },
     {
@@ -1637,101 +1692,6 @@
       "chk_in": "2027-01-23",
       "chk_out": "2027-01-31",
       "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 260.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 281.0
-        }
-      ],
-      "min_rate": 260.0,
-      "min_site": "Agoda.com",
-      "total": 2080,
-      "total_pln": 9254,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 460.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 460.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1157.0
-        }
-      ],
-      "min_rate": 460.0,
-      "min_site": "Agoda.com",
-      "total": 4140,
-      "total_pln": 18419,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 369.0
-        },
-        {
-          "code": "Vio",
-          "name": "Vio.com",
-          "rate": 410.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 448.0
-        }
-      ],
-      "min_rate": 369.0,
-      "min_site": "Agoda.com",
-      "total": 3321,
-      "total_pln": 14775,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
       "rates": [
         {
           "code": "Agoda",
@@ -1741,237 +1701,57 @@
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 281.0
+          "rate": 280.0
         }
       ],
       "min_rate": 259.0,
       "min_site": "Agoda.com",
-      "total": 2331,
-      "total_pln": 10371,
+      "total": 2072,
+      "total_pln": 9218,
       "error": null
     },
     {
       "hotel": "angsana-laguna",
       "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 498.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 498.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1331.0
-        }
-      ],
-      "min_rate": 498.0,
-      "min_site": "Agoda.com",
-      "total": 2988,
-      "total_pln": 13294,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 369.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 448.0
-        }
-      ],
-      "min_rate": 369.0,
-      "min_site": "Agoda.com",
-      "total": 2214,
-      "total_pln": 9850,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 259.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 281.0
-        }
-      ],
-      "min_rate": 259.0,
-      "min_site": "Agoda.com",
-      "total": 1554,
-      "total_pln": 6914,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 487.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 487.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1251.0
-        }
-      ],
-      "min_rate": 487.0,
-      "min_site": "Agoda.com",
-      "total": 3409,
-      "total_pln": 15167,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 369.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 448.0
-        }
-      ],
-      "min_rate": 369.0,
-      "min_site": "Agoda.com",
-      "total": 2583,
-      "total_pln": 11492,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 258.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 262.0
-        }
-      ],
-      "min_rate": 258.0,
-      "min_site": "Booking.com",
-      "total": 1806,
-      "total_pln": 8035,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
       "chk_out": "2027-02-01",
-      "nights": 8,
+      "nights": 9,
       "rates": [
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 480.0
+          "rate": 458.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 480.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1216.0
+          "rate": 458.0
         }
       ],
-      "min_rate": 480.0,
+      "min_rate": 458.0,
       "min_site": "Agoda.com",
-      "total": 3840,
-      "total_pln": 17084,
+      "total": 4122,
+      "total_pln": 18339,
       "error": null
     },
     {
       "hotel": "le-meridien-phuket",
       "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
       "chk_out": "2027-02-01",
-      "nights": 8,
+      "nights": 9,
       "rates": [
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 369.0
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
         },
         {
           "code": "CtripTA",
@@ -1979,209 +1759,24 @@
           "rate": 444.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 448.0
+          "rate": 447.0
         }
       ],
-      "min_rate": 369.0,
+      "min_rate": 367.0,
       "min_site": "Agoda.com",
-      "total": 2952,
-      "total_pln": 13133,
+      "total": 3303,
+      "total_pln": 14695,
       "error": null
     },
     {
       "hotel": "kalima-patong",
       "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
       "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 260.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 281.0
-        }
-      ],
-      "min_rate": 260.0,
-      "min_site": "Agoda.com",
-      "total": 2080,
-      "total_pln": 9254,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 463.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 463.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1265.0
-        }
-      ],
-      "min_rate": 463.0,
-      "min_site": "Agoda.com",
-      "total": 2315,
-      "total_pln": 10299,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 369.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 448.0
-        }
-      ],
-      "min_rate": 369.0,
-      "min_site": "Agoda.com",
-      "total": 1845,
-      "total_pln": 8208,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 261.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 281.0
-        }
-      ],
-      "min_rate": 261.0,
-      "min_site": "Agoda.com",
-      "total": 1305,
-      "total_pln": 5806,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 456.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 456.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1221.0
-        }
-      ],
-      "min_rate": 456.0,
-      "min_site": "Agoda.com",
-      "total": 2736,
-      "total_pln": 12172,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 369.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 448.0
-        }
-      ],
-      "min_rate": 369.0,
-      "min_site": "Agoda.com",
-      "total": 2214,
-      "total_pln": 9850,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
+      "nights": 9,
       "rates": [
         {
           "code": "Agoda",
@@ -2191,13 +1786,463 @@
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 281.0
+          "rate": 280.0
         }
       ],
       "min_rate": 264.0,
       "min_site": "Agoda.com",
-      "total": 1584,
-      "total_pln": 7047,
+      "total": 2376,
+      "total_pln": 10571,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 495.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 495.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1331.0
+        }
+      ],
+      "min_rate": 495.0,
+      "min_site": "Agoda.com",
+      "total": 2970,
+      "total_pln": 13214,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2202,
+      "total_pln": 9797,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 258.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 280.0
+        }
+      ],
+      "min_rate": 258.0,
+      "min_site": "Agoda.com",
+      "total": 1548,
+      "total_pln": 6887,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 485.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 485.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1251.0
+        }
+      ],
+      "min_rate": 485.0,
+      "min_site": "Agoda.com",
+      "total": 3395,
+      "total_pln": 15104,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2569,
+      "total_pln": 11429,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 260.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 280.0
+        }
+      ],
+      "min_rate": 260.0,
+      "min_site": "Agoda.com",
+      "total": 1820,
+      "total_pln": 8097,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 478.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 478.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1217.0
+        }
+      ],
+      "min_rate": 478.0,
+      "min_site": "Agoda.com",
+      "total": 3824,
+      "total_pln": 17013,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2936,
+      "total_pln": 13062,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 264.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 280.0
+        }
+      ],
+      "min_rate": 264.0,
+      "min_site": "Agoda.com",
+      "total": 2112,
+      "total_pln": 9396,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 460.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 460.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1266.0
+        }
+      ],
+      "min_rate": 460.0,
+      "min_site": "Agoda.com",
+      "total": 2300,
+      "total_pln": 10233,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 1835,
+      "total_pln": 8164,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 260.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 280.0
+        }
+      ],
+      "min_rate": 260.0,
+      "min_site": "Agoda.com",
+      "total": 1300,
+      "total_pln": 5784,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 453.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 453.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1222.0
+        }
+      ],
+      "min_rate": 453.0,
+      "min_site": "Agoda.com",
+      "total": 2718,
+      "total_pln": 12092,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2202,
+      "total_pln": 9797,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 262.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 280.0
+        }
+      ],
+      "min_rate": 262.0,
+      "min_site": "Agoda.com",
+      "total": 1572,
+      "total_pln": 6994,
       "error": null
     },
     {
@@ -2211,23 +2256,23 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 450.0
+          "rate": 448.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 450.0
+          "rate": 448.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 1159.0
+          "rate": 1160.0
         }
       ],
-      "min_rate": 450.0,
+      "min_rate": 448.0,
       "min_site": "Agoda.com",
-      "total": 3150,
-      "total_pln": 14014,
+      "total": 3136,
+      "total_pln": 13952,
       "error": null
     },
     {
@@ -2241,7 +2286,12 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 369.0
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
         },
         {
           "code": "CtripTA",
@@ -2249,20 +2299,15 @@
           "rate": 444.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 446.0
-        },
-        {
           "code": "Marriott1",
           "name": "LeMeridien.com",
-          "rate": 448.0
+          "rate": 447.0
         }
       ],
-      "min_rate": 369.0,
+      "min_rate": 367.0,
       "min_site": "Agoda.com",
-      "total": 2583,
-      "total_pln": 11492,
+      "total": 2569,
+      "total_pln": 11429,
       "error": null
     },
     {
@@ -2276,18 +2321,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 262.0
+          "rate": 264.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 281.0
+          "rate": 280.0
         }
       ],
-      "min_rate": 262.0,
+      "min_rate": 264.0,
       "min_site": "Agoda.com",
-      "total": 1834,
-      "total_pln": 8159,
+      "total": 1848,
+      "total_pln": 8222,
       "error": null
     },
     {
@@ -2301,28 +2346,23 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 659.0
+          "rate": 655.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 767.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 769.0
+          "rate": 765.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 773.0
+          "rate": 768.0
         }
       ],
-      "min_rate": 659.0,
+      "min_rate": 655.0,
       "min_site": "Agoda.com",
-      "total": 4613,
-      "total_pln": 20523,
+      "total": 4585,
+      "total_pln": 20399,
       "error": null
     },
     {
@@ -2332,6 +2372,501 @@
       "chk_in": "2027-01-23",
       "chk_out": "2027-01-30",
       "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 472.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 488.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 493.0
+        }
+      ],
+      "min_rate": 472.0,
+      "min_site": "Agoda.com",
+      "total": 3304,
+      "total_pln": 14699,
+      "error": null
+    },
+    {
+      "hotel": "indigo-patong",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-30",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 220.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 272.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 274.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 274.0
+        }
+      ],
+      "min_rate": 220.0,
+      "min_site": "Agoda.com",
+      "total": 1540,
+      "total_pln": 6851,
+      "error": null
+    },
+    {
+      "hotel": "intercontinental-phuket",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 653.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 763.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 767.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 767.0
+        }
+      ],
+      "min_rate": 653.0,
+      "min_site": "Agoda.com",
+      "total": 5224,
+      "total_pln": 23242,
+      "error": null
+    },
+    {
+      "hotel": "jw-marriott-mai-khao",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 471.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 488.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 492.0
+        }
+      ],
+      "min_rate": 471.0,
+      "min_site": "Agoda.com",
+      "total": 3768,
+      "total_pln": 16764,
+      "error": null
+    },
+    {
+      "hotel": "indigo-patong",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 219.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 271.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 273.0
+        }
+      ],
+      "min_rate": 219.0,
+      "min_site": "Agoda.com",
+      "total": 1752,
+      "total_pln": 7795,
+      "error": null
+    },
+    {
+      "hotel": "intercontinental-phuket",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 647.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 755.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 759.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 759.0
+        }
+      ],
+      "min_rate": 647.0,
+      "min_site": "Agoda.com",
+      "total": 5823,
+      "total_pln": 25907,
+      "error": null
+    },
+    {
+      "hotel": "jw-marriott-mai-khao",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 476.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 492.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 496.0
+        }
+      ],
+      "min_rate": 476.0,
+      "min_site": "Agoda.com",
+      "total": 4284,
+      "total_pln": 19060,
+      "error": null
+    },
+    {
+      "hotel": "indigo-patong",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 219.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 271.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 272.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 272.0
+        }
+      ],
+      "min_rate": 219.0,
+      "min_site": "Agoda.com",
+      "total": 1971,
+      "total_pln": 8769,
+      "error": null
+    },
+    {
+      "hotel": "intercontinental-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 652.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 762.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 765.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 766.0
+        }
+      ],
+      "min_rate": 652.0,
+      "min_site": "Agoda.com",
+      "total": 3912,
+      "total_pln": 17404,
+      "error": null
+    },
+    {
+      "hotel": "jw-marriott-mai-khao",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 470.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 486.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 491.0
+        }
+      ],
+      "min_rate": 470.0,
+      "min_site": "Agoda.com",
+      "total": 2820,
+      "total_pln": 12546,
+      "error": null
+    },
+    {
+      "hotel": "indigo-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 220.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 272.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 274.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 274.0
+        }
+      ],
+      "min_rate": 220.0,
+      "min_site": "Agoda.com",
+      "total": 1320,
+      "total_pln": 5873,
+      "error": null
+    },
+    {
+      "hotel": "intercontinental-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 651.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 760.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 764.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 764.0
+        }
+      ],
+      "min_rate": 651.0,
+      "min_site": "Agoda.com",
+      "total": 4557,
+      "total_pln": 20274,
+      "error": null
+    },
+    {
+      "hotel": "jw-marriott-mai-khao",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 470.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 486.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 490.0
+        }
+      ],
+      "min_rate": 470.0,
+      "min_site": "Agoda.com",
+      "total": 3290,
+      "total_pln": 14637,
+      "error": null
+    },
+    {
+      "hotel": "indigo-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 219.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 271.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 273.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 273.0
+        }
+      ],
+      "min_rate": 219.0,
+      "min_site": "Agoda.com",
+      "total": 1533,
+      "total_pln": 6820,
+      "error": null
+    },
+    {
+      "hotel": "intercontinental-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 644.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 752.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 756.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 756.0
+        }
+      ],
+      "min_rate": 644.0,
+      "min_site": "Agoda.com",
+      "total": 5152,
+      "total_pln": 22921,
+      "error": null
+    },
+    {
+      "hotel": "jw-marriott-mai-khao",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
       "rates": [
         {
           "code": "Agoda",
@@ -2346,92 +2881,287 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 494.0
+          "rate": 495.0
         }
       ],
       "min_rate": 475.0,
       "min_site": "Agoda.com",
-      "total": 3325,
-      "total_pln": 14793,
+      "total": 3800,
+      "total_pln": 16906,
       "error": null
     },
     {
       "hotel": "indigo-patong",
       "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-30",
-      "nights": 7,
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
       "rates": [
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 221.0
+          "rate": 218.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 273.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 274.0
+          "rate": 270.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 275.0
+          "rate": 272.0
         }
       ],
-      "min_rate": 221.0,
+      "min_rate": 218.0,
       "min_site": "Agoda.com",
-      "total": 1547,
-      "total_pln": 6883,
+      "total": 1744,
+      "total_pln": 7759,
       "error": null
     },
     {
       "hotel": "intercontinental-phuket",
       "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
       "rates": [
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 658.0
+          "rate": 663.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 765.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 767.0
+          "rate": 775.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 771.0
+          "rate": 779.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 779.0
         }
       ],
-      "min_rate": 658.0,
+      "min_rate": 663.0,
       "min_site": "Agoda.com",
-      "total": 5264,
-      "total_pln": 23420,
+      "total": 3315,
+      "total_pln": 14748,
       "error": null
     },
     {
       "hotel": "jw-marriott-mai-khao",
       "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 467.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 484.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 488.0
+        }
+      ],
+      "min_rate": 467.0,
+      "min_site": "Agoda.com",
+      "total": 2335,
+      "total_pln": 10388,
+      "error": null
+    },
+    {
+      "hotel": "indigo-patong",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 220.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 272.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 274.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 274.0
+        }
+      ],
+      "min_rate": 220.0,
+      "min_site": "Agoda.com",
+      "total": 1100,
+      "total_pln": 4894,
+      "error": null
+    },
+    {
+      "hotel": "intercontinental-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
       "chk_out": "2027-01-31",
-      "nights": 8,
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 660.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 771.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 775.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 775.0
+        }
+      ],
+      "min_rate": 660.0,
+      "min_site": "Agoda.com",
+      "total": 3960,
+      "total_pln": 17618,
+      "error": null
+    },
+    {
+      "hotel": "jw-marriott-mai-khao",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 467.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 484.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 488.0
+        }
+      ],
+      "min_rate": 467.0,
+      "min_site": "Agoda.com",
+      "total": 2802,
+      "total_pln": 12466,
+      "error": null
+    },
+    {
+      "hotel": "indigo-patong",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 219.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 271.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 272.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 273.0
+        }
+      ],
+      "min_rate": 219.0,
+      "min_site": "Agoda.com",
+      "total": 1314,
+      "total_pln": 5846,
+      "error": null
+    },
+    {
+      "hotel": "intercontinental-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-02-01",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 651.0
+        },
+        {
+          "code": "IHG",
+          "name": "IHG",
+          "rate": 760.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 764.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 764.0
+        }
+      ],
+      "min_rate": 651.0,
+      "min_site": "Agoda.com",
+      "total": 4557,
+      "total_pln": 20274,
+      "error": null
+    },
+    {
+      "hotel": "jw-marriott-mai-khao",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-02-01",
+      "nights": 7,
       "rates": [
         {
           "code": "Agoda",
@@ -2446,748 +3176,48 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 493.0
+          "rate": 495.0
         }
       ],
       "min_rate": 474.0,
       "min_site": "Agoda.com",
-      "total": 3792,
-      "total_pln": 16871,
+      "total": 3318,
+      "total_pln": 14762,
       "error": null
     },
     {
       "hotel": "indigo-patong",
       "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-02-01",
+      "nights": 7,
       "rates": [
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 220.0
+          "rate": 218.0
         },
         {
           "code": "IHG",
           "name": "IHG",
-          "rate": 272.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 273.0
+          "rate": 270.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 274.0
-        }
-      ],
-      "min_rate": 220.0,
-      "min_site": "Agoda.com",
-      "total": 1760,
-      "total_pln": 7830,
-      "error": null
-    },
-    {
-      "hotel": "intercontinental-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 651.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 758.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 760.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 764.0
-        }
-      ],
-      "min_rate": 651.0,
-      "min_site": "Agoda.com",
-      "total": 5859,
-      "total_pln": 26067,
-      "error": null
-    },
-    {
-      "hotel": "jw-marriott-mai-khao",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 478.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 494.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 497.0
-        }
-      ],
-      "min_rate": 478.0,
-      "min_site": "Agoda.com",
-      "total": 4302,
-      "total_pln": 19140,
-      "error": null
-    },
-    {
-      "hotel": "indigo-patong",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 220.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
           "rate": 271.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 272.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 273.0
         }
       ],
-      "min_rate": 220.0,
+      "min_rate": 218.0,
       "min_site": "Agoda.com",
-      "total": 1980,
-      "total_pln": 8809,
-      "error": null
-    },
-    {
-      "hotel": "intercontinental-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 657.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 764.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 766.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 770.0
-        }
-      ],
-      "min_rate": 657.0,
-      "min_site": "Agoda.com",
-      "total": 3942,
-      "total_pln": 17538,
-      "error": null
-    },
-    {
-      "hotel": "jw-marriott-mai-khao",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 473.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 489.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 492.0
-        }
-      ],
-      "min_rate": 473.0,
-      "min_site": "Agoda.com",
-      "total": 2838,
-      "total_pln": 12626,
-      "error": null
-    },
-    {
-      "hotel": "indigo-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 221.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 273.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 274.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 275.0
-        }
-      ],
-      "min_rate": 221.0,
-      "min_site": "Agoda.com",
-      "total": 1326,
-      "total_pln": 5899,
-      "error": null
-    },
-    {
-      "hotel": "intercontinental-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 655.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 763.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 764.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 769.0
-        }
-      ],
-      "min_rate": 655.0,
-      "min_site": "Agoda.com",
-      "total": 4585,
-      "total_pln": 20399,
-      "error": null
-    },
-    {
-      "hotel": "jw-marriott-mai-khao",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 472.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 489.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 492.0
-        }
-      ],
-      "min_rate": 472.0,
-      "min_site": "Agoda.com",
-      "total": 3304,
-      "total_pln": 14699,
-      "error": null
-    },
-    {
-      "hotel": "indigo-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 220.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 272.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 273.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 274.0
-        }
-      ],
-      "min_rate": 220.0,
-      "min_site": "Agoda.com",
-      "total": 1540,
-      "total_pln": 6851,
-      "error": null
-    },
-    {
-      "hotel": "intercontinental-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 648.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 755.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 756.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 761.0
-        }
-      ],
-      "min_rate": 648.0,
-      "min_site": "Agoda.com",
-      "total": 5184,
-      "total_pln": 23064,
-      "error": null
-    },
-    {
-      "hotel": "jw-marriott-mai-khao",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 477.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 494.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 496.0
-        }
-      ],
-      "min_rate": 477.0,
-      "min_site": "Agoda.com",
-      "total": 3816,
-      "total_pln": 16977,
-      "error": null
-    },
-    {
-      "hotel": "indigo-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 220.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 271.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 272.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 273.0
-        }
-      ],
-      "min_rate": 220.0,
-      "min_site": "Agoda.com",
-      "total": 1760,
-      "total_pln": 7830,
-      "error": null
-    },
-    {
-      "hotel": "intercontinental-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 668.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 778.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 780.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 784.0
-        }
-      ],
-      "min_rate": 668.0,
-      "min_site": "Agoda.com",
-      "total": 3340,
-      "total_pln": 14860,
-      "error": null
-    },
-    {
-      "hotel": "jw-marriott-mai-khao",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 470.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 487.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 490.0
-        }
-      ],
-      "min_rate": 470.0,
-      "min_site": "Agoda.com",
-      "total": 2350,
-      "total_pln": 10455,
-      "error": null
-    },
-    {
-      "hotel": "indigo-patong",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 221.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 273.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 274.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 275.0
-        }
-      ],
-      "min_rate": 221.0,
-      "min_site": "Agoda.com",
-      "total": 1105,
-      "total_pln": 4916,
-      "error": null
-    },
-    {
-      "hotel": "intercontinental-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 664.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 774.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 775.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 780.0
-        }
-      ],
-      "min_rate": 664.0,
-      "min_site": "Agoda.com",
-      "total": 3984,
-      "total_pln": 17725,
-      "error": null
-    },
-    {
-      "hotel": "jw-marriott-mai-khao",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 470.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 487.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 490.0
-        }
-      ],
-      "min_rate": 470.0,
-      "min_site": "Agoda.com",
-      "total": 2820,
-      "total_pln": 12546,
-      "error": null
-    },
-    {
-      "hotel": "indigo-patong",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 220.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 272.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 272.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 274.0
-        }
-      ],
-      "min_rate": 220.0,
-      "min_site": "Agoda.com",
-      "total": 1320,
-      "total_pln": 5873,
-      "error": null
-    },
-    {
-      "hotel": "intercontinental-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-02-01",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 655.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 763.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 764.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 769.0
-        }
-      ],
-      "min_rate": 655.0,
-      "min_site": "Agoda.com",
-      "total": 4585,
-      "total_pln": 20399,
-      "error": null
-    },
-    {
-      "hotel": "jw-marriott-mai-khao",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-02-01",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 477.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 492.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 496.0
-        }
-      ],
-      "min_rate": 477.0,
-      "min_site": "Agoda.com",
-      "total": 3339,
-      "total_pln": 14855,
-      "error": null
-    },
-    {
-      "hotel": "indigo-patong",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-02-01",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 219.0
-        },
-        {
-          "code": "IHG",
-          "name": "IHG",
-          "rate": 271.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 271.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 273.0
-        }
-      ],
-      "min_rate": 219.0,
-      "min_site": "Agoda.com",
-      "total": 1533,
-      "total_pln": 6820,
+      "total": 1526,
+      "total_pln": 6789,
       "error": null
     }
   ],
