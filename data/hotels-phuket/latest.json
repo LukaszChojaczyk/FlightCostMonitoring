@@ -1,9 +1,9 @@
 {
   "source": "xotelo (Tripadvisor rates)",
-  "fetched_at": "2026-12-06T16:47:51+00:00",
+  "fetched_at": "2026-12-07T21:22:37+00:00",
   "currency": "EUR",
-  "pln_rate": 4.449,
-  "pln_rate_source": "NBP table 236/A/NBP/2026 of 2026-12-04",
+  "pln_rate": 4.4395,
+  "pln_rate_source": "NBP table 237/A/NBP/2026 of 2026-12-07",
   "guests": {
     "rooms": 1,
     "adults": 3,
@@ -31,8 +31,8 @@
       "tripadvisor_name": "Mövenpick Phuket Bangtao",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g2400063-d1503568-Reviews-Movenpick_Phuket_Bangtao-Bang_Tao_Beach_Choeng_Thale_Thalang_District_Phuket.html",
       "rating": 4.7,
-      "reviews": 1176,
-      "popularity_rank": 104,
+      "reviews": 1177,
+      "popularity_rank": 103,
       "typical_price_range": null
     },
     {
@@ -53,7 +53,7 @@
       "tripadvisor_name": "InterContinental Phuket Resort by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1379324-d16711842-Reviews-InterContinental_Phuket_Resort_by_IHG-Kamala_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 2861,
+      "reviews": 2863,
       "popularity_rank": 46,
       "typical_price_range": null
     },
@@ -64,7 +64,7 @@
       "tripadvisor_name": "Hyatt Regency Phuket Resort",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1379324-d5861493-Reviews-Hyatt_Regency_Phuket_Resort-Kamala_Kathu_Phuket.html",
       "rating": 4.6,
-      "reviews": 1697,
+      "reviews": 1698,
       "popularity_rank": 136,
       "typical_price_range": null
     },
@@ -75,8 +75,8 @@
       "tripadvisor_name": "Pullman Phuket Arcadia Naithon Beach",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g2315813-d3217202-Reviews-Pullman_Phuket_Arcadia_Naithon_Beach-Sakhu_Thalang_District_Phuket.html",
       "rating": 4.6,
-      "reviews": 4677,
-      "popularity_rank": 55,
+      "reviews": 4678,
+      "popularity_rank": 56,
       "typical_price_range": null
     },
     {
@@ -97,7 +97,7 @@
       "tripadvisor_name": "JW Marriott Phuket Resort & Spa",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1223683-d519702-Reviews-JW_Marriott_Phuket_Resort_Spa-Mai_Khao_Thalang_District_Phuket.html",
       "rating": 4.7,
-      "reviews": 8175,
+      "reviews": 8176,
       "popularity_rank": 235,
       "typical_price_range": null
     },
@@ -108,8 +108,8 @@
       "tripadvisor_name": "Amari Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d305178-Reviews-Amari_Phuket-Patong_Kathu_Phuket.html",
       "rating": 4.7,
-      "reviews": 11061,
-      "popularity_rank": 160,
+      "reviews": 11062,
+      "popularity_rank": 161,
       "typical_price_range": null
     },
     {
@@ -119,8 +119,8 @@
       "tripadvisor_name": "La Flora Resort Patong",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d1098621-Reviews-La_Flora_Resort_Patong-Patong_Kathu_Phuket.html",
       "rating": 4.5,
-      "reviews": 1263,
-      "popularity_rank": 51,
+      "reviews": 1264,
+      "popularity_rank": 50,
       "typical_price_range": null
     },
     {
@@ -130,8 +130,8 @@
       "tripadvisor_name": "Kalima Resort & Spa Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d2542406-Reviews-Kalima_Resort_Spa_Phuket-Patong_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 1594,
-      "popularity_rank": 22,
+      "reviews": 1597,
+      "popularity_rank": 23,
       "typical_price_range": null
     },
     {
@@ -141,7 +141,7 @@
       "tripadvisor_name": "Hotel Indigo Phuket Patong by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d14076704-Reviews-Hotel_Indigo_Phuket_Patong_by_IHG-Patong_Kathu_Phuket.html",
       "rating": 4.9,
-      "reviews": 2060,
+      "reviews": 2064,
       "popularity_rank": 6,
       "typical_price_range": null
     }
@@ -187,13 +187,13 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 399.0
+          "rate": 413.0
         }
       ],
       "min_rate": 344.0,
       "min_site": "Agoda.com",
       "total": 2408,
-      "total_pln": 10713,
+      "total_pln": 10690,
       "error": null
     },
     {
@@ -205,25 +205,25 @@
       "nights": 7,
       "rates": [
         {
-          "code": "DerbySoft",
-          "name": "Amari.com",
-          "rate": 238.0
-        },
-        {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 239.0
+          "rate": 260.0
+        },
+        {
+          "code": "DerbySoft",
+          "name": "Amari.com",
+          "rate": 290.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 254.0
+          "rate": 290.0
         }
       ],
-      "min_rate": 238.0,
-      "min_site": "Amari.com",
-      "total": 1666,
-      "total_pln": 7412,
+      "min_rate": 260.0,
+      "min_site": "Booking.com",
+      "total": 1820,
+      "total_pln": 8080,
       "error": null
     },
     {
@@ -272,7 +272,7 @@
       "min_rate": 344.0,
       "min_site": "Agoda.com",
       "total": 2752,
-      "total_pln": 12244,
+      "total_pln": 12218,
       "error": null
     },
     {
@@ -286,23 +286,23 @@
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 212.0
+          "rate": 259.0
         },
         {
           "code": "DerbySoft",
           "name": "Amari.com",
-          "rate": 237.0
+          "rate": 289.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 253.0
+          "rate": 289.0
         }
       ],
-      "min_rate": 212.0,
+      "min_rate": 259.0,
       "min_site": "Booking.com",
-      "total": 1696,
-      "total_pln": 7546,
+      "total": 2072,
+      "total_pln": 9199,
       "error": null
     },
     {
@@ -351,7 +351,7 @@
       "min_rate": 366.0,
       "min_site": "Trip.com",
       "total": 3294,
-      "total_pln": 14655,
+      "total_pln": 14624,
       "error": null
     },
     {
@@ -365,23 +365,23 @@
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 212.0
+          "rate": 259.0
         },
         {
           "code": "DerbySoft",
           "name": "Amari.com",
-          "rate": 236.0
+          "rate": 288.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 252.0
+          "rate": 289.0
         }
       ],
-      "min_rate": 212.0,
+      "min_rate": 259.0,
       "min_site": "Booking.com",
-      "total": 1908,
-      "total_pln": 8489,
+      "total": 2331,
+      "total_pln": 10348,
       "error": null
     },
     {
@@ -420,7 +420,7 @@
       "min_rate": 344.0,
       "min_site": "Agoda.com",
       "total": 2064,
-      "total_pln": 9183,
+      "total_pln": 9163,
       "error": null
     },
     {
@@ -432,14 +432,14 @@
       "nights": 6,
       "rates": [
         {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 212.0
+        },
+        {
           "code": "DerbySoft",
           "name": "Amari.com",
           "rate": 236.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 237.0
         },
         {
           "code": "Agoda",
@@ -447,10 +447,10 @@
           "rate": 252.0
         }
       ],
-      "min_rate": 236.0,
-      "min_site": "Amari.com",
-      "total": 1416,
-      "total_pln": 6300,
+      "min_rate": 212.0,
+      "min_site": "Booking.com",
+      "total": 1272,
+      "total_pln": 5647,
       "error": null
     },
     {
@@ -499,7 +499,7 @@
       "min_rate": 344.0,
       "min_site": "Agoda.com",
       "total": 2408,
-      "total_pln": 10713,
+      "total_pln": 10690,
       "error": null
     },
     {
@@ -511,25 +511,25 @@
       "nights": 7,
       "rates": [
         {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 211.0
+        },
+        {
           "code": "DerbySoft",
           "name": "Amari.com",
           "rate": 235.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 236.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 251.0
+          "rate": 250.0
         }
       ],
-      "min_rate": 235.0,
-      "min_site": "Amari.com",
-      "total": 1645,
-      "total_pln": 7319,
+      "min_rate": 211.0,
+      "min_site": "Booking.com",
+      "total": 1477,
+      "total_pln": 6557,
       "error": null
     },
     {
@@ -560,11 +560,6 @@
           "rate": 344.0
         },
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 369.0
-        },
-        {
           "code": "Hyatt",
           "name": "Hyatt.com",
           "rate": 396.0
@@ -573,12 +568,17 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 399.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 399.0
         }
       ],
       "min_rate": 344.0,
       "min_site": "Agoda.com",
       "total": 2752,
-      "total_pln": 12244,
+      "total_pln": 12218,
       "error": null
     },
     {
@@ -590,25 +590,25 @@
       "nights": 8,
       "rates": [
         {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 210.0
+        },
+        {
           "code": "DerbySoft",
           "name": "Amari.com",
           "rate": 234.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 236.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 250.0
+          "rate": 251.0
         }
       ],
-      "min_rate": 234.0,
-      "min_site": "Amari.com",
-      "total": 1872,
-      "total_pln": 8329,
+      "min_rate": 210.0,
+      "min_site": "Booking.com",
+      "total": 1680,
+      "total_pln": 7458,
       "error": null
     },
     {
@@ -647,7 +647,7 @@
       "min_rate": 321.0,
       "min_site": "Agoda.com",
       "total": 1605,
-      "total_pln": 7141,
+      "total_pln": 7125,
       "error": null
     },
     {
@@ -659,25 +659,25 @@
       "nights": 5,
       "rates": [
         {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 209.0
+        },
+        {
           "code": "DerbySoft",
           "name": "Amari.com",
           "rate": 233.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 235.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 249.0
+          "rate": 250.0
         }
       ],
-      "min_rate": 233.0,
-      "min_site": "Amari.com",
-      "total": 1165,
-      "total_pln": 5183,
+      "min_rate": 209.0,
+      "min_site": "Booking.com",
+      "total": 1045,
+      "total_pln": 4639,
       "error": null
     },
     {
@@ -716,7 +716,7 @@
       "min_rate": 321.0,
       "min_site": "Agoda.com",
       "total": 1926,
-      "total_pln": 8569,
+      "total_pln": 8550,
       "error": null
     },
     {
@@ -728,25 +728,25 @@
       "nights": 6,
       "rates": [
         {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 209.0
+        },
+        {
           "code": "DerbySoft",
           "name": "Amari.com",
           "rate": 233.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 234.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 247.0
+          "rate": 249.0
         }
       ],
-      "min_rate": 233.0,
-      "min_site": "Amari.com",
-      "total": 1398,
-      "total_pln": 6220,
+      "min_rate": 209.0,
+      "min_site": "Booking.com",
+      "total": 1254,
+      "total_pln": 5567,
       "error": null
     },
     {
@@ -795,7 +795,7 @@
       "min_rate": 321.0,
       "min_site": "Agoda.com",
       "total": 2247,
-      "total_pln": 9997,
+      "total_pln": 9976,
       "error": null
     },
     {
@@ -807,25 +807,25 @@
       "nights": 7,
       "rates": [
         {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 208.0
+        },
+        {
           "code": "DerbySoft",
           "name": "Amari.com",
           "rate": 232.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 234.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 248.0
+          "rate": 247.0
         }
       ],
-      "min_rate": 232.0,
-      "min_site": "Amari.com",
-      "total": 1624,
-      "total_pln": 7225,
+      "min_rate": 208.0,
+      "min_site": "Booking.com",
+      "total": 1456,
+      "total_pln": 6464,
       "error": null
     },
     {
@@ -839,7 +839,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1213.0
+          "rate": 1214.0
         },
         {
           "code": "BookingCom",
@@ -847,10 +847,10 @@
           "rate": 1222.0
         }
       ],
-      "min_rate": 1213.0,
+      "min_rate": 1214.0,
       "min_site": "Agoda.com",
-      "total": 8491,
-      "total_pln": 37776,
+      "total": 8498,
+      "total_pln": 37727,
       "error": null
     },
     {
@@ -862,30 +862,30 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 429.0
-        },
-        {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 430.0
+          "rate": 433.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 475.0
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 433.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 476.0
+          "rate": 477.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 479.0
         }
       ],
-      "min_rate": 429.0,
-      "min_site": "Agoda.com",
-      "total": 3003,
-      "total_pln": 13360,
+      "min_rate": 433.0,
+      "min_site": "Pullman",
+      "total": 3031,
+      "total_pln": 13456,
       "error": null
     },
     {
@@ -899,13 +899,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 380.0
+          "rate": 385.0
         }
       ],
-      "min_rate": 380.0,
+      "min_rate": 385.0,
       "min_site": "Agoda.com",
-      "total": 2660,
-      "total_pln": 11834,
+      "total": 2695,
+      "total_pln": 11964,
       "error": null
     },
     {
@@ -924,7 +924,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1213.0
+          "rate": 1214.0
         },
         {
           "code": "BookingCom",
@@ -935,7 +935,7 @@
       "min_rate": 1104.0,
       "min_site": "Movenpick",
       "total": 8832,
-      "total_pln": 39294,
+      "total_pln": 39210,
       "error": null
     },
     {
@@ -949,28 +949,28 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 424.0
+          "rate": 427.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 424.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 469.0
+          "rate": 428.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 469.0
+          "rate": 472.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 473.0
         }
       ],
-      "min_rate": 424.0,
+      "min_rate": 427.0,
       "min_site": "Pullman",
-      "total": 3392,
-      "total_pln": 15091,
+      "total": 3416,
+      "total_pln": 15165,
       "error": null
     },
     {
@@ -984,13 +984,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 377.0
+          "rate": 428.0
         }
       ],
-      "min_rate": 377.0,
+      "min_rate": 428.0,
       "min_site": "Agoda.com",
-      "total": 3016,
-      "total_pln": 13418,
+      "total": 3424,
+      "total_pln": 15201,
       "error": null
     },
     {
@@ -1009,7 +1009,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1213.0
+          "rate": 1214.0
         },
         {
           "code": "BookingCom",
@@ -1020,7 +1020,7 @@
       "min_rate": 1104.0,
       "min_site": "Movenpick",
       "total": 9936,
-      "total_pln": 44205,
+      "total_pln": 44111,
       "error": null
     },
     {
@@ -1034,28 +1034,28 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 420.0
+          "rate": 423.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 420.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 465.0
+          "rate": 423.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 465.0
+          "rate": 467.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 468.0
         }
       ],
-      "min_rate": 420.0,
+      "min_rate": 423.0,
       "min_site": "Pullman",
-      "total": 3780,
-      "total_pln": 16817,
+      "total": 3807,
+      "total_pln": 16901,
       "error": null
     },
     {
@@ -1069,13 +1069,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 375.0
+          "rate": 392.0
         }
       ],
-      "min_rate": 375.0,
+      "min_rate": 392.0,
       "min_site": "Agoda.com",
-      "total": 3375,
-      "total_pln": 15015,
+      "total": 3528,
+      "total_pln": 15663,
       "error": null
     },
     {
@@ -1089,7 +1089,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1289.0
+          "rate": 1290.0
         },
         {
           "code": "BookingCom",
@@ -1097,10 +1097,10 @@
           "rate": 1298.0
         }
       ],
-      "min_rate": 1289.0,
+      "min_rate": 1290.0,
       "min_site": "Agoda.com",
-      "total": 7734,
-      "total_pln": 34409,
+      "total": 7740,
+      "total_pln": 34362,
       "error": null
     },
     {
@@ -1130,7 +1130,7 @@
       "min_rate": 415.0,
       "min_site": "Pullman",
       "total": 2490,
-      "total_pln": 11078,
+      "total_pln": 11054,
       "error": null
     },
     {
@@ -1158,7 +1158,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1213.0
+          "rate": 1214.0
         },
         {
           "code": "BookingCom",
@@ -1166,10 +1166,10 @@
           "rate": 1222.0
         }
       ],
-      "min_rate": 1213.0,
+      "min_rate": 1214.0,
       "min_site": "Agoda.com",
-      "total": 8491,
-      "total_pln": 37776,
+      "total": 8498,
+      "total_pln": 37727,
       "error": null
     },
     {
@@ -1183,28 +1183,28 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 392.0
+          "rate": 396.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 392.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 433.0
+          "rate": 396.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 434.0
+          "rate": 436.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 438.0
         }
       ],
-      "min_rate": 392.0,
+      "min_rate": 396.0,
       "min_site": "Pullman",
-      "total": 2744,
-      "total_pln": 12208,
+      "total": 2772,
+      "total_pln": 12306,
       "error": null
     },
     {
@@ -1218,13 +1218,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 377.0
+          "rate": 380.0
         }
       ],
-      "min_rate": 377.0,
+      "min_rate": 380.0,
       "min_site": "Agoda.com",
-      "total": 2639,
-      "total_pln": 11741,
+      "total": 2660,
+      "total_pln": 11809,
       "error": null
     },
     {
@@ -1243,7 +1243,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1213.0
+          "rate": 1214.0
         },
         {
           "code": "BookingCom",
@@ -1254,7 +1254,7 @@
       "min_rate": 1104.0,
       "min_site": "Movenpick",
       "total": 8832,
-      "total_pln": 39294,
+      "total_pln": 39210,
       "error": null
     },
     {
@@ -1268,28 +1268,28 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 391.0
+          "rate": 394.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 391.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 433.0
+          "rate": 394.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 433.0
+          "rate": 435.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 436.0
         }
       ],
-      "min_rate": 391.0,
+      "min_rate": 394.0,
       "min_site": "Pullman",
-      "total": 3128,
-      "total_pln": 13916,
+      "total": 3152,
+      "total_pln": 13993,
       "error": null
     },
     {
@@ -1303,13 +1303,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 374.0
+          "rate": 391.0
         }
       ],
-      "min_rate": 374.0,
+      "min_rate": 391.0,
       "min_site": "Agoda.com",
-      "total": 2992,
-      "total_pln": 13311,
+      "total": 3128,
+      "total_pln": 13887,
       "error": null
     },
     {
@@ -1323,7 +1323,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1289.0
+          "rate": 1290.0
         },
         {
           "code": "BookingCom",
@@ -1331,10 +1331,10 @@
           "rate": 1298.0
         }
       ],
-      "min_rate": 1289.0,
+      "min_rate": 1290.0,
       "min_site": "Agoda.com",
-      "total": 6445,
-      "total_pln": 28674,
+      "total": 6450,
+      "total_pln": 28635,
       "error": null
     },
     {
@@ -1348,28 +1348,28 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 415.0
+          "rate": 412.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 415.0
+          "rate": 413.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 459.0
+          "rate": 456.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 460.0
+          "rate": 456.0
         }
       ],
-      "min_rate": 415.0,
+      "min_rate": 412.0,
       "min_site": "Pullman",
-      "total": 2075,
-      "total_pln": 9232,
+      "total": 2060,
+      "total_pln": 9145,
       "error": null
     },
     {
@@ -1397,7 +1397,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1289.0
+          "rate": 1290.0
         },
         {
           "code": "BookingCom",
@@ -1405,10 +1405,10 @@
           "rate": 1298.0
         }
       ],
-      "min_rate": 1289.0,
+      "min_rate": 1290.0,
       "min_site": "Agoda.com",
-      "total": 7734,
-      "total_pln": 34409,
+      "total": 7740,
+      "total_pln": 34362,
       "error": null
     },
     {
@@ -1422,23 +1422,23 @@
         {
           "code": "Accor",
           "name": "Pullman",
-          "rate": 414.0
+          "rate": 413.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 414.0
+          "rate": 413.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 458.0
+          "rate": 457.0
         }
       ],
-      "min_rate": 414.0,
+      "min_rate": 413.0,
       "min_site": "Pullman",
-      "total": 2484,
-      "total_pln": 11051,
+      "total": 2478,
+      "total_pln": 11001,
       "error": null
     },
     {
@@ -1466,7 +1466,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 1213.0
+          "rate": 1214.0
         },
         {
           "code": "BookingCom",
@@ -1474,10 +1474,10 @@
           "rate": 1222.0
         }
       ],
-      "min_rate": 1213.0,
+      "min_rate": 1214.0,
       "min_site": "Agoda.com",
-      "total": 8491,
-      "total_pln": 37776,
+      "total": 8498,
+      "total_pln": 37727,
       "error": null
     },
     {
@@ -1489,30 +1489,30 @@
       "nights": 7,
       "rates": [
         {
+          "code": "Accor",
+          "name": "Pullman",
+          "rate": 389.0
+        },
+        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 390.0
         },
         {
-          "code": "Accor",
-          "name": "Pullman",
-          "rate": 391.0
-        },
-        {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 432.0
+          "rate": 431.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 432.0
+          "rate": 431.0
         }
       ],
-      "min_rate": 390.0,
-      "min_site": "Agoda.com",
-      "total": 2730,
-      "total_pln": 12146,
+      "min_rate": 389.0,
+      "min_site": "Pullman",
+      "total": 2723,
+      "total_pln": 12089,
       "error": null
     },
     {
@@ -1526,13 +1526,13 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 373.0
+          "rate": 378.0
         }
       ],
-      "min_rate": 373.0,
+      "min_rate": 378.0,
       "min_site": "Agoda.com",
-      "total": 2611,
-      "total_pln": 11616,
+      "total": 2646,
+      "total_pln": 11747,
       "error": null
     },
     {
@@ -1562,7 +1562,7 @@
       "min_rate": 466.0,
       "min_site": "Agoda.com",
       "total": 3262,
-      "total_pln": 14513,
+      "total_pln": 14482,
       "error": null
     },
     {
@@ -1572,546 +1572,6 @@
       "chk_in": "2027-01-23",
       "chk_out": "2027-01-30",
       "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 367.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 444.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 447.0
-        }
-      ],
-      "min_rate": 367.0,
-      "min_site": "Agoda.com",
-      "total": 2569,
-      "total_pln": 11429,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-30",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 252.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 257.0
-        }
-      ],
-      "min_rate": 252.0,
-      "min_site": "Agoda.com",
-      "total": 1764,
-      "total_pln": 7848,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 461.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 461.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1181.0
-        }
-      ],
-      "min_rate": 461.0,
-      "min_site": "Agoda.com",
-      "total": 3688,
-      "total_pln": 16408,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 367.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 444.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 447.0
-        }
-      ],
-      "min_rate": 367.0,
-      "min_site": "Agoda.com",
-      "total": 2936,
-      "total_pln": 13062,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-01-31",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 255.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 280.0
-        }
-      ],
-      "min_rate": 255.0,
-      "min_site": "Agoda.com",
-      "total": 2040,
-      "total_pln": 9076,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 458.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 458.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1158.0
-        }
-      ],
-      "min_rate": 458.0,
-      "min_site": "Agoda.com",
-      "total": 4122,
-      "total_pln": 18339,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 367.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 444.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 447.0
-        }
-      ],
-      "min_rate": 367.0,
-      "min_site": "Agoda.com",
-      "total": 3303,
-      "total_pln": 14695,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-23",
-      "chk_in": "2027-01-23",
-      "chk_out": "2027-02-01",
-      "nights": 9,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 259.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 280.0
-        }
-      ],
-      "min_rate": 259.0,
-      "min_site": "Agoda.com",
-      "total": 2331,
-      "total_pln": 10371,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 495.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 495.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1331.0
-        }
-      ],
-      "min_rate": 495.0,
-      "min_site": "Agoda.com",
-      "total": 2970,
-      "total_pln": 13214,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 367.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 444.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 447.0
-        }
-      ],
-      "min_rate": 367.0,
-      "min_site": "Agoda.com",
-      "total": 2202,
-      "total_pln": 9797,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-30",
-      "nights": 6,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 254.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 280.0
-        }
-      ],
-      "min_rate": 254.0,
-      "min_site": "Agoda.com",
-      "total": 1524,
-      "total_pln": 6780,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 485.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 485.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1251.0
-        }
-      ],
-      "min_rate": 485.0,
-      "min_site": "Agoda.com",
-      "total": 3395,
-      "total_pln": 15104,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 367.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 444.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 447.0
-        }
-      ],
-      "min_rate": 367.0,
-      "min_site": "Agoda.com",
-      "total": 2569,
-      "total_pln": 11429,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-01-31",
-      "nights": 7,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 256.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 256.0
-        }
-      ],
-      "min_rate": 256.0,
-      "min_site": "Booking.com",
-      "total": 1792,
-      "total_pln": 7973,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 478.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 478.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1217.0
-        }
-      ],
-      "min_rate": 478.0,
-      "min_site": "Booking.com",
-      "total": 3824,
-      "total_pln": 17013,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 367.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 444.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 444.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "LeMeridien.com",
-          "rate": 447.0
-        }
-      ],
-      "min_rate": 367.0,
-      "min_site": "Agoda.com",
-      "total": 2936,
-      "total_pln": 13062,
-      "error": null
-    },
-    {
-      "hotel": "kalima-patong",
-      "stay": "middle",
-      "date": "2027-01-24",
-      "chk_in": "2027-01-24",
-      "chk_out": "2027-02-01",
-      "nights": 8,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 259.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 280.0
-        }
-      ],
-      "min_rate": 259.0,
-      "min_site": "Agoda.com",
-      "total": 2072,
-      "total_pln": 9218,
-      "error": null
-    },
-    {
-      "hotel": "angsana-laguna",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 460.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 460.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 1266.0
-        }
-      ],
-      "min_rate": 460.0,
-      "min_site": "Agoda.com",
-      "total": 2300,
-      "total_pln": 10233,
-      "error": null
-    },
-    {
-      "hotel": "le-meridien-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
       "rates": [
         {
           "code": "Agoda",
@@ -2141,8 +1601,543 @@
       ],
       "min_rate": 367.0,
       "min_site": "Agoda.com",
+      "total": 2569,
+      "total_pln": 11405,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-30",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 284.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 304.0
+        }
+      ],
+      "min_rate": 284.0,
+      "min_site": "Agoda.com",
+      "total": 1988,
+      "total_pln": 8826,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 461.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 462.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1181.0
+        }
+      ],
+      "min_rate": 461.0,
+      "min_site": "Booking.com",
+      "total": 3688,
+      "total_pln": 16373,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2936,
+      "total_pln": 13034,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-01-31",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 284.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 304.0
+        }
+      ],
+      "min_rate": 284.0,
+      "min_site": "Agoda.com",
+      "total": 2272,
+      "total_pln": 10087,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 458.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 458.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1158.0
+        }
+      ],
+      "min_rate": 458.0,
+      "min_site": "Agoda.com",
+      "total": 4122,
+      "total_pln": 18300,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 3303,
+      "total_pln": 14664,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-23",
+      "chk_in": "2027-01-23",
+      "chk_out": "2027-02-01",
+      "nights": 9,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 284.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 304.0
+        }
+      ],
+      "min_rate": 284.0,
+      "min_site": "Agoda.com",
+      "total": 2556,
+      "total_pln": 11347,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 495.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 496.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1331.0
+        }
+      ],
+      "min_rate": 495.0,
+      "min_site": "Booking.com",
+      "total": 2970,
+      "total_pln": 13185,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2202,
+      "total_pln": 9776,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-30",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 284.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 304.0
+        }
+      ],
+      "min_rate": 284.0,
+      "min_site": "Agoda.com",
+      "total": 1704,
+      "total_pln": 7565,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 485.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 485.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1251.0
+        }
+      ],
+      "min_rate": 485.0,
+      "min_site": "Booking.com",
+      "total": 3395,
+      "total_pln": 15072,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2569,
+      "total_pln": 11405,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-01-31",
+      "nights": 7,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 284.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 304.0
+        }
+      ],
+      "min_rate": 284.0,
+      "min_site": "Agoda.com",
+      "total": 1988,
+      "total_pln": 8826,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 478.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 478.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1217.0
+        }
+      ],
+      "min_rate": 478.0,
+      "min_site": "Booking.com",
+      "total": 3824,
+      "total_pln": 16977,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
+      "total": 2936,
+      "total_pln": 13034,
+      "error": null
+    },
+    {
+      "hotel": "kalima-patong",
+      "stay": "middle",
+      "date": "2027-01-24",
+      "chk_in": "2027-01-24",
+      "chk_out": "2027-02-01",
+      "nights": 8,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 284.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 304.0
+        }
+      ],
+      "min_rate": 284.0,
+      "min_site": "Agoda.com",
+      "total": 2272,
+      "total_pln": 10087,
+      "error": null
+    },
+    {
+      "hotel": "angsana-laguna",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 460.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 461.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1266.0
+        }
+      ],
+      "min_rate": 460.0,
+      "min_site": "Booking.com",
+      "total": 2300,
+      "total_pln": 10211,
+      "error": null
+    },
+    {
+      "hotel": "le-meridien-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 367.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 444.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 444.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "LeMeridien.com",
+          "rate": 447.0
+        }
+      ],
+      "min_rate": 367.0,
+      "min_site": "Agoda.com",
       "total": 1835,
-      "total_pln": 8164,
+      "total_pln": 8146,
       "error": null
     },
     {
@@ -2156,18 +2151,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 255.0
+          "rate": 284.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 280.0
+          "rate": 304.0
         }
       ],
-      "min_rate": 255.0,
+      "min_rate": 284.0,
       "min_site": "Agoda.com",
-      "total": 1275,
-      "total_pln": 5672,
+      "total": 1420,
+      "total_pln": 6304,
       "error": null
     },
     {
@@ -2197,7 +2192,7 @@
       "min_rate": 453.0,
       "min_site": "Agoda.com",
       "total": 2718,
-      "total_pln": 12092,
+      "total_pln": 12067,
       "error": null
     },
     {
@@ -2232,7 +2227,7 @@
       "min_rate": 367.0,
       "min_site": "Agoda.com",
       "total": 2202,
-      "total_pln": 9797,
+      "total_pln": 9776,
       "error": null
     },
     {
@@ -2246,18 +2241,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 258.0
+          "rate": 284.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 280.0
+          "rate": 304.0
         }
       ],
-      "min_rate": 258.0,
+      "min_rate": 284.0,
       "min_site": "Agoda.com",
-      "total": 1548,
-      "total_pln": 6887,
+      "total": 1704,
+      "total_pln": 7565,
       "error": null
     },
     {
@@ -2269,13 +2264,13 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
+          "code": "BookingCom",
+          "name": "Booking.com",
           "rate": 448.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
+          "code": "Agoda",
+          "name": "Agoda.com",
           "rate": 448.0
         },
         {
@@ -2285,9 +2280,9 @@
         }
       ],
       "min_rate": 448.0,
-      "min_site": "Agoda.com",
+      "min_site": "Booking.com",
       "total": 3136,
-      "total_pln": 13952,
+      "total_pln": 13922,
       "error": null
     },
     {
@@ -2322,7 +2317,7 @@
       "min_rate": 367.0,
       "min_site": "Agoda.com",
       "total": 2569,
-      "total_pln": 11429,
+      "total_pln": 11405,
       "error": null
     },
     {
@@ -2336,18 +2331,18 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 259.0
+          "rate": 284.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 280.0
+          "rate": 304.0
         }
       ],
-      "min_rate": 259.0,
+      "min_rate": 284.0,
       "min_site": "Agoda.com",
-      "total": 1813,
-      "total_pln": 8066,
+      "total": 1988,
+      "total_pln": 8826,
       "error": null
     },
     {
@@ -2361,7 +2356,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 643.0
+          "rate": 644.0
         },
         {
           "code": "IHG",
@@ -2379,10 +2374,10 @@
           "rate": 769.0
         }
       ],
-      "min_rate": 643.0,
+      "min_rate": 644.0,
       "min_site": "Agoda.com",
-      "total": 4501,
-      "total_pln": 20025,
+      "total": 4508,
+      "total_pln": 20013,
       "error": null
     },
     {
@@ -2412,7 +2407,7 @@
       "min_rate": 472.0,
       "min_site": "Agoda.com",
       "total": 3304,
-      "total_pln": 14699,
+      "total_pln": 14668,
       "error": null
     },
     {
@@ -2447,7 +2442,7 @@
       "min_rate": 216.0,
       "min_site": "Agoda.com",
       "total": 1512,
-      "total_pln": 6727,
+      "total_pln": 6713,
       "error": null
     },
     {
@@ -2482,7 +2477,7 @@
       "min_rate": 642.0,
       "min_site": "Agoda.com",
       "total": 5136,
-      "total_pln": 22850,
+      "total_pln": 22801,
       "error": null
     },
     {
@@ -2496,7 +2491,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 471.0
+          "rate": 472.0
         },
         {
           "code": "BookingCom",
@@ -2509,9 +2504,9 @@
           "rate": 491.0
         }
       ],
-      "min_rate": 471.0,
+      "min_rate": 472.0,
       "min_site": "Agoda.com",
-      "total": 3768,
+      "total": 3776,
       "total_pln": 16764,
       "error": null
     },
@@ -2537,12 +2532,17 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 273.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 273.0
         }
       ],
       "min_rate": 215.0,
       "min_site": "Agoda.com",
       "total": 1720,
-      "total_pln": 7652,
+      "total_pln": 7636,
       "error": null
     },
     {
@@ -2556,7 +2556,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 635.0
+          "rate": 636.0
         },
         {
           "code": "IHG",
@@ -2571,13 +2571,13 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 759.0
+          "rate": 760.0
         }
       ],
-      "min_rate": 635.0,
+      "min_rate": 636.0,
       "min_site": "Agoda.com",
-      "total": 5715,
-      "total_pln": 25426,
+      "total": 5724,
+      "total_pln": 25412,
       "error": null
     },
     {
@@ -2607,7 +2607,7 @@
       "min_rate": 476.0,
       "min_site": "Agoda.com",
       "total": 4284,
-      "total_pln": 19060,
+      "total_pln": 19019,
       "error": null
     },
     {
@@ -2642,7 +2642,7 @@
       "min_rate": 215.0,
       "min_site": "Agoda.com",
       "total": 1935,
-      "total_pln": 8609,
+      "total_pln": 8590,
       "error": null
     },
     {
@@ -2677,7 +2677,7 @@
       "min_rate": 641.0,
       "min_site": "Agoda.com",
       "total": 3846,
-      "total_pln": 17111,
+      "total_pln": 17074,
       "error": null
     },
     {
@@ -2707,7 +2707,7 @@
       "min_rate": 470.0,
       "min_site": "Agoda.com",
       "total": 2820,
-      "total_pln": 12546,
+      "total_pln": 12519,
       "error": null
     },
     {
@@ -2742,7 +2742,7 @@
       "min_rate": 216.0,
       "min_site": "Agoda.com",
       "total": 1296,
-      "total_pln": 5766,
+      "total_pln": 5754,
       "error": null
     },
     {
@@ -2756,7 +2756,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 639.0
+          "rate": 640.0
         },
         {
           "code": "IHG",
@@ -2774,10 +2774,10 @@
           "rate": 765.0
         }
       ],
-      "min_rate": 639.0,
+      "min_rate": 640.0,
       "min_site": "Agoda.com",
-      "total": 4473,
-      "total_pln": 19900,
+      "total": 4480,
+      "total_pln": 19889,
       "error": null
     },
     {
@@ -2807,7 +2807,7 @@
       "min_rate": 470.0,
       "min_site": "Agoda.com",
       "total": 3290,
-      "total_pln": 14637,
+      "total_pln": 14606,
       "error": null
     },
     {
@@ -2842,7 +2842,7 @@
       "min_rate": 215.0,
       "min_site": "Agoda.com",
       "total": 1505,
-      "total_pln": 6696,
+      "total_pln": 6681,
       "error": null
     },
     {
@@ -2877,7 +2877,7 @@
       "min_rate": 633.0,
       "min_site": "Agoda.com",
       "total": 5064,
-      "total_pln": 22530,
+      "total_pln": 22482,
       "error": null
     },
     {
@@ -2907,7 +2907,7 @@
       "min_rate": 475.0,
       "min_site": "Agoda.com",
       "total": 3800,
-      "total_pln": 16906,
+      "total_pln": 16870,
       "error": null
     },
     {
@@ -2921,7 +2921,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 214.0
+          "rate": 215.0
         },
         {
           "code": "IHG",
@@ -2939,10 +2939,10 @@
           "rate": 272.0
         }
       ],
-      "min_rate": 214.0,
+      "min_rate": 215.0,
       "min_site": "Agoda.com",
-      "total": 1712,
-      "total_pln": 7617,
+      "total": 1720,
+      "total_pln": 7636,
       "error": null
     },
     {
@@ -2977,7 +2977,7 @@
       "min_rate": 652.0,
       "min_site": "Agoda.com",
       "total": 3260,
-      "total_pln": 14504,
+      "total_pln": 14473,
       "error": null
     },
     {
@@ -2991,7 +2991,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 467.0
+          "rate": 468.0
         },
         {
           "code": "BookingCom",
@@ -3004,9 +3004,9 @@
           "rate": 488.0
         }
       ],
-      "min_rate": 467.0,
+      "min_rate": 468.0,
       "min_site": "Agoda.com",
-      "total": 2335,
+      "total": 2340,
       "total_pln": 10388,
       "error": null
     },
@@ -3042,7 +3042,7 @@
       "min_rate": 216.0,
       "min_site": "Agoda.com",
       "total": 1080,
-      "total_pln": 4805,
+      "total_pln": 4795,
       "error": null
     },
     {
@@ -3056,7 +3056,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 648.0
+          "rate": 649.0
         },
         {
           "code": "IHG",
@@ -3074,10 +3074,10 @@
           "rate": 775.0
         }
       ],
-      "min_rate": 648.0,
+      "min_rate": 649.0,
       "min_site": "Agoda.com",
-      "total": 3888,
-      "total_pln": 17298,
+      "total": 3894,
+      "total_pln": 17287,
       "error": null
     },
     {
@@ -3091,7 +3091,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 467.0
+          "rate": 468.0
         },
         {
           "code": "BookingCom",
@@ -3104,9 +3104,9 @@
           "rate": 488.0
         }
       ],
-      "min_rate": 467.0,
+      "min_rate": 468.0,
       "min_site": "Agoda.com",
-      "total": 2802,
+      "total": 2808,
       "total_pln": 12466,
       "error": null
     },
@@ -3142,7 +3142,7 @@
       "min_rate": 215.0,
       "min_site": "Agoda.com",
       "total": 1290,
-      "total_pln": 5739,
+      "total_pln": 5727,
       "error": null
     },
     {
@@ -3156,7 +3156,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 639.0
+          "rate": 640.0
         },
         {
           "code": "IHG",
@@ -3174,10 +3174,10 @@
           "rate": 765.0
         }
       ],
-      "min_rate": 639.0,
+      "min_rate": 640.0,
       "min_site": "Agoda.com",
-      "total": 4473,
-      "total_pln": 19900,
+      "total": 4480,
+      "total_pln": 19889,
       "error": null
     },
     {
@@ -3201,13 +3201,13 @@
         {
           "code": "Marriott1",
           "name": "JW Marriott",
-          "rate": 494.0
+          "rate": 493.0
         }
       ],
       "min_rate": 474.0,
       "min_site": "Agoda.com",
       "total": 3318,
-      "total_pln": 14762,
+      "total_pln": 14730,
       "error": null
     },
     {
@@ -3242,7 +3242,7 @@
       "min_rate": 214.0,
       "min_site": "Agoda.com",
       "total": 1498,
-      "total_pln": 6665,
+      "total_pln": 6650,
       "error": null
     }
   ],
