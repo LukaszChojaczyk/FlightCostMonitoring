@@ -1397,6 +1397,50 @@
       },
       "options_count": 6,
       "price_level": null
+    },
+    {
+      "fetched_at": "2026-12-08T18:00:22+00:00",
+      "return_date": "2027-02-03",
+      "min_price": null,
+      "error": null
+    },
+    {
+      "fetched_at": "2026-12-08T18:00:22+00:00",
+      "return_date": "2027-02-04",
+      "min_price": 13241,
+      "min_price_airlines": [
+        "Emirates"
+      ],
+      "min_price_origin": "PRG",
+      "min_price_destination": "BKK",
+      "min_price_baggage_flag": "included",
+      "min_price_long_trip": true,
+      "min_price_by_origin": {
+        "PRG": 13241,
+        "WAW": 13302,
+        "BER": 13489
+      },
+      "options_count": 5,
+      "price_level": null
+    },
+    {
+      "fetched_at": "2026-12-08T18:00:22+00:00",
+      "return_date": "2027-02-05",
+      "min_price": 12153,
+      "min_price_airlines": [
+        "Qatar Airways"
+      ],
+      "min_price_origin": "BER",
+      "min_price_destination": "BKK",
+      "min_price_baggage_flag": "included",
+      "min_price_long_trip": true,
+      "min_price_by_origin": {
+        "BER": 12153,
+        "PRG": 13241,
+        "WAW": 13302
+      },
+      "options_count": 6,
+      "price_level": null
     }
   ]
 }
