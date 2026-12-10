@@ -67,7 +67,7 @@
     "checked_bags_needed": 3,
     "return_details_top_n": 3
   },
-  "fetched_at": "2026-12-09T20:29:50+00:00",
+  "fetched_at": "2026-12-10T22:19:31+00:00",
   "passengers_total": 3,
   "price_note": "Prices are round-trip totals for all passengers, as shown by Google Flights.",
   "only_carriers": [
@@ -103,86 +103,160 @@
         }
       ],
       "price_insights": null,
-      "excluded_options": 14,
+      "excluded_options": 12,
       "options": [
         {
-          "price": 13182,
-          "price_per_person": 4394,
-          "origin": "BER",
-          "origin_name": "Berlin Brandenburg Airport",
+          "price": 11352,
+          "price_per_person": 3784,
+          "origin": "PRG",
+          "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
-          "departure_time": "2027-01-19 21:40",
-          "arrival_time": "2027-01-20 18:50",
-          "total_duration_minutes": 910,
+          "departure_time": "2027-01-19 14:45",
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1280,
           "stops": 1,
           "airlines": [
-            "Qatar Airways"
+            "Emirates"
           ],
           "legs": [
             {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-19 21:40",
-              "arrival_time": "2027-01-20 05:20",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 84",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787",
-              "overnight": true,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1033 kg"
-              ]
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 08:35",
-              "arrival_time": "2027-01-20 18:50",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 832",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350",
+              "from": "PRG",
+              "to": "DXB",
+              "departure_time": "2027-01-19 14:45",
+              "arrival_time": "2027-01-19 23:40",
+              "airline": "Emirates",
+              "flight_number": "EK 140",
+              "duration_minutes": 355,
+              "airplane": "Airbus A380",
               "overnight": false,
               "operated_by": null,
               "also_sold_by": [],
               "extensions": [
-                "Average legroom (31 in)",
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 1134 kg"
+                "Carbon emissions estimate: 1125 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
+              "airline": "Emirates",
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1154 kg"
               ]
             }
           ],
           "layovers": [
             {
-              "airport": "DOH",
-              "name": "Hamad International Airport",
-              "duration_minutes": 195,
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 555,
               "overnight": false
             }
           ],
           "baggage": [
             {
-              "airline": "Qatar Airways",
+              "airline": "Emirates",
               "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
             }
           ],
           "baggage_flag": "included",
           "extensions": [],
           "google_best": false,
-          "return_leg": null,
-          "long_trip": false,
-          "duration_label": null
+          "return_leg": {
+            "price": 11352,
+            "price_per_person": 3784,
+            "origin": "BKK",
+            "origin_name": "Suvarnabhumi Airport",
+            "destination": "PRG",
+            "departure_time": "2027-02-03 20:55",
+            "arrival_time": "2027-02-04 12:30",
+            "total_duration_minutes": 1295,
+            "stops": 1,
+            "airlines": [
+              "Emirates"
+            ],
+            "legs": [
+              {
+                "from": "BKK",
+                "to": "DXB",
+                "departure_time": "2027-02-03 20:55",
+                "arrival_time": "2027-02-04 01:00",
+                "airline": "Emirates",
+                "flight_number": "EK 373",
+                "duration_minutes": 425,
+                "airplane": "Airbus A380",
+                "overnight": false,
+                "operated_by": null,
+                "also_sold_by": [],
+                "extensions": [
+                  "Above average legroom (32 in)",
+                  "Wi-Fi for a fee",
+                  "In-seat power & USB outlets",
+                  "On-demand video",
+                  "Carbon emissions estimate: 1354 kg"
+                ]
+              },
+              {
+                "from": "DXB",
+                "to": "PRG",
+                "departure_time": "2027-02-04 08:40",
+                "arrival_time": "2027-02-04 12:30",
+                "airline": "Emirates",
+                "flight_number": "EK 139",
+                "duration_minutes": 410,
+                "airplane": "Airbus A380",
+                "overnight": false,
+                "operated_by": null,
+                "also_sold_by": [],
+                "extensions": [
+                  "Above average legroom (32 in)",
+                  "Wi-Fi for a fee",
+                  "In-seat power & USB outlets",
+                  "On-demand video",
+                  "Carbon emissions estimate: 1283 kg"
+                ]
+              }
+            ],
+            "layovers": [
+              {
+                "airport": "DXB",
+                "name": "Dubai International Airport",
+                "duration_minutes": 460,
+                "overnight": false
+              }
+            ],
+            "baggage": [
+              {
+                "airline": "Emirates",
+                "status": "included",
+                "note": "Economy fares include checked baggage (20-30 kg by fare)."
+              }
+            ],
+            "baggage_flag": "included",
+            "extensions": []
+          },
+          "long_trip": true,
+          "duration_label": "Longer trip: return 21h35 (over 16 h)"
         },
         {
-          "price": 13502,
-          "price_per_person": 4501,
+          "price": 12711,
+          "price_per_person": 4237,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -205,7 +279,9 @@
               "airplane": "Airbus A380",
               "overnight": false,
               "operated_by": null,
-              "also_sold_by": [],
+              "also_sold_by": [
+                "Qantas"
+              ],
               "extensions": [
                 "Above average legroom (32 in)",
                 "Wi-Fi for a fee",
@@ -258,8 +334,8 @@
           "duration_label": "Longer trip: outbound 16h10 (over 16 h)"
         },
         {
-          "price": 13734,
-          "price_per_person": 4578,
+          "price": 13854,
+          "price_per_person": 4618,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -340,6 +416,23 @@
       "return_date": "2027-02-04",
       "error": null,
       "partial_errors": [],
+      "origin_groups_without_results": [
+        [
+          "WAW",
+          "WRO",
+          "BER",
+          "PRG"
+        ]
+      ],
+      "google_flights_urls": [],
+      "price_insights": null,
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "return_date": "2027-02-05",
+      "error": null,
+      "partial_errors": [],
       "origin_groups_without_results": [],
       "google_flights_urls": [
         {
@@ -349,15 +442,15 @@
             "BER",
             "PRG"
           ],
-          "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhpZEgoyMDI3LTAxLTE5KAEyCE9ORVdPUkxEMgJFSzICRVlgoAtqBwgBEgNXQVdqBwgBEgNXUk9qBwgBEgNCRVJqBwgBEgNQUkdyBwgBEgNCS0tyBwgBEgNETUsaWRIKMjAyNy0wMi0wNCgBMghPTkVXT1JMRDICRUsyAkVZYKALagcIARIDQktLagcIARIDRE1LcgcIARIDV0FXcgcIARIDV1JPcgcIARIDQkVScgcIARIDUFJHQAFAAUABSAFwAZgBAQ&tfu=EgIIAg"
+          "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhpZEgoyMDI3LTAxLTE5KAEyCE9ORVdPUkxEMgJFSzICRVlgoAtqBwgBEgNXQVdqBwgBEgNXUk9qBwgBEgNCRVJqBwgBEgNQUkdyBwgBEgNCS0tyBwgBEgNETUsaWRIKMjAyNy0wMi0wNSgBMghPTkVXT1JMRDICRUsyAkVZYKALagcIARIDQktLagcIARIDRE1LcgcIARIDV0FXcgcIARIDV1JPcgcIARIDQkVScgcIARIDUFJHQAFAAUABSAFwAZgBAQ&tfu=EgIIAg"
         }
       ],
       "price_insights": null,
       "excluded_options": 13,
       "options": [
         {
-          "price": 12822,
-          "price_per_person": 4274,
+          "price": 12213,
+          "price_per_person": 4071,
           "origin": "BER",
           "origin_name": "Berlin Brandenburg Airport",
           "destination": "BKK",
@@ -432,8 +525,85 @@
           "duration_label": "Longer trip: outbound 21h35 (over 16 h)"
         },
         {
-          "price": 13232,
-          "price_per_person": 4411,
+          "price": 12847,
+          "price_per_person": 4282,
+          "origin": "WAW",
+          "origin_name": "Warsaw Chopin Airport",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 13:40",
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1345,
+          "stops": 1,
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DXB",
+              "departure_time": "2027-01-19 13:40",
+              "arrival_time": "2027-01-19 22:20",
+              "airline": "Emirates",
+              "flight_number": "EK 180",
+              "duration_minutes": 340,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1123 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
+              "airline": "Emirates",
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1154 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 635,
+              "overnight": false
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "extensions": [],
+          "google_best": false,
+          "return_leg": null,
+          "long_trip": true,
+          "duration_label": "Longer trip: outbound 22h25 (over 16 h)"
+        },
+        {
+          "price": 13316,
+          "price_per_person": 4439,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -509,37 +679,36 @@
           "duration_label": "Longer trip: outbound 21h20 (over 16 h)"
         },
         {
-          "price": 13292,
-          "price_per_person": 4431,
-          "origin": "WAW",
-          "origin_name": "Warsaw Chopin Airport",
+          "price": 13690,
+          "price_per_person": 4563,
+          "origin": "BER",
+          "origin_name": "Berlin Brandenburg Airport",
           "destination": "BKK",
-          "departure_time": "2027-01-19 14:40",
+          "departure_time": "2027-01-19 21:40",
           "arrival_time": "2027-01-20 18:50",
-          "total_duration_minutes": 1330,
+          "total_duration_minutes": 910,
           "stops": 1,
           "airlines": [
             "Qatar Airways"
           ],
           "legs": [
             {
-              "from": "WAW",
+              "from": "BER",
               "to": "DOH",
-              "departure_time": "2027-01-19 14:40",
-              "arrival_time": "2027-01-19 22:10",
+              "departure_time": "2027-01-19 21:40",
+              "arrival_time": "2027-01-20 05:20",
               "airline": "Qatar Airways",
-              "flight_number": "QR 260",
-              "duration_minutes": 330,
+              "flight_number": "QR 84",
+              "duration_minutes": 340,
               "airplane": "Boeing 787",
-              "overnight": false,
+              "overnight": true,
               "operated_by": null,
               "also_sold_by": [],
               "extensions": [
                 "Average legroom (31 in)",
-                "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 764 kg"
+                "Carbon emissions estimate: 1033 kg"
               ]
             },
             {
@@ -566,7 +735,7 @@
             {
               "airport": "DOH",
               "name": "Hamad International Airport",
-              "duration_minutes": 625,
+              "duration_minutes": 195,
               "overnight": false
             }
           ],
@@ -581,12 +750,12 @@
           "extensions": [],
           "google_best": false,
           "return_leg": null,
-          "long_trip": true,
-          "duration_label": "Longer trip: outbound 22h10 (over 16 h)"
+          "long_trip": false,
+          "duration_label": null
         },
         {
-          "price": 13734,
-          "price_per_person": 4578,
+          "price": 14026,
+          "price_per_person": 4675,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -662,160 +831,85 @@
           "duration_label": null
         },
         {
-          "price": 14008,
-          "price_per_person": 4669,
-          "origin": "BER",
-          "origin_name": "Berlin Brandenburg Airport",
+          "price": 14185,
+          "price_per_person": 4728,
+          "origin": "WAW",
+          "origin_name": "Warsaw Chopin Airport",
           "destination": "BKK",
-          "departure_time": "2027-01-19 15:15",
-          "arrival_time": "2027-01-20 12:15",
-          "total_duration_minutes": 900,
+          "departure_time": "2027-01-19 13:40",
+          "arrival_time": "2027-01-20 12:55",
+          "total_duration_minutes": 1035,
           "stops": 1,
           "airlines": [
-            "Qatar Airways"
+            "Emirates"
           ],
           "legs": [
             {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-19 15:15",
-              "arrival_time": "2027-01-19 22:55",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 82",
+              "from": "WAW",
+              "to": "DXB",
+              "departure_time": "2027-01-19 13:40",
+              "arrival_time": "2027-01-19 22:20",
+              "airline": "Emirates",
+              "flight_number": "EK 180",
               "duration_minutes": 340,
-              "airplane": "Boeing 787",
+              "airplane": "Boeing 777",
               "overnight": false,
               "operated_by": null,
               "also_sold_by": [],
               "extensions": [
-                "Average legroom (31 in)",
+                "Above average legroom (32 in)",
                 "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 879 kg"
+                "Carbon emissions estimate: 1123 kg"
               ]
             },
             {
-              "from": "DOH",
+              "from": "DXB",
               "to": "BKK",
-              "departure_time": "2027-01-20 02:00",
-              "arrival_time": "2027-01-20 12:15",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 834",
-              "duration_minutes": 375,
+              "departure_time": "2027-01-20 03:50",
+              "arrival_time": "2027-01-20 12:55",
+              "airline": "Emirates",
+              "flight_number": "EK 376",
+              "duration_minutes": 365,
               "airplane": "Airbus A380",
               "overnight": true,
               "operated_by": null,
               "also_sold_by": [],
               "extensions": [
-                "Average legroom (31 in)",
+                "Above average legroom (32 in)",
                 "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 1385 kg"
+                "Carbon emissions estimate: 1158 kg"
               ]
             }
           ],
           "layovers": [
             {
-              "airport": "DOH",
-              "name": "Hamad International Airport",
-              "duration_minutes": 185,
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 330,
               "overnight": false
             }
           ],
           "baggage": [
             {
-              "airline": "Qatar Airways",
+              "airline": "Emirates",
               "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
             }
           ],
           "baggage_flag": "included",
           "extensions": [],
           "google_best": false,
           "return_leg": null,
-          "long_trip": false,
-          "duration_label": null
+          "long_trip": true,
+          "duration_label": "Longer trip: outbound 17h15 (over 16 h)"
         },
         {
-          "price": 14008,
-          "price_per_person": 4669,
-          "origin": "BER",
-          "origin_name": "Berlin Brandenburg Airport",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 21:40",
-          "arrival_time": "2027-01-20 18:50",
-          "total_duration_minutes": 910,
-          "stops": 1,
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-19 21:40",
-              "arrival_time": "2027-01-20 05:20",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 84",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787",
-              "overnight": true,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1033 kg"
-              ]
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 08:35",
-              "arrival_time": "2027-01-20 18:50",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 832",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1134 kg"
-              ]
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "DOH",
-              "name": "Hamad International Airport",
-              "duration_minutes": 195,
-              "overnight": false
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "extensions": [],
-          "google_best": false,
-          "return_leg": null,
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 14584,
-          "price_per_person": 4861,
+          "price": 14675,
+          "price_per_person": 4892,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -889,292 +983,29 @@
           "return_leg": null,
           "long_trip": true,
           "duration_label": "Longer trip: outbound 16h10 (over 16 h)"
-        }
-      ]
-    },
-    {
-      "return_date": "2027-02-05",
-      "error": null,
-      "partial_errors": [],
-      "origin_groups_without_results": [],
-      "google_flights_urls": [
-        {
-          "origins": [
-            "WAW",
-            "WRO",
-            "BER",
-            "PRG"
-          ],
-          "url": "https://www.google.com/travel/flights?hl=en&gl=pl&curr=PLN&tfs=CBwQAhpZEgoyMDI3LTAxLTE5KAEyCE9ORVdPUkxEMgJFSzICRVlgoAtqBwgBEgNXQVdqBwgBEgNXUk9qBwgBEgNCRVJqBwgBEgNQUkdyBwgBEgNCS0tyBwgBEgNETUsaWRIKMjAyNy0wMi0wNSgBMghPTkVXT1JMRDICRUsyAkVZYKALagcIARIDQktLagcIARIDRE1LcgcIARIDV0FXcgcIARIDV1JPcgcIARIDQkVScgcIARIDUFJHQAFAAUABSAFwAZgBAQ&tfu=EgIIAg"
-        }
-      ],
-      "price_insights": null,
-      "excluded_options": 10,
-      "options": [
-        {
-          "price": 12132,
-          "price_per_person": 4044,
-          "origin": "BER",
-          "origin_name": "Berlin Brandenburg Airport",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 15:15",
-          "arrival_time": "2027-01-20 18:50",
-          "total_duration_minutes": 1295,
-          "stops": 1,
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-19 15:15",
-              "arrival_time": "2027-01-19 22:55",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 82",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "Wi-Fi for a fee",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 879 kg"
-              ]
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 08:35",
-              "arrival_time": "2027-01-20 18:50",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 832",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1134 kg"
-              ]
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "DOH",
-              "name": "Hamad International Airport",
-              "duration_minutes": 580,
-              "overnight": false
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "extensions": [],
-          "google_best": false,
-          "return_leg": {
-            "price": 13248,
-            "price_per_person": 4416,
-            "origin": "BKK",
-            "origin_name": "Suvarnabhumi Airport",
-            "destination": "BER",
-            "departure_time": "2027-02-05 03:00",
-            "arrival_time": "2027-02-05 13:25",
-            "total_duration_minutes": 985,
-            "stops": 1,
-            "airlines": [
-              "Qatar Airways"
-            ],
-            "legs": [
-              {
-                "from": "BKK",
-                "to": "DOH",
-                "departure_time": "2027-02-05 03:00",
-                "arrival_time": "2027-02-05 06:20",
-                "airline": "Qatar Airways",
-                "flight_number": "QR 829",
-                "duration_minutes": 440,
-                "airplane": "Boeing 777",
-                "overnight": true,
-                "operated_by": null,
-                "also_sold_by": [],
-                "extensions": [
-                  "Average legroom (31 in)",
-                  "In-seat power & USB outlets",
-                  "On-demand video",
-                  "Carbon emissions estimate: 1440 kg"
-                ]
-              },
-              {
-                "from": "DOH",
-                "to": "BER",
-                "departure_time": "2027-02-05 09:10",
-                "arrival_time": "2027-02-05 13:25",
-                "airline": "Qatar Airways",
-                "flight_number": "QR 81",
-                "duration_minutes": 375,
-                "airplane": "Boeing 787",
-                "overnight": false,
-                "operated_by": null,
-                "also_sold_by": [],
-                "extensions": [
-                  "Average legroom (31 in)",
-                  "Wi-Fi for a fee",
-                  "In-seat power & USB outlets",
-                  "On-demand video",
-                  "Carbon emissions estimate: 980 kg"
-                ]
-              }
-            ],
-            "layovers": [
-              {
-                "airport": "DOH",
-                "name": "Hamad International Airport",
-                "duration_minutes": 170,
-                "overnight": false
-              }
-            ],
-            "baggage": [
-              {
-                "airline": "Qatar Airways",
-                "status": "included",
-                "note": "Economy usually includes 1 checked bag (23-25 kg)."
-              }
-            ],
-            "baggage_flag": "included",
-            "extensions": []
-          },
-          "long_trip": true,
-          "duration_label": "Longer trip: outbound 21h35 (over 16 h)"
         },
         {
-          "price": 13052,
-          "price_per_person": 4351,
-          "origin": "BER",
-          "origin_name": "Berlin Brandenburg Airport",
+          "price": 14953,
+          "price_per_person": 4984,
+          "origin": "WAW",
+          "origin_name": "Warsaw Chopin Airport",
           "destination": "BKK",
-          "departure_time": "2027-01-19 21:40",
-          "arrival_time": "2027-01-20 18:50",
-          "total_duration_minutes": 910,
-          "stops": 1,
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "BER",
-              "to": "DOH",
-              "departure_time": "2027-01-19 21:40",
-              "arrival_time": "2027-01-20 05:20",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 84",
-              "duration_minutes": 340,
-              "airplane": "Boeing 787",
-              "overnight": true,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1033 kg"
-              ]
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 08:35",
-              "arrival_time": "2027-01-20 18:50",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 832",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1134 kg"
-              ]
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "DOH",
-              "name": "Hamad International Airport",
-              "duration_minutes": 195,
-              "overnight": false
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "extensions": [],
-          "google_best": false,
-          "return_leg": null,
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 13232,
-          "price_per_person": 4411,
-          "origin": "PRG",
-          "origin_name": "Letiště Václava Havla Praha",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 14:45",
-          "arrival_time": "2027-01-20 18:05",
-          "total_duration_minutes": 1280,
+          "departure_time": "2027-01-19 13:40",
+          "arrival_time": "2027-01-20 12:05",
+          "total_duration_minutes": 985,
           "stops": 1,
           "airlines": [
             "Emirates"
           ],
           "legs": [
             {
-              "from": "PRG",
+              "from": "WAW",
               "to": "DXB",
-              "departure_time": "2027-01-19 14:45",
-              "arrival_time": "2027-01-19 23:40",
+              "departure_time": "2027-01-19 13:40",
+              "arrival_time": "2027-01-19 22:20",
               "airline": "Emirates",
-              "flight_number": "EK 140",
-              "duration_minutes": 355,
-              "airplane": "Airbus A380",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Above average legroom (32 in)",
-                "Wi-Fi for a fee",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1125 kg"
-              ]
-            },
-            {
-              "from": "DXB",
-              "to": "BKK",
-              "departure_time": "2027-01-20 08:55",
-              "arrival_time": "2027-01-20 18:05",
-              "airline": "Emirates",
-              "flight_number": "EK 370",
-              "duration_minutes": 370,
+              "flight_number": "EK 180",
+              "duration_minutes": 340,
               "airplane": "Boeing 777",
               "overnight": false,
               "operated_by": null,
@@ -1184,7 +1015,27 @@
                 "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 1154 kg"
+                "Carbon emissions estimate: 1123 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 03:05",
+              "arrival_time": "2027-01-20 12:05",
+              "airline": "Emirates",
+              "flight_number": "EK 384",
+              "duration_minutes": 360,
+              "airplane": "Airbus A380",
+              "overnight": true,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1193 kg"
               ]
             }
           ],
@@ -1192,7 +1043,7 @@
             {
               "airport": "DXB",
               "name": "Dubai International Airport",
-              "duration_minutes": 555,
+              "duration_minutes": 285,
               "overnight": false
             }
           ],
@@ -1208,160 +1059,7 @@
           "google_best": false,
           "return_leg": null,
           "long_trip": true,
-          "duration_label": "Longer trip: outbound 21h20 (over 16 h)"
-        },
-        {
-          "price": 13292,
-          "price_per_person": 4431,
-          "origin": "WAW",
-          "origin_name": "Warsaw Chopin Airport",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 14:40",
-          "arrival_time": "2027-01-20 18:50",
-          "total_duration_minutes": 1330,
-          "stops": 1,
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "WAW",
-              "to": "DOH",
-              "departure_time": "2027-01-19 14:40",
-              "arrival_time": "2027-01-19 22:10",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 260",
-              "duration_minutes": 330,
-              "airplane": "Boeing 787",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "Wi-Fi for a fee",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 764 kg"
-              ]
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 08:35",
-              "arrival_time": "2027-01-20 18:50",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 832",
-              "duration_minutes": 375,
-              "airplane": "Airbus A350",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1134 kg"
-              ]
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "DOH",
-              "name": "Hamad International Airport",
-              "duration_minutes": 625,
-              "overnight": false
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "extensions": [],
-          "google_best": false,
-          "return_leg": null,
-          "long_trip": true,
-          "duration_label": "Longer trip: outbound 22h10 (over 16 h)"
-        },
-        {
-          "price": 13943,
-          "price_per_person": 4648,
-          "origin": "PRG",
-          "origin_name": "Letiště Václava Havla Praha",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 10:20",
-          "arrival_time": "2027-01-20 06:35",
-          "total_duration_minutes": 855,
-          "stops": 1,
-          "airlines": [
-            "Etihad"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "AUH",
-              "departure_time": "2027-01-19 10:20",
-              "arrival_time": "2027-01-19 19:15",
-              "airline": "Etihad",
-              "flight_number": "EY 156",
-              "duration_minutes": 355,
-              "airplane": "Boeing 787",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "Wi-Fi for a fee",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 824 kg"
-              ]
-            },
-            {
-              "from": "AUH",
-              "to": "BKK",
-              "departure_time": "2027-01-19 21:20",
-              "arrival_time": "2027-01-20 06:35",
-              "airline": "Etihad",
-              "flight_number": "EY 402",
-              "duration_minutes": 375,
-              "airplane": "Airbus A380",
-              "overnight": true,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "Wi-Fi for a fee",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1352 kg"
-              ]
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "AUH",
-              "name": "Zayed International Airport",
-              "duration_minutes": 125,
-              "overnight": false
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Etihad",
-              "status": "fare-dependent",
-              "note": "Economy Basic may exclude a checked bag on some routes."
-            }
-          ],
-          "baggage_flag": "fare-dependent",
-          "extensions": [],
-          "google_best": false,
-          "return_leg": null,
-          "long_trip": false,
-          "duration_label": null
+          "duration_label": "Longer trip: outbound 16h25 (over 16 h)"
         }
       ]
     }
