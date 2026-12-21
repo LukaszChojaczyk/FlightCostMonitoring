@@ -67,7 +67,7 @@
     "checked_bags_needed": 3,
     "return_details_top_n": 3
   },
-  "fetched_at": "2026-12-20T11:54:30+00:00",
+  "fetched_at": "2026-12-21T14:49:28+00:00",
   "passengers_total": 3,
   "price_note": "Prices are round-trip totals for all passengers, as shown by Google Flights.",
   "only_carriers": [
@@ -103,17 +103,17 @@
         }
       ],
       "price_insights": null,
-      "excluded_options": 10,
+      "excluded_options": 11,
       "options": [
         {
-          "price": 11245,
-          "price_per_person": 3748,
+          "price": 11242,
+          "price_per_person": 3747,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
           "departure_time": "2027-01-19 14:45",
-          "arrival_time": "2027-01-20 12:55",
-          "total_duration_minutes": 970,
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1280,
           "stops": 1,
           "airlines": [
             "Emirates"
@@ -142,13 +142,13 @@
             {
               "from": "DXB",
               "to": "BKK",
-              "departure_time": "2027-01-20 03:50",
-              "arrival_time": "2027-01-20 12:55",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
               "airline": "Emirates",
-              "flight_number": "EK 376",
-              "duration_minutes": 365,
-              "airplane": "Airbus A380",
-              "overnight": true,
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
               "operated_by": null,
               "also_sold_by": [],
               "extensions": [
@@ -156,7 +156,7 @@
                 "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 1157 kg"
+                "Carbon emissions estimate: 1154 kg"
               ]
             }
           ],
@@ -164,7 +164,7 @@
             {
               "airport": "DXB",
               "name": "Dubai International Airport",
-              "duration_minutes": 250,
+              "duration_minutes": 555,
               "overnight": false
             }
           ],
@@ -179,8 +179,8 @@
           "extensions": [],
           "google_best": false,
           "return_leg": {
-            "price": 11245,
-            "price_per_person": 3748,
+            "price": 11242,
+            "price_per_person": 3747,
             "origin": "BKK",
             "origin_name": "Suvarnabhumi Airport",
             "destination": "PRG",
@@ -255,8 +255,8 @@
           "duration_label": "Longer trip: return 21h35 (over 16 h)"
         },
         {
-          "price": 12112,
-          "price_per_person": 4037,
+          "price": 12109,
+          "price_per_person": 4036,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -279,9 +279,7 @@
               "airplane": "Airbus A380",
               "overnight": false,
               "operated_by": null,
-              "also_sold_by": [
-                "Qantas"
-              ],
+              "also_sold_by": [],
               "extensions": [
                 "Above average legroom (32 in)",
                 "Wi-Fi for a fee",
@@ -330,8 +328,8 @@
           "extensions": [],
           "google_best": false,
           "return_leg": {
-            "price": 12112,
-            "price_per_person": 4037,
+            "price": 12109,
+            "price_per_person": 4036,
             "origin": "BKK",
             "origin_name": "Suvarnabhumi Airport",
             "destination": "PRG",
@@ -406,8 +404,85 @@
           "duration_label": "Longer trip: return 21h35 (over 16 h)"
         },
         {
-          "price": 17989,
-          "price_per_person": 5996,
+          "price": 12953,
+          "price_per_person": 4318,
+          "origin": "WAW",
+          "origin_name": "Warsaw Chopin Airport",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 13:40",
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1345,
+          "stops": 1,
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DXB",
+              "departure_time": "2027-01-19 13:40",
+              "arrival_time": "2027-01-19 22:20",
+              "airline": "Emirates",
+              "flight_number": "EK 180",
+              "duration_minutes": 340,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1122 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
+              "airline": "Emirates",
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1154 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 635,
+              "overnight": false
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "extensions": [],
+          "google_best": false,
+          "return_leg": null,
+          "long_trip": true,
+          "duration_label": "Longer trip: outbound 22h25 (over 16 h)"
+        },
+        {
+          "price": 17984,
+          "price_per_person": 5995,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -501,17 +576,17 @@
         }
       ],
       "price_insights": null,
-      "excluded_options": 11,
+      "excluded_options": 10,
       "options": [
         {
-          "price": 11245,
-          "price_per_person": 3748,
+          "price": 11242,
+          "price_per_person": 3747,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
           "departure_time": "2027-01-19 14:45",
-          "arrival_time": "2027-01-20 12:55",
-          "total_duration_minutes": 970,
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1280,
           "stops": 1,
           "airlines": [
             "Emirates"
@@ -540,13 +615,13 @@
             {
               "from": "DXB",
               "to": "BKK",
-              "departure_time": "2027-01-20 03:50",
-              "arrival_time": "2027-01-20 12:55",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
               "airline": "Emirates",
-              "flight_number": "EK 376",
-              "duration_minutes": 365,
-              "airplane": "Airbus A380",
-              "overnight": true,
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
               "operated_by": null,
               "also_sold_by": [],
               "extensions": [
@@ -554,7 +629,7 @@
                 "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 1157 kg"
+                "Carbon emissions estimate: 1154 kg"
               ]
             }
           ],
@@ -562,7 +637,7 @@
             {
               "airport": "DXB",
               "name": "Dubai International Airport",
-              "duration_minutes": 250,
+              "duration_minutes": 555,
               "overnight": false
             }
           ],
@@ -577,8 +652,8 @@
           "extensions": [],
           "google_best": false,
           "return_leg": {
-            "price": 11245,
-            "price_per_person": 3748,
+            "price": 11242,
+            "price_per_person": 3747,
             "origin": "BKK",
             "origin_name": "Suvarnabhumi Airport",
             "destination": "PRG",
@@ -650,11 +725,11 @@
             "extensions": []
           },
           "long_trip": true,
-          "duration_label": "Longer trip: outbound 16h10 (over 16 h)"
+          "duration_label": "Longer trip: outbound 21h20 (over 16 h)"
         },
         {
-          "price": 12112,
-          "price_per_person": 4037,
+          "price": 12109,
+          "price_per_person": 4036,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -677,9 +752,7 @@
               "airplane": "Airbus A380",
               "overnight": false,
               "operated_by": null,
-              "also_sold_by": [
-                "Qantas"
-              ],
+              "also_sold_by": [],
               "extensions": [
                 "Above average legroom (32 in)",
                 "Wi-Fi for a fee",
@@ -738,8 +811,8 @@
           "origin_name": "Warsaw Chopin Airport",
           "destination": "BKK",
           "departure_time": "2027-01-19 13:40",
-          "arrival_time": "2027-01-20 12:05",
-          "total_duration_minutes": 985,
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1345,
           "stops": 1,
           "airlines": [
             "Emirates"
@@ -768,13 +841,13 @@
             {
               "from": "DXB",
               "to": "BKK",
-              "departure_time": "2027-01-20 03:05",
-              "arrival_time": "2027-01-20 12:05",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
               "airline": "Emirates",
-              "flight_number": "EK 384",
-              "duration_minutes": 360,
-              "airplane": "Airbus A380",
-              "overnight": true,
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
               "operated_by": null,
               "also_sold_by": [],
               "extensions": [
@@ -782,7 +855,7 @@
                 "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 1192 kg"
+                "Carbon emissions estimate: 1154 kg"
               ]
             }
           ],
@@ -790,7 +863,7 @@
             {
               "airport": "DXB",
               "name": "Dubai International Airport",
-              "duration_minutes": 285,
+              "duration_minutes": 635,
               "overnight": false
             }
           ],
@@ -806,11 +879,11 @@
           "google_best": false,
           "return_leg": null,
           "long_trip": true,
-          "duration_label": "Longer trip: outbound 16h25 (over 16 h)"
+          "duration_label": "Longer trip: outbound 22h25 (over 16 h)"
         },
         {
-          "price": 14831,
-          "price_per_person": 4944,
+          "price": 14827,
+          "price_per_person": 4942,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -904,11 +977,165 @@
         }
       ],
       "price_insights": null,
-      "excluded_options": 10,
+      "excluded_options": 15,
       "options": [
         {
-          "price": 12719,
-          "price_per_person": 4240,
+          "price": 12953,
+          "price_per_person": 4318,
+          "origin": "WAW",
+          "origin_name": "Warsaw Chopin Airport",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 13:40",
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1345,
+          "stops": 1,
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DXB",
+              "departure_time": "2027-01-19 13:40",
+              "arrival_time": "2027-01-19 22:20",
+              "airline": "Emirates",
+              "flight_number": "EK 180",
+              "duration_minutes": 340,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1122 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
+              "airline": "Emirates",
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1154 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 635,
+              "overnight": false
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "extensions": [],
+          "google_best": false,
+          "return_leg": null,
+          "long_trip": true,
+          "duration_label": "Longer trip: outbound 22h25 (over 16 h)"
+        },
+        {
+          "price": 13185,
+          "price_per_person": 4395,
+          "origin": "PRG",
+          "origin_name": "Letiště Václava Havla Praha",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 14:45",
+          "arrival_time": "2027-01-20 18:05",
+          "total_duration_minutes": 1280,
+          "stops": 1,
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DXB",
+              "departure_time": "2027-01-19 14:45",
+              "arrival_time": "2027-01-19 23:40",
+              "airline": "Emirates",
+              "flight_number": "EK 140",
+              "duration_minutes": 355,
+              "airplane": "Airbus A380",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1125 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 08:55",
+              "arrival_time": "2027-01-20 18:05",
+              "airline": "Emirates",
+              "flight_number": "EK 370",
+              "duration_minutes": 370,
+              "airplane": "Boeing 777",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1154 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 555,
+              "overnight": false
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "extensions": [],
+          "google_best": false,
+          "return_leg": null,
+          "long_trip": true,
+          "duration_label": "Longer trip: outbound 21h20 (over 16 h)"
+        },
+        {
+          "price": 13291,
+          "price_per_person": 4430,
           "origin": "BER",
           "origin_name": "Berlin Brandenburg Airport",
           "destination": "BKK",
@@ -983,8 +1210,8 @@
           "duration_label": "Longer trip: outbound 21h35 (over 16 h)"
         },
         {
-          "price": 12953,
-          "price_per_person": 4318,
+          "price": 13736,
+          "price_per_person": 4579,
           "origin": "WAW",
           "origin_name": "Warsaw Chopin Airport",
           "destination": "BKK",
@@ -1060,14 +1287,14 @@
           "duration_label": "Longer trip: outbound 16h25 (over 16 h)"
         },
         {
-          "price": 13189,
-          "price_per_person": 4396,
+          "price": 14052,
+          "price_per_person": 4684,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
           "departure_time": "2027-01-19 14:45",
-          "arrival_time": "2027-01-20 12:55",
-          "total_duration_minutes": 970,
+          "arrival_time": "2027-01-20 12:05",
+          "total_duration_minutes": 920,
           "stops": 1,
           "airlines": [
             "Emirates"
@@ -1084,9 +1311,7 @@
               "airplane": "Airbus A380",
               "overnight": false,
               "operated_by": null,
-              "also_sold_by": [
-                "Qantas"
-              ],
+              "also_sold_by": [],
               "extensions": [
                 "Above average legroom (32 in)",
                 "Wi-Fi for a fee",
@@ -1098,11 +1323,11 @@
             {
               "from": "DXB",
               "to": "BKK",
-              "departure_time": "2027-01-20 03:50",
-              "arrival_time": "2027-01-20 12:55",
+              "departure_time": "2027-01-20 03:05",
+              "arrival_time": "2027-01-20 12:05",
               "airline": "Emirates",
-              "flight_number": "EK 376",
-              "duration_minutes": 365,
+              "flight_number": "EK 384",
+              "duration_minutes": 360,
               "airplane": "Airbus A380",
               "overnight": true,
               "operated_by": null,
@@ -1112,7 +1337,7 @@
                 "Wi-Fi for a fee",
                 "In-seat power & USB outlets",
                 "On-demand video",
-                "Carbon emissions estimate: 1157 kg"
+                "Carbon emissions estimate: 1192 kg"
               ]
             }
           ],
@@ -1120,7 +1345,7 @@
             {
               "airport": "DXB",
               "name": "Dubai International Airport",
-              "duration_minutes": 250,
+              "duration_minutes": 205,
               "overnight": false
             }
           ],
@@ -1135,12 +1360,12 @@
           "extensions": [],
           "google_best": false,
           "return_leg": null,
-          "long_trip": true,
-          "duration_label": "Longer trip: outbound 16h10 (over 16 h)"
+          "long_trip": false,
+          "duration_label": null
         },
         {
-          "price": 13889,
-          "price_per_person": 4630,
+          "price": 14673,
+          "price_per_person": 4891,
           "origin": "BER",
           "origin_name": "Berlin Brandenburg Airport",
           "destination": "BKK",
@@ -1214,87 +1439,8 @@
           "duration_label": null
         },
         {
-          "price": 14056,
-          "price_per_person": 4685,
-          "origin": "PRG",
-          "origin_name": "Letiště Václava Havla Praha",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 14:45",
-          "arrival_time": "2027-01-20 12:05",
-          "total_duration_minutes": 920,
-          "stops": 1,
-          "airlines": [
-            "Emirates"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DXB",
-              "departure_time": "2027-01-19 14:45",
-              "arrival_time": "2027-01-19 23:40",
-              "airline": "Emirates",
-              "flight_number": "EK 140",
-              "duration_minutes": 355,
-              "airplane": "Airbus A380",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [
-                "Qantas"
-              ],
-              "extensions": [
-                "Above average legroom (32 in)",
-                "Wi-Fi for a fee",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1125 kg"
-              ]
-            },
-            {
-              "from": "DXB",
-              "to": "BKK",
-              "departure_time": "2027-01-20 03:05",
-              "arrival_time": "2027-01-20 12:05",
-              "airline": "Emirates",
-              "flight_number": "EK 384",
-              "duration_minutes": 360,
-              "airplane": "Airbus A380",
-              "overnight": true,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Above average legroom (32 in)",
-                "Wi-Fi for a fee",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1192 kg"
-              ]
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "DXB",
-              "name": "Dubai International Airport",
-              "duration_minutes": 205,
-              "overnight": false
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Emirates",
-              "status": "included",
-              "note": "Economy fares include checked baggage (20-30 kg by fare)."
-            }
-          ],
-          "baggage_flag": "included",
-          "extensions": [],
-          "google_best": false,
-          "return_leg": null,
-          "long_trip": false,
-          "duration_label": null
-        },
-        {
-          "price": 15001,
-          "price_per_person": 5000,
+          "price": 14997,
+          "price_per_person": 4999,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
