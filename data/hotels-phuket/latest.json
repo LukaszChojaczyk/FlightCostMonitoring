@@ -1,6 +1,6 @@
 {
   "source": "xotelo (Tripadvisor rates)",
-  "fetched_at": "2026-12-26T14:39:16+00:00",
+  "fetched_at": "2026-12-27T15:01:48+00:00",
   "currency": "EUR",
   "pln_rate": 4.4388,
   "pln_rate_source": "NBP table 249/A/NBP/2026 of 2026-12-23",
@@ -42,8 +42,8 @@
       "tripadvisor_name": "Angsana Laguna Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1224250-d304521-Reviews-Angsana_Laguna_Phuket-Choeng_Thale_Thalang_District_Phuket.html",
       "rating": 4.6,
-      "reviews": 6545,
-      "popularity_rank": 1137,
+      "reviews": 6544,
+      "popularity_rank": 1139,
       "typical_price_range": null
     },
     {
@@ -53,8 +53,8 @@
       "tripadvisor_name": "InterContinental Phuket Resort by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g1379324-d16711842-Reviews-InterContinental_Phuket_Resort_by_IHG-Kamala_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 2885,
-      "popularity_rank": 42,
+      "reviews": 2886,
+      "popularity_rank": 44,
       "typical_price_range": null
     },
     {
@@ -75,7 +75,7 @@
       "tripadvisor_name": "Pullman Phuket Arcadia Naithon Beach",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g2315813-d3217202-Reviews-Pullman_Phuket_Arcadia_Naithon_Beach-Sakhu_Thalang_District_Phuket.html",
       "rating": 4.6,
-      "reviews": 4702,
+      "reviews": 4704,
       "popularity_rank": 61,
       "typical_price_range": null
     },
@@ -130,8 +130,8 @@
       "tripadvisor_name": "Kalima Resort & Spa Phuket",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d2542406-Reviews-Kalima_Resort_Spa_Phuket-Patong_Kathu_Phuket.html",
       "rating": 4.8,
-      "reviews": 1621,
-      "popularity_rank": 23,
+      "reviews": 1626,
+      "popularity_rank": 22,
       "typical_price_range": null
     },
     {
@@ -140,9 +140,9 @@
       "key": "g293920-d14076704",
       "tripadvisor_name": "Hotel Indigo Phuket Patong by IHG",
       "tripadvisor_url": "https://www.tripadvisor.com/Hotel_Review-g297930-d14076704-Reviews-Hotel_Indigo_Phuket_Patong_by_IHG-Patong_Kathu_Phuket.html",
-      "rating": 4.9,
-      "reviews": 2094,
-      "popularity_rank": 18,
+      "rating": null,
+      "reviews": null,
+      "popularity_rank": 19,
       "typical_price_range": null
     }
   ],
@@ -172,43 +172,43 @@
         {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 358.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 377.0
+          "rate": 357.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 387.0
+          "rate": 366.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 378.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 396.0
+          "rate": 397.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 434.0
+          "rate": 436.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 434.0
+          "rate": 436.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 438.0
+          "rate": 440.0
         }
       ],
-      "min_rate": 358.0,
+      "min_rate": 357.0,
       "min_site": "Prestigia.com",
-      "total": 2506,
-      "total_pln": 11124,
+      "total": 2499,
+      "total_pln": 11093,
       "error": null
     },
     {
@@ -232,7 +232,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 343.0
+          "rate": 340.0
         },
         {
           "code": "Expedia",
@@ -289,9 +289,14 @@
       "nights": 8,
       "rates": [
         {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 361.0
+        },
+        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 366.0
+          "rate": 367.0
         },
         {
           "code": "Prestigia",
@@ -304,19 +309,14 @@
           "rate": 385.0
         },
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 401.0
-        },
-        {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 422.0
+          "rate": 423.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 422.0
+          "rate": 423.0
         },
         {
           "code": "BookingCom",
@@ -324,10 +324,10 @@
           "rate": 426.0
         }
       ],
-      "min_rate": 366.0,
-      "min_site": "Agoda.com",
-      "total": 2928,
-      "total_pln": 12997,
+      "min_rate": 361.0,
+      "min_site": "StayForLong",
+      "total": 2888,
+      "total_pln": 12819,
       "error": null
     },
     {
@@ -346,12 +346,12 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 317.0
+          "rate": 311.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 324.0
+          "rate": 335.0
         },
         {
           "code": "Expedia",
@@ -408,35 +408,40 @@
       "nights": 9,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 380.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
+          "rate": 379.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
           "rate": 384.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 418.0
+          "rate": 422.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 418.0
+          "rate": 422.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 421.0
+          "rate": 426.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 426.0
         }
       ],
-      "min_rate": 380.0,
-      "min_site": "StayForLong",
-      "total": 3420,
-      "total_pln": 15181,
+      "min_rate": 379.0,
+      "min_site": "Prestigia.com",
+      "total": 3411,
+      "total_pln": 15141,
       "error": null
     },
     {
@@ -460,7 +465,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 308.0
+          "rate": 327.0
         },
         {
           "code": "Expedia",
@@ -478,13 +483,13 @@
           "rate": 342.0
         },
         {
-          "code": "Priceline",
-          "name": "Priceline",
+          "code": "Agoda",
+          "name": "Agoda.com",
           "rate": 342.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
+          "code": "Priceline",
+          "name": "Priceline",
           "rate": 342.0
         }
       ],
@@ -519,17 +524,17 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 373.0
+          "rate": 361.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 391.0
+          "rate": 379.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 392.0
+          "rate": 379.0
         },
         {
           "code": "Prestigia",
@@ -539,23 +544,23 @@
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 430.0
+          "rate": 416.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 430.0
+          "rate": 416.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 434.0
+          "rate": 420.0
         }
       ],
-      "min_rate": 373.0,
+      "min_rate": 361.0,
       "min_site": "Agoda.com",
-      "total": 2238,
-      "total_pln": 9934,
+      "total": 2166,
+      "total_pln": 9614,
       "error": null
     },
     {
@@ -574,7 +579,7 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 317.0
+          "rate": 310.0
         },
         {
           "code": "Expedia",
@@ -587,24 +592,19 @@
           "rate": 341.0
         },
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 341.0
-        },
-        {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 344.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
           "rate": 344.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 344.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 347.0
         }
       ],
       "min_rate": 303.0,
@@ -636,45 +636,45 @@
       "nights": 7,
       "rates": [
         {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 351.0
+        },
+        {
           "code": "Prestigia",
           "name": "Prestigia.com",
           "rate": 355.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 361.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 379.0
+          "rate": 368.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 379.0
+          "rate": 368.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 416.0
+          "rate": 404.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 416.0
+          "rate": 404.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 420.0
+          "rate": 408.0
         }
       ],
-      "min_rate": 355.0,
-      "min_site": "Prestigia.com",
-      "total": 2485,
-      "total_pln": 11030,
+      "min_rate": 351.0,
+      "min_site": "Agoda.com",
+      "total": 2457,
+      "total_pln": 10906,
       "error": null
     },
     {
@@ -693,17 +693,12 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 314.0
+          "rate": 306.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 324.0
-        },
-        {
-          "code": "ZenHotels",
-          "name": "ZenHotels.com",
-          "rate": 334.0
+          "rate": 321.0
         },
         {
           "code": "Expedia",
@@ -760,9 +755,14 @@
       "nights": 8,
       "rates": [
         {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 346.0
+        },
+        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 358.0
+          "rate": 352.0
         },
         {
           "code": "Prestigia",
@@ -772,33 +772,28 @@
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 376.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 403.0
+          "rate": 370.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 412.0
+          "rate": 406.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 412.0
+          "rate": 406.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 416.0
+          "rate": 410.0
         }
       ],
-      "min_rate": 358.0,
-      "min_site": "Agoda.com",
-      "total": 2864,
-      "total_pln": 12713,
+      "min_rate": 346.0,
+      "min_site": "StayForLong",
+      "total": 2768,
+      "total_pln": 12287,
       "error": null
     },
     {
@@ -810,174 +805,50 @@
       "nights": 8,
       "rates": [
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 245.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
           "rate": 296.0
         },
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 329.0
-        },
-        {
-          "code": "ZenHotels",
-          "name": "ZenHotels.com",
-          "rate": 331.0
-        },
-        {
-          "code": "Expedia",
-          "name": "Expedia.com",
-          "rate": 334.0
-        },
-        {
-          "code": "HotelsCom2",
-          "name": "Hotels.com",
-          "rate": 334.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 337.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 337.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 337.0
-        }
-      ],
-      "min_rate": 245.0,
-      "min_site": "Trip.com",
-      "total": 1960,
-      "total_pln": 8700,
-      "error": null
-    },
-    {
-      "hotel": "katathani",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [],
-      "min_rate": null,
-      "min_site": null,
-      "total": null,
-      "total_pln": null,
-      "error": null
-    },
-    {
-      "hotel": "hyatt-regency-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 337.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 366.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 384.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 384.0
-        },
-        {
-          "code": "Expedia",
-          "name": "Expedia.com",
-          "rate": 422.0
-        },
-        {
-          "code": "HotelsCom2",
-          "name": "Hotels.com",
-          "rate": 422.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 425.0
-        }
-      ],
-      "min_rate": 337.0,
-      "min_site": "Prestigia.com",
-      "total": 1685,
-      "total_pln": 7479,
-      "error": null
-    },
-    {
-      "hotel": "amari-phuket",
-      "stay": "middle",
-      "date": "2027-01-25",
-      "chk_in": "2027-01-25",
-      "chk_out": "2027-01-30",
-      "nights": 5,
-      "rates": [
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 271.0
-        },
-        {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 282.0
-        },
-        {
-          "code": "Expedia",
-          "name": "Expedia.com",
-          "rate": 298.0
-        },
-        {
-          "code": "HotelsCom2",
-          "name": "Hotels.com",
-          "rate": 298.0
-        },
-        {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 299.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 301.0
-        },
-        {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 303.0
+          "rate": 304.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 321.0
+        },
+        {
+          "code": "Expedia",
+          "name": "Expedia.com",
+          "rate": 334.0
+        },
+        {
+          "code": "HotelsCom2",
+          "name": "Hotels.com",
+          "rate": 334.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 337.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 337.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 336.0
+          "rate": 337.0
         }
       ],
-      "min_rate": 271.0,
-      "min_site": "StayForLong",
-      "total": 1355,
-      "total_pln": 6015,
+      "min_rate": 296.0,
+      "min_site": "Prestigia.com",
+      "total": 2368,
+      "total_pln": 10511,
       "error": null
     },
     {
@@ -985,8 +856,8 @@
       "stay": "middle",
       "date": "2027-01-25",
       "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
+      "chk_out": "2027-01-30",
+      "nights": 5,
       "rates": [],
       "min_rate": null,
       "min_site": null,
@@ -999,23 +870,23 @@
       "stay": "middle",
       "date": "2027-01-25",
       "chk_in": "2027-01-25",
-      "chk_out": "2027-01-31",
-      "nights": 6,
+      "chk_out": "2027-01-30",
+      "nights": 5,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 347.0
+          "code": "Prestigia",
+          "name": "Prestigia.com",
+          "rate": 337.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 353.0
+          "rate": 354.0
         },
         {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 357.0
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 371.0
         },
         {
           "code": "Priceline",
@@ -1038,10 +909,134 @@
           "rate": 411.0
         }
       ],
-      "min_rate": 347.0,
-      "min_site": "StayForLong",
-      "total": 2082,
-      "total_pln": 9242,
+      "min_rate": 337.0,
+      "min_site": "Prestigia.com",
+      "total": 1685,
+      "total_pln": 7479,
+      "error": null
+    },
+    {
+      "hotel": "amari-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-30",
+      "nights": 5,
+      "rates": [
+        {
+          "code": "Prestigia",
+          "name": "Prestigia.com",
+          "rate": 245.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 271.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 271.0
+        },
+        {
+          "code": "Expedia",
+          "name": "Expedia.com",
+          "rate": 298.0
+        },
+        {
+          "code": "HotelsCom2",
+          "name": "Hotels.com",
+          "rate": 298.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 299.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 301.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 303.0
+        }
+      ],
+      "min_rate": 245.0,
+      "min_site": "Prestigia.com",
+      "total": 1225,
+      "total_pln": 5438,
+      "error": null
+    },
+    {
+      "hotel": "katathani",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
+      "error": null
+    },
+    {
+      "hotel": "hyatt-regency-phuket",
+      "stay": "middle",
+      "date": "2027-01-25",
+      "chk_in": "2027-01-25",
+      "chk_out": "2027-01-31",
+      "nights": 6,
+      "rates": [
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 342.0
+        },
+        {
+          "code": "Prestigia",
+          "name": "Prestigia.com",
+          "rate": 357.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 359.0
+        },
+        {
+          "code": "Splitty",
+          "name": "Algotels",
+          "rate": 360.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 360.0
+        },
+        {
+          "code": "Expedia",
+          "name": "Expedia.com",
+          "rate": 395.0
+        },
+        {
+          "code": "HotelsCom2",
+          "name": "Hotels.com",
+          "rate": 395.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 398.0
+        }
+      ],
+      "min_rate": 342.0,
+      "min_site": "Agoda.com",
+      "total": 2052,
+      "total_pln": 9108,
       "error": null
     },
     {
@@ -1053,14 +1048,19 @@
       "nights": 6,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 258.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 277.0
+          "rate": 244.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 261.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 266.0
         },
         {
           "code": "Expedia",
@@ -1083,20 +1083,15 @@
           "rate": 295.0
         },
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 300.0
-        },
-        {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 333.0
+          "rate": 298.0
         }
       ],
-      "min_rate": 258.0,
-      "min_site": "StayForLong",
-      "total": 1548,
-      "total_pln": 6871,
+      "min_rate": 244.0,
+      "min_site": "Prestigia.com",
+      "total": 1464,
+      "total_pln": 6498,
       "error": null
     },
     {
@@ -1122,45 +1117,45 @@
       "nights": 7,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 335.0
-        },
-        {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 337.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 350.0
+          "rate": 346.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 368.0
+          "rate": 363.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 389.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 404.0
+          "rate": 398.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 404.0
+          "rate": 398.0
+        },
+        {
+          "code": "Prestigia",
+          "name": "Prestigia.com",
+          "rate": 400.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 407.0
+          "rate": 402.0
         }
       ],
-      "min_rate": 335.0,
-      "min_site": "StayForLong",
-      "total": 2345,
-      "total_pln": 10409,
+      "min_rate": 346.0,
+      "min_site": "Agoda.com",
+      "total": 2422,
+      "total_pln": 10751,
       "error": null
     },
     {
@@ -1174,12 +1169,17 @@
         {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 274.0
+          "rate": 244.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 263.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 274.0
+          "rate": 284.0
         },
         {
           "code": "Expedia",
@@ -1202,20 +1202,15 @@
           "rate": 292.0
         },
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 298.0
-        },
-        {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 330.0
+          "rate": 294.0
         }
       ],
-      "min_rate": 274.0,
+      "min_rate": 244.0,
       "min_site": "Prestigia.com",
-      "total": 1918,
-      "total_pln": 8514,
+      "total": 1708,
+      "total_pln": 7581,
       "error": null
     },
     {
@@ -1297,6 +1292,11 @@
           "rate": 394.0
         },
         {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 421.0
+        },
+        {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 423.0
@@ -1312,11 +1312,6 @@
           "rate": 440.0
         },
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 463.0
-        },
-        {
           "code": "Expedia",
           "name": "Expedia.com",
           "rate": 466.0
@@ -1325,6 +1320,11 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 466.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 469.0
         }
       ],
       "min_rate": 385.0,
@@ -1354,7 +1354,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 404.0
+          "rate": 375.0
         },
         {
           "code": "Expedia",
@@ -1430,6 +1430,11 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 605.0
+        },
+        {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 695.0
         }
       ],
       "min_rate": 517.0,
@@ -1447,14 +1452,14 @@
       "nights": 8,
       "rates": [
         {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 378.0
+        },
+        {
           "code": "Prestigia",
           "name": "Prestigia.com",
           "rate": 388.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 396.0
         },
         {
           "code": "BookingCom",
@@ -1465,11 +1470,6 @@
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 425.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 442.0
         },
         {
           "code": "Expedia",
@@ -1487,10 +1487,10 @@
           "rate": 471.0
         }
       ],
-      "min_rate": 388.0,
-      "min_site": "Prestigia.com",
-      "total": 3104,
-      "total_pln": 13778,
+      "min_rate": 378.0,
+      "min_site": "StayForLong",
+      "total": 3024,
+      "total_pln": 13423,
       "error": null
     },
     {
@@ -1507,14 +1507,9 @@
           "rate": 357.0
         },
         {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 357.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 407.0
+          "rate": 391.0
         },
         {
           "code": "Expedia",
@@ -1532,9 +1527,14 @@
           "rate": 442.0
         },
         {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 520.0
+        },
+        {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 482.0
+          "rate": 822.0
         }
       ],
       "min_rate": 357.0,
@@ -1590,6 +1590,11 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 605.0
+        },
+        {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 695.0
         }
       ],
       "min_rate": 517.0,
@@ -1609,31 +1614,31 @@
         {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 386.0
+          "rate": 385.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 394.0
+          "rate": 393.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 423.0
+          "rate": 422.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 423.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 440.0
+          "rate": 422.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
+          "rate": 465.0
+        },
+        {
+          "code": "HotelsCom2",
+          "name": "Hotels.com",
           "rate": 465.0
         },
         {
@@ -1642,10 +1647,10 @@
           "rate": 468.0
         }
       ],
-      "min_rate": 386.0,
+      "min_rate": 385.0,
       "min_site": "Prestigia.com",
-      "total": 3474,
-      "total_pln": 15420,
+      "total": 3465,
+      "total_pln": 15380,
       "error": null
     },
     {
@@ -1656,11 +1661,6 @@
       "chk_out": "2027-02-01",
       "nights": 9,
       "rates": [
-        {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 355.0
-        },
         {
           "code": "Prestigia",
           "name": "Prestigia.com",
@@ -1689,13 +1689,13 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 725.0
+          "rate": 811.0
         }
       ],
-      "min_rate": 355.0,
-      "min_site": "Priceline",
-      "total": 3195,
-      "total_pln": 14182,
+      "min_rate": 357.0,
+      "min_site": "Prestigia.com",
+      "total": 3213,
+      "total_pln": 14262,
       "error": null
     },
     {
@@ -1715,11 +1715,6 @@
           "code": "Prestigia",
           "name": "Prestigia.com",
           "rate": 557.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 563.0
         },
         {
           "code": "Accor",
@@ -1750,6 +1745,11 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 643.0
+        },
+        {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 739.0
         }
       ],
       "min_rate": 549.0,
@@ -1767,14 +1767,14 @@
       "nights": 6,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 390.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 404.0
+          "rate": 386.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 410.0
         },
         {
           "code": "BookingCom",
@@ -1785,6 +1785,11 @@
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 419.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 436.0
         },
         {
           "code": "Expedia",
@@ -1802,10 +1807,10 @@
           "rate": 465.0
         }
       ],
-      "min_rate": 390.0,
-      "min_site": "StayForLong",
-      "total": 2340,
-      "total_pln": 10387,
+      "min_rate": 386.0,
+      "min_site": "Prestigia.com",
+      "total": 2316,
+      "total_pln": 10280,
       "error": null
     },
     {
@@ -1816,6 +1821,11 @@
       "chk_out": "2027-01-30",
       "nights": 6,
       "rates": [
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 361.0
+        },
         {
           "code": "Prestigia",
           "name": "Prestigia.com",
@@ -1844,13 +1854,13 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 814.0
+          "rate": 818.0
         }
       ],
-      "min_rate": 364.0,
-      "min_site": "Prestigia.com",
-      "total": 2184,
-      "total_pln": 9694,
+      "min_rate": 361.0,
+      "min_site": "Priceline",
+      "total": 2166,
+      "total_pln": 9614,
       "error": null
     },
     {
@@ -1900,11 +1910,6 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 605.0
-        },
-        {
-          "code": "ZenHotels",
-          "name": "ZenHotels.com",
-          "rate": 695.0
         }
       ],
       "min_rate": 517.0,
@@ -1922,29 +1927,34 @@
       "nights": 7,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 382.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 407.0
+          "rate": 390.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 413.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 423.0
+          "rate": 422.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 423.0
+          "rate": 422.0
+        },
+        {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 426.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 440.0
+          "rate": 439.0
         },
         {
           "code": "Expedia",
@@ -1962,10 +1972,10 @@
           "rate": 468.0
         }
       ],
-      "min_rate": 382.0,
-      "min_site": "StayForLong",
-      "total": 2674,
-      "total_pln": 11869,
+      "min_rate": 390.0,
+      "min_site": "Prestigia.com",
+      "total": 2730,
+      "total_pln": 12118,
       "error": null
     },
     {
@@ -1989,7 +1999,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 407.0
+          "rate": 375.0
         },
         {
           "code": "Expedia",
@@ -2007,9 +2017,14 @@
           "rate": 440.0
         },
         {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 523.0
+        },
+        {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 722.0
+          "rate": 817.0
         }
       ],
       "min_rate": 364.0,
@@ -2087,34 +2102,29 @@
       "nights": 8,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 400.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 404.0
+          "rate": 386.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 398.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 420.0
+          "rate": 419.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 420.0
+          "rate": 419.0
         },
         {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 437.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 460.0
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 423.0
         },
         {
           "code": "Expedia",
@@ -2125,12 +2135,17 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 462.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 465.0
         }
       ],
-      "min_rate": 400.0,
-      "min_site": "StayForLong",
-      "total": 3200,
-      "total_pln": 14204,
+      "min_rate": 386.0,
+      "min_site": "Prestigia.com",
+      "total": 3088,
+      "total_pln": 13707,
       "error": null
     },
     {
@@ -2147,14 +2162,9 @@
           "rate": 356.0
         },
         {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 361.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 370.0
+          "rate": 399.0
         },
         {
           "code": "Expedia",
@@ -2192,14 +2202,14 @@
       "nights": 5,
       "rates": [
         {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 497.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
           "rate": 549.0
+        },
+        {
+          "code": "Prestigia",
+          "name": "Prestigia.com",
+          "rate": 557.0
         },
         {
           "code": "Accor",
@@ -2237,10 +2247,10 @@
           "rate": 739.0
         }
       ],
-      "min_rate": 497.0,
-      "min_site": "Trip.com",
-      "total": 2485,
-      "total_pln": 11030,
+      "min_rate": 549.0,
+      "min_site": "StayForLong",
+      "total": 2745,
+      "total_pln": 12185,
       "error": null
     },
     {
@@ -2254,12 +2264,12 @@
         {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 375.0
+          "rate": 382.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 395.0
+          "rate": 406.0
         },
         {
           "code": "BookingCom",
@@ -2272,9 +2282,9 @@
           "rate": 414.0
         },
         {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 431.0
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 417.0
         },
         {
           "code": "Expedia",
@@ -2292,10 +2302,10 @@
           "rate": 459.0
         }
       ],
-      "min_rate": 375.0,
+      "min_rate": 382.0,
       "min_site": "Prestigia.com",
-      "total": 1875,
-      "total_pln": 8323,
+      "total": 1910,
+      "total_pln": 8478,
       "error": null
     },
     {
@@ -2314,7 +2324,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 400.0
+          "rate": 369.0
         },
         {
           "code": "Expedia",
@@ -2334,12 +2344,12 @@
         {
           "code": "Klook",
           "name": "KLOOK",
-          "rate": 463.0
+          "rate": 462.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 807.0
+          "rate": 803.0
         }
       ],
       "min_rate": 353.0,
@@ -2356,6 +2366,11 @@
       "chk_out": "2027-01-31",
       "nights": 6,
       "rates": [
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 543.0
+        },
         {
           "code": "StayForLong",
           "name": "StayForLong",
@@ -2397,10 +2412,10 @@
           "rate": 643.0
         }
       ],
-      "min_rate": 551.0,
-      "min_site": "StayForLong",
-      "total": 3306,
-      "total_pln": 14675,
+      "min_rate": 543.0,
+      "min_site": "Trip.com",
+      "total": 3258,
+      "total_pln": 14462,
       "error": null
     },
     {
@@ -2419,32 +2434,42 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 382.0
+          "rate": 389.0
+        },
+        {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 416.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 419.0
+          "rate": 418.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 419.0
+          "rate": 418.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 435.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 461.0
+          "rate": 460.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 461.0
+          "rate": 460.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 464.0
+          "rate": 463.0
         }
       ],
       "min_rate": 381.0,
@@ -2465,6 +2490,11 @@
           "code": "Prestigia",
           "name": "Prestigia.com",
           "rate": 355.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 396.0
         },
         {
           "code": "StayForLong",
@@ -2489,7 +2519,7 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 477.0
+          "rate": 813.0
         }
       ],
       "min_rate": 355.0,
@@ -2506,6 +2536,11 @@
       "chk_out": "2027-02-01",
       "nights": 7,
       "rates": [
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 511.0
+        },
         {
           "code": "StayForLong",
           "name": "StayForLong",
@@ -2545,17 +2580,12 @@
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 605.0
-        },
-        {
-          "code": "ZenHotels",
-          "name": "ZenHotels.com",
-          "rate": 695.0
         }
       ],
-      "min_rate": 517.0,
-      "min_site": "StayForLong",
-      "total": 3619,
-      "total_pln": 16064,
+      "min_rate": 511.0,
+      "min_site": "Trip.com",
+      "total": 3577,
+      "total_pln": 15878,
       "error": null
     },
     {
@@ -2569,12 +2599,12 @@
         {
           "code": "Prestigia",
           "name": "Prestigia.com",
-          "rate": 379.0
+          "rate": 383.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 382.0
+          "rate": 387.0
         },
         {
           "code": "BookingCom",
@@ -2587,9 +2617,14 @@
           "rate": 416.0
         },
         {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 419.0
+        },
+        {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 433.0
+          "rate": 432.0
         },
         {
           "code": "Expedia",
@@ -2600,12 +2635,17 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 458.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 461.0
         }
       ],
-      "min_rate": 379.0,
+      "min_rate": 383.0,
       "min_site": "Prestigia.com",
-      "total": 2653,
-      "total_pln": 11776,
+      "total": 2681,
+      "total_pln": 11900,
       "error": null
     },
     {
@@ -2619,22 +2659,22 @@
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 360.0
-        },
-        {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 379.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 396.0
+          "rate": 391.0
         },
         {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 412.0
+        },
+        {
+          "code": "Prestigia",
+          "name": "Prestigia.com",
+          "rate": 413.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 423.0
         },
         {
           "code": "Expedia",
@@ -2647,15 +2687,20 @@
           "rate": 431.0
         },
         {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 523.0
+        },
+        {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 800.0
         }
       ],
-      "min_rate": 360.0,
+      "min_rate": 391.0,
       "min_site": "Priceline",
-      "total": 2520,
-      "total_pln": 11186,
+      "total": 2737,
+      "total_pln": 12149,
       "error": null
     },
     {
@@ -2864,7 +2909,7 @@
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 498.0
+          "rate": 804.0
         }
       ],
       "min_rate": 422.0,
@@ -2892,11 +2937,6 @@
           "rate": 407.0
         },
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 413.0
-        },
-        {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 449.0
@@ -2920,6 +2960,11 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 453.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 474.0
         }
       ],
       "min_rate": 372.0,
@@ -2964,7 +3009,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 836.0
+          "rate": 779.0
         },
         {
           "code": "CtripTA",
@@ -2974,7 +3019,7 @@
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 920.0
+          "rate": 912.0
         },
         {
           "code": "HotelsCom2",
@@ -3004,7 +3049,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 426.0
+          "rate": 477.0
         },
         {
           "code": "Expedia",
@@ -3024,11 +3069,6 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 497.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
           "rate": 497.0
         }
       ],
@@ -3057,6 +3097,11 @@
           "rate": 407.0
         },
         {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 413.0
+        },
+        {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 449.0
@@ -3080,11 +3125,6 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 453.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 475.0
         }
       ],
       "min_rate": 372.0,
@@ -3100,27 +3140,11 @@
       "chk_in": "2027-01-23",
       "chk_out": "2027-02-01",
       "nights": 9,
-      "rates": [
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 839.0
-        },
-        {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 866.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 933.0
-        }
-      ],
-      "min_rate": 839.0,
-      "min_site": "Trip.com",
-      "total": 7551,
-      "total_pln": 33517,
+      "rates": [],
+      "min_rate": null,
+      "min_site": null,
+      "total": null,
+      "total_pln": null,
       "error": null
     },
     {
@@ -3149,6 +3173,11 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
+          "rate": 533.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
           "rate": 533.0
         },
         {
@@ -3214,7 +3243,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 465.0
+          "rate": 500.0
         }
       ],
       "min_rate": 372.0,
@@ -3252,9 +3281,14 @@
           "rate": 633.0
         },
         {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 650.0
+        },
+        {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 659.0
+          "rate": 853.0
         },
         {
           "code": "CtripTA",
@@ -3264,7 +3298,7 @@
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 930.0
+          "rate": 922.0
         },
         {
           "code": "HotelsCom2",
@@ -3412,6 +3446,11 @@
           "rate": 629.0
         },
         {
+          "code": "ZenHotels",
+          "name": "ZenHotels.com",
+          "rate": 639.0
+        },
+        {
           "code": "StayForLong",
           "name": "StayForLong",
           "rate": 650.0
@@ -3424,7 +3463,7 @@
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 916.0
+          "rate": 908.0
         },
         {
           "code": "HotelsCom2",
@@ -3454,7 +3493,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 448.0
+          "rate": 504.0
         },
         {
           "code": "Expedia",
@@ -3507,6 +3546,11 @@
           "rate": 407.0
         },
         {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 413.0
+        },
+        {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 449.0
@@ -3530,11 +3574,6 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 453.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 463.0
         }
       ],
       "min_rate": 372.0,
@@ -3555,26 +3594,6 @@
           "code": "Priceline",
           "name": "Priceline",
           "rate": 545.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 823.0
-        },
-        {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 860.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 940.0
-        },
-        {
-          "code": "ZenHotels",
-          "name": "ZenHotels.com",
-          "rate": 1067.0
         }
       ],
       "min_rate": 545.0,
@@ -3620,11 +3639,6 @@
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 526.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 526.0
         }
       ],
       "min_rate": 453.0,
@@ -3644,17 +3658,17 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 391.0
+          "rate": 399.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 426.0
+          "rate": 434.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 432.0
+          "rate": 440.0
         },
         {
           "code": "CtripTA",
@@ -3669,23 +3683,23 @@
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 471.0
+          "rate": 481.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 474.0
+          "rate": 484.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 474.0
+          "rate": 484.0
         }
       ],
-      "min_rate": 391.0,
+      "min_rate": 399.0,
       "min_site": "Agoda.com",
-      "total": 1955,
-      "total_pln": 8678,
+      "total": 1995,
+      "total_pln": 8855,
       "error": null
     },
     {
@@ -3712,29 +3726,29 @@
           "rate": 321.0
         },
         {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 325.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 359.0
+          "rate": 353.0
         },
         {
-          "code": "ZenHotels",
-          "name": "ZenHotels.com",
-          "rate": 365.0
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 358.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 389.0
+          "rate": 396.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 496.0
+          "rate": 491.0
+        },
+        {
+          "code": "Klook",
+          "name": "KLOOK",
+          "rate": 491.0
         },
         {
           "code": "HotelsCom2",
@@ -3774,6 +3788,11 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
+          "rate": 521.0
+        },
+        {
+          "code": "Priceline",
+          "name": "Priceline",
           "rate": 521.0
         },
         {
@@ -3839,7 +3858,7 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 462.0
+          "rate": 475.0
         }
       ],
       "min_rate": 372.0,
@@ -3884,7 +3903,7 @@
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 395.0
+          "rate": 402.0
         },
         {
           "code": "Expedia",
@@ -3972,16 +3991,6 @@
           "rate": 407.0
         },
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 413.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 449.0
-        },
-        {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 450.0
@@ -4000,6 +4009,16 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 453.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 474.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 1057.0
         }
       ],
       "min_rate": 372.0,
@@ -4039,12 +4058,12 @@
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 363.0
+          "rate": 391.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 399.0
+          "rate": 404.0
         },
         {
           "code": "Expedia",
@@ -4072,14 +4091,14 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Prestigia",
-          "name": "Prestigia.com",
-          "rate": 743.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 755.0
+        },
+        {
+          "code": "Prestigia",
+          "name": "Prestigia.com",
+          "rate": 786.0
         },
         {
           "code": "Priceline",
@@ -4102,6 +4121,11 @@
           "rate": 883.0
         },
         {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 886.0
+        },
+        {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 888.0
@@ -4112,10 +4136,10 @@
           "rate": 899.0
         }
       ],
-      "min_rate": 743.0,
-      "min_site": "Prestigia.com",
-      "total": 5201,
-      "total_pln": 23086,
+      "min_rate": 755.0,
+      "min_site": "Agoda.com",
+      "total": 5285,
+      "total_pln": 23459,
       "error": null
     },
     {
@@ -4127,14 +4151,34 @@
       "nights": 7,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 498.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 530.0
+          "rate": 490.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 505.0
+        },
+        {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 510.0
+        },
+        {
+          "code": "Expedia",
+          "name": "Expedia.com",
+          "rate": 511.0
+        },
+        {
+          "code": "HotelsCom2",
+          "name": "Hotels.com",
+          "rate": 511.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 540.0
         },
         {
           "code": "BookingCom",
@@ -4145,27 +4189,12 @@
           "code": "Priceline",
           "name": "Priceline",
           "rate": 543.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 546.0
-        },
-        {
-          "code": "Expedia",
-          "name": "Expedia.com",
-          "rate": 547.0
-        },
-        {
-          "code": "HotelsCom2",
-          "name": "Hotels.com",
-          "rate": 547.0
         }
       ],
-      "min_rate": 498.0,
-      "min_site": "StayForLong",
-      "total": 3486,
-      "total_pln": 15474,
+      "min_rate": 490.0,
+      "min_site": "Agoda.com",
+      "total": 3430,
+      "total_pln": 15225,
       "error": null
     },
     {
@@ -4182,44 +4211,44 @@
           "rate": 194.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 198.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 213.0
+          "rate": 217.0
+        },
+        {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 219.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 219.0
+          "rate": 244.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 234.0
+          "rate": 260.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 234.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 235.0
+          "rate": 260.0
         },
         {
           "code": "IHG",
           "name": "HotelIndigo.com",
-          "rate": 235.0
+          "rate": 261.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 236.0
+          "rate": 262.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 262.0
         }
       ],
       "min_rate": 194.0,
@@ -4297,11 +4326,6 @@
       "nights": 8,
       "rates": [
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 498.0
-        },
-        {
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 530.0
@@ -4335,12 +4359,17 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 547.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 578.0
         }
       ],
-      "min_rate": 498.0,
-      "min_site": "StayForLong",
-      "total": 3984,
-      "total_pln": 17684,
+      "min_rate": 530.0,
+      "min_site": "Agoda.com",
+      "total": 4240,
+      "total_pln": 18821,
       "error": null
     },
     {
@@ -4357,44 +4386,44 @@
           "rate": 194.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 197.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
           "rate": 217.0
         },
         {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 219.0
+        },
+        {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 218.0
+          "rate": 243.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 233.0
+          "rate": 259.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 233.0
+          "rate": 259.0
         },
         {
           "code": "IHG",
           "name": "HotelIndigo.com",
-          "rate": 234.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 235.0
+          "rate": 260.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 235.0
+          "rate": 261.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 262.0
         }
       ],
       "min_rate": 194.0,
@@ -4534,7 +4563,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 196.0
+          "rate": 217.0
         },
         {
           "code": "StayForLong",
@@ -4544,32 +4573,32 @@
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 217.0
+          "rate": 242.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 232.0
+          "rate": 258.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 232.0
+          "rate": 258.0
         },
         {
           "code": "IHG",
           "name": "HotelIndigo.com",
-          "rate": 233.0
+          "rate": 259.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 234.0
+          "rate": 260.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 234.0
+          "rate": 260.0
         }
       ],
       "min_rate": 194.0,
@@ -4709,7 +4738,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 196.0
+          "rate": 217.0
         },
         {
           "code": "StayForLong",
@@ -4719,27 +4748,27 @@
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 217.0
+          "rate": 241.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 232.0
+          "rate": 258.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 232.0
+          "rate": 258.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 233.0
+          "rate": 259.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 234.0
+          "rate": 260.0
         }
       ],
       "min_rate": 194.0,
@@ -4822,16 +4851,6 @@
           "rate": 490.0
         },
         {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 498.0
-        },
-        {
-          "code": "Marriott1",
-          "name": "JW Marriott",
-          "rate": 510.0
-        },
-        {
           "code": "CtripTA",
           "name": "Trip.com",
           "rate": 541.0
@@ -4847,6 +4866,11 @@
           "rate": 543.0
         },
         {
+          "code": "Marriott1",
+          "name": "JW Marriott",
+          "rate": 546.0
+        },
+        {
           "code": "Expedia",
           "name": "Expedia.com",
           "rate": 547.0
@@ -4855,6 +4879,11 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 547.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 578.0
         }
       ],
       "min_rate": 490.0,
@@ -4879,37 +4908,32 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 196.0
+          "rate": 217.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 210.0
+          "rate": 217.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 217.0
+          "rate": 241.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 231.0
+          "rate": 257.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 231.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 233.0
+          "rate": 257.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 234.0
+          "rate": 259.0
         }
       ],
       "min_rate": 194.0,
@@ -4962,6 +4986,11 @@
           "rate": 863.0
         },
         {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 866.0
+        },
+        {
           "code": "BookingCom",
           "name": "Booking.com",
           "rate": 868.0
@@ -4981,11 +5010,6 @@
       "chk_out": "2027-02-01",
       "nights": 8,
       "rates": [
-        {
-          "code": "Ticati",
-          "name": "TiCATi.com",
-          "rate": 446.0
-        },
         {
           "code": "StayForLong",
           "name": "StayForLong",
@@ -5027,10 +5051,10 @@
           "rate": 549.0
         }
       ],
-      "min_rate": 446.0,
-      "min_site": "TiCATi.com",
-      "total": 3568,
-      "total_pln": 15838,
+      "min_rate": 500.0,
+      "min_site": "StayForLong",
+      "total": 4000,
+      "total_pln": 17755,
       "error": null
     },
     {
@@ -5049,11 +5073,6 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 195.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
           "rate": 216.0
         },
         {
@@ -5062,29 +5081,34 @@
           "rate": 217.0
         },
         {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 240.0
+        },
+        {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 231.0
+          "rate": 256.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 231.0
+          "rate": 256.0
         },
         {
           "code": "IHG",
           "name": "HotelIndigo.com",
-          "rate": 231.0
-        },
-        {
-          "code": "CtripTA",
-          "name": "Trip.com",
-          "rate": 232.0
+          "rate": 257.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 233.0
+          "rate": 258.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 258.0
         }
       ],
       "min_rate": 194.0,
@@ -5109,37 +5133,42 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 659.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 666.0
+          "rate": 770.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 716.0
+          "rate": 837.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 768.0
+          "rate": 898.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 768.0
+          "rate": 898.0
         },
         {
           "code": "IHG",
           "name": "InterContinental",
-          "rate": 770.0
+          "rate": 900.0
+        },
+        {
+          "code": "CtripTA",
+          "name": "Trip.com",
+          "rate": 903.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 774.0
+          "rate": 906.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 917.0
         }
       ],
       "min_rate": 644.0,
@@ -5177,13 +5206,13 @@
           "rate": 510.0
         },
         {
-          "code": "Expedia",
-          "name": "Expedia.com",
+          "code": "HotelsCom2",
+          "name": "Hotels.com",
           "rate": 511.0
         },
         {
-          "code": "HotelsCom2",
-          "name": "Hotels.com",
+          "code": "Expedia",
+          "name": "Expedia.com",
           "rate": 511.0
         },
         {
@@ -5217,44 +5246,44 @@
           "rate": 194.0
         },
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 203.0
-        },
-        {
           "code": "StayForLong",
           "name": "StayForLong",
           "rate": 217.0
         },
         {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 225.0
+        },
+        {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 226.0
+          "rate": 251.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 241.0
+          "rate": 268.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 241.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 243.0
+          "rate": 268.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 243.0
+          "rate": 270.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 271.0
         },
         {
           "code": "Klook",
           "name": "KLOOK",
-          "rate": 260.0
+          "rate": 289.0
         }
       ],
       "min_rate": 194.0,
@@ -5272,55 +5301,55 @@
       "nights": 6,
       "rates": [
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 646.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
           "rate": 663.0
         },
         {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 754.0
+        },
+        {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 701.0
+          "rate": 820.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 752.0
+          "rate": 879.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 752.0
+          "rate": 879.0
         },
         {
           "code": "IHG",
           "name": "InterContinental",
-          "rate": 754.0
+          "rate": 881.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 757.0
+          "rate": 885.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 758.0
+          "rate": 887.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 765.0
+          "rate": 898.0
         }
       ],
-      "min_rate": 646.0,
-      "min_site": "Agoda.com",
-      "total": 3876,
-      "total_pln": 17205,
+      "min_rate": 663.0,
+      "min_site": "Prestigia.com",
+      "total": 3978,
+      "total_pln": 17658,
       "error": null
     },
     {
@@ -5335,11 +5364,6 @@
           "code": "Agoda",
           "name": "Agoda.com",
           "rate": 490.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 498.0
         },
         {
           "code": "Marriott1",
@@ -5370,6 +5394,11 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 547.0
+        },
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 580.0
         }
       ],
       "min_rate": 490.0,
@@ -5394,37 +5423,37 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 195.0
+          "rate": 217.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 210.0
+          "rate": 217.0
         },
         {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 216.0
+          "rate": 241.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 231.0
+          "rate": 257.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 231.0
+          "rate": 257.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 233.0
+          "rate": 259.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 233.0
+          "rate": 259.0
         }
       ],
       "min_rate": 194.0,
@@ -5442,55 +5471,55 @@
       "nights": 7,
       "rates": [
         {
-          "code": "Agoda",
-          "name": "Agoda.com",
-          "rate": 636.0
-        },
-        {
           "code": "Prestigia",
           "name": "Prestigia.com",
           "rate": 646.0
         },
         {
+          "code": "Agoda",
+          "name": "Agoda.com",
+          "rate": 743.0
+        },
+        {
           "code": "Priceline",
           "name": "Priceline",
-          "rate": 690.0
+          "rate": 807.0
         },
         {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 740.0
+          "rate": 866.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 740.0
+          "rate": 866.0
         },
         {
           "code": "IHG",
           "name": "InterContinental",
-          "rate": 742.0
+          "rate": 868.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 745.0
+          "rate": 871.0
         },
         {
           "code": "BookingCom",
           "name": "Booking.com",
-          "rate": 747.0
+          "rate": 873.0
         },
         {
           "code": "StayForLong",
           "name": "StayForLong",
-          "rate": 754.0
+          "rate": 885.0
         }
       ],
-      "min_rate": 636.0,
-      "min_site": "Agoda.com",
-      "total": 4452,
-      "total_pln": 19762,
+      "min_rate": 646.0,
+      "min_site": "Prestigia.com",
+      "total": 4522,
+      "total_pln": 20072,
       "error": null
     },
     {
@@ -5501,6 +5530,11 @@
       "chk_out": "2027-02-01",
       "nights": 7,
       "rates": [
+        {
+          "code": "StayForLong",
+          "name": "StayForLong",
+          "rate": 500.0
+        },
         {
           "code": "Agoda",
           "name": "Agoda.com",
@@ -5535,17 +5569,12 @@
           "code": "HotelsCom2",
           "name": "Hotels.com",
           "rate": 549.0
-        },
-        {
-          "code": "StayForLong",
-          "name": "StayForLong",
-          "rate": 615.0
         }
       ],
-      "min_rate": 532.0,
-      "min_site": "Agoda.com",
-      "total": 3724,
-      "total_pln": 16530,
+      "min_rate": 500.0,
+      "min_site": "StayForLong",
+      "total": 3500,
+      "total_pln": 15536,
       "error": null
     },
     {
@@ -5564,12 +5593,7 @@
         {
           "code": "Agoda",
           "name": "Agoda.com",
-          "rate": 194.0
-        },
-        {
-          "code": "Priceline",
-          "name": "Priceline",
-          "rate": 215.0
+          "rate": 216.0
         },
         {
           "code": "StayForLong",
@@ -5577,29 +5601,34 @@
           "rate": 217.0
         },
         {
+          "code": "Priceline",
+          "name": "Priceline",
+          "rate": 240.0
+        },
+        {
           "code": "Expedia",
           "name": "Expedia.com",
-          "rate": 230.0
+          "rate": 256.0
         },
         {
           "code": "HotelsCom2",
           "name": "Hotels.com",
-          "rate": 230.0
+          "rate": 256.0
         },
         {
           "code": "IHG",
           "name": "HotelIndigo.com",
-          "rate": 231.0
-        },
-        {
-          "code": "BookingCom",
-          "name": "Booking.com",
-          "rate": 232.0
+          "rate": 256.0
         },
         {
           "code": "CtripTA",
           "name": "Trip.com",
-          "rate": 232.0
+          "rate": 257.0
+        },
+        {
+          "code": "BookingCom",
+          "name": "Booking.com",
+          "rate": 258.0
         }
       ],
       "min_rate": 194.0,
