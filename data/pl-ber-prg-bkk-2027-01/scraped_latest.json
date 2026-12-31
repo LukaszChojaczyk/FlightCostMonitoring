@@ -1,6 +1,6 @@
 {
   "source": "google-flights-scrape",
-  "fetched_at": "2026-12-30T18:11:56+00:00",
+  "fetched_at": "2026-12-31T18:20:04+00:00",
   "airlines_filter": [
     "ONEWORLD",
     "EK",
@@ -72,7 +72,7 @@
       "return_date": "2027-02-03",
       "errors": [
         "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
+        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
         "BER: IndexError: list index out of range",
         "PRG: IndexError: list index out of range"
       ],
@@ -85,7 +85,7 @@
       "errors": [
         "WAW: IndexError: list index out of range",
         "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
+        "BER: AttributeError: 'NoneType' object has no attribute 'text'",
         "PRG: IndexError: list index out of range"
       ],
       "excluded_options": 0,
@@ -98,7 +98,7 @@
         "WAW: IndexError: list index out of range",
         "WRO: IndexError: list index out of range",
         "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
+        "PRG: AttributeError: 'NoneType' object has no attribute 'text'"
       ],
       "excluded_options": 0,
       "options": []
@@ -117,78 +117,6 @@
     },
     {
       "outbound_date": "2027-01-19",
-      "return_date": "2027-02-04",
-      "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-19",
-      "return_date": "2027-02-05",
-      "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-20",
-      "return_date": "2027-02-03",
-      "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-20",
-      "return_date": "2027-02-04",
-      "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-20",
-      "return_date": "2027-02-05",
-      "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-21",
-      "return_date": "2027-02-03",
-      "errors": [
-        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-21",
       "return_date": "2027-02-04",
       "errors": [
         "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
@@ -200,12 +128,83 @@
       "options": []
     },
     {
-      "outbound_date": "2027-01-21",
+      "outbound_date": "2027-01-19",
       "return_date": "2027-02-05",
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
+        "BER: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-20",
+      "return_date": "2027-02-03",
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-20",
+      "return_date": "2027-02-04",
+      "errors": [
+        "WAW: IndexError: list index out of range",
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-20",
+      "return_date": "2027-02-05",
+      "errors": [
+        "WAW: IndexError: list index out of range",
+        "WRO: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-21",
+      "return_date": "2027-02-03",
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
+        "BER: IndexError: list index out of range",
+        "PRG: AttributeError: 'NoneType' object has no attribute 'text'"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-21",
+      "return_date": "2027-02-04",
       "errors": [
         "WAW: IndexError: list index out of range",
         "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
         "BER: AttributeError: 'NoneType' object has no attribute 'text'",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-21",
+      "return_date": "2027-02-05",
+      "errors": [
+        "WAW: IndexError: list index out of range",
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
         "PRG: IndexError: list index out of range"
       ],
       "excluded_options": 0,
