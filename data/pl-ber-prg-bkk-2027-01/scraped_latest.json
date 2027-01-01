@@ -1,6 +1,6 @@
 {
   "source": "google-flights-scrape",
-  "fetched_at": "2026-12-31T18:20:04+00:00",
+  "fetched_at": "2027-01-01T18:39:44+00:00",
   "airlines_filter": [
     "ONEWORLD",
     "EK",
@@ -35,22 +35,284 @@
       "outbound_date": "2027-01-17",
       "return_date": "2027-02-03",
       "errors": [
-        "WAW: IndexError: list index out of range",
         "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
+        "BER: AttributeError: 'NoneType' object has no attribute 'text'"
       ],
-      "excluded_options": 0,
-      "options": []
+      "excluded_options": 5,
+      "options": [
+        {
+          "price": 12972,
+          "price_per_person": 4324,
+          "origin": "PRG",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 14:45",
+          "arrival_time": "2027-01-18 18:40",
+          "flying_minutes": 725,
+          "stops": 1,
+          "via": [
+            "DXB"
+          ],
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DXB",
+              "departure_time": "2027-01-17 14:45",
+              "arrival_time": "2027-01-17 23:40",
+              "duration_minutes": 355,
+              "airplane": "Airbus A380"
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-18 09:30",
+              "arrival_time": "2027-01-18 18:40",
+              "duration_minutes": 370,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 15930,
+          "price_per_person": 5310,
+          "origin": "WAW",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 13:40",
+          "arrival_time": "2027-01-18 18:40",
+          "flying_minutes": 710,
+          "stops": 1,
+          "via": [
+            "DXB"
+          ],
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DXB",
+              "departure_time": "2027-01-17 13:40",
+              "arrival_time": "2027-01-17 22:20",
+              "duration_minutes": 340,
+              "airplane": "Boeing 777"
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-18 09:30",
+              "arrival_time": "2027-01-18 18:40",
+              "duration_minutes": 370,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 18491,
+          "price_per_person": 6164,
+          "origin": "PRG",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 14:25",
+          "arrival_time": "2027-01-18 18:50",
+          "flying_minutes": 730,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DOH",
+              "departure_time": "2027-01-17 14:25",
+              "arrival_time": "2027-01-17 22:20",
+              "duration_minutes": 355,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 08:35",
+              "arrival_time": "2027-01-18 18:50",
+              "duration_minutes": 375,
+              "airplane": "Airbus A350"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 19765,
+          "price_per_person": 6588,
+          "origin": "PRG",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 14:25",
+          "arrival_time": "2027-01-18 12:15",
+          "flying_minutes": 745,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DOH",
+              "departure_time": "2027-01-17 14:25",
+              "arrival_time": "2027-01-17 22:20",
+              "duration_minutes": 355,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 01:45",
+              "arrival_time": "2027-01-18 12:15",
+              "duration_minutes": 390,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 23534,
+          "price_per_person": 7845,
+          "origin": "WAW",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 14:40",
+          "arrival_time": "2027-01-18 19:40",
+          "flying_minutes": 720,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DOH",
+              "departure_time": "2027-01-17 14:40",
+              "arrival_time": "2027-01-17 22:25",
+              "duration_minutes": 345,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 09:25",
+              "arrival_time": "2027-01-18 19:40",
+              "duration_minutes": 375,
+              "airplane": "Boeing 777"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 24434,
+          "price_per_person": 8145,
+          "origin": "WAW",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 14:40",
+          "arrival_time": "2027-01-18 12:15",
+          "flying_minutes": 735,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "WAW",
+              "to": "DOH",
+              "departure_time": "2027-01-17 14:40",
+              "arrival_time": "2027-01-17 22:25",
+              "duration_minutes": 345,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 01:45",
+              "arrival_time": "2027-01-18 12:15",
+              "duration_minutes": 390,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        }
+      ]
     },
     {
       "outbound_date": "2027-01-17",
       "return_date": "2027-02-04",
       "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
+        "BER: IndexError: list index out of range"
       ],
       "excluded_options": 0,
       "options": []
@@ -60,19 +322,151 @@
       "return_date": "2027-02-05",
       "errors": [
         "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
+        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
+        "PRG: AttributeError: 'NoneType' object has no attribute 'text'"
       ],
-      "excluded_options": 0,
-      "options": []
+      "excluded_options": 1,
+      "options": [
+        {
+          "price": 15063,
+          "price_per_person": 5021,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 21:40",
+          "arrival_time": "2027-01-18 18:50",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-17 21:40",
+              "arrival_time": "2027-01-18 05:20",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 08:35",
+              "arrival_time": "2027-01-18 18:50",
+              "duration_minutes": 375,
+              "airplane": "Airbus A350"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 15488,
+          "price_per_person": 5163,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 08:50",
+          "arrival_time": "2027-01-18 06:05",
+          "flying_minutes": 730,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-17 08:50",
+              "arrival_time": "2027-01-17 16:30",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-17 19:35",
+              "arrival_time": "2027-01-18 06:05",
+              "duration_minutes": 390,
+              "airplane": "Boeing 787"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 16602,
+          "price_per_person": 5534,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-17 15:15",
+          "arrival_time": "2027-01-18 12:15",
+          "flying_minutes": 745,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-17 15:15",
+              "arrival_time": "2027-01-17 23:10",
+              "duration_minutes": 355,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 01:45",
+              "arrival_time": "2027-01-18 12:15",
+              "duration_minutes": 390,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        }
+      ]
     },
     {
       "outbound_date": "2027-01-18",
       "return_date": "2027-02-03",
       "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: IndexError: list index out of range",
         "BER: IndexError: list index out of range",
         "PRG: IndexError: list index out of range"
       ],
@@ -85,11 +479,187 @@
       "errors": [
         "WAW: IndexError: list index out of range",
         "WRO: IndexError: list index out of range",
-        "BER: AttributeError: 'NoneType' object has no attribute 'text'",
         "PRG: IndexError: list index out of range"
       ],
-      "excluded_options": 0,
-      "options": []
+      "excluded_options": 3,
+      "options": [
+        {
+          "price": 14387,
+          "price_per_person": 4796,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-18 15:15",
+          "arrival_time": "2027-01-19 19:40",
+          "flying_minutes": 730,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-18 15:15",
+              "arrival_time": "2027-01-18 23:10",
+              "duration_minutes": 355,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-19 09:25",
+              "arrival_time": "2027-01-19 19:40",
+              "duration_minutes": 375,
+              "airplane": "Boeing 777"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 14931,
+          "price_per_person": 4977,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-18 21:40",
+          "arrival_time": "2027-01-19 19:40",
+          "flying_minutes": 715,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-18 21:40",
+              "arrival_time": "2027-01-19 05:20",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-19 09:25",
+              "arrival_time": "2027-01-19 19:40",
+              "duration_minutes": 375,
+              "airplane": "Boeing 777"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 16562,
+          "price_per_person": 5521,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-18 15:15",
+          "arrival_time": "2027-01-19 13:30",
+          "flying_minutes": 755,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-18 15:15",
+              "arrival_time": "2027-01-18 23:10",
+              "duration_minutes": 355,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-19 02:50",
+              "arrival_time": "2027-01-19 13:30",
+              "duration_minutes": 400,
+              "airplane": "Airbus A380"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        },
+        {
+          "price": 17318,
+          "price_per_person": 5773,
+          "origin": "BER",
+          "destination": "BKK",
+          "departure_time": "2027-01-18 08:50",
+          "arrival_time": "2027-01-19 06:05",
+          "flying_minutes": 730,
+          "stops": 1,
+          "via": [
+            "DOH"
+          ],
+          "airlines": [
+            "Qatar Airways"
+          ],
+          "legs": [
+            {
+              "from": "BER",
+              "to": "DOH",
+              "departure_time": "2027-01-18 08:50",
+              "arrival_time": "2027-01-18 16:30",
+              "duration_minutes": 340,
+              "airplane": "Boeing 787"
+            },
+            {
+              "from": "DOH",
+              "to": "BKK",
+              "departure_time": "2027-01-18 19:35",
+              "arrival_time": "2027-01-19 06:05",
+              "duration_minutes": 390,
+              "airplane": "Boeing 787"
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Qatar Airways",
+              "status": "included",
+              "note": "Economy usually includes 1 checked bag (23-25 kg)."
+            }
+          ],
+          "baggage_flag": "included",
+          "long_trip": false,
+          "duration_label": null
+        }
+      ]
     },
     {
       "outbound_date": "2027-01-18",
@@ -108,77 +678,6 @@
       "return_date": "2027-02-03",
       "errors": [
         "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-19",
-      "return_date": "2027-02-04",
-      "errors": [
-        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-19",
-      "return_date": "2027-02-05",
-      "errors": [
-        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
-        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-20",
-      "return_date": "2027-02-03",
-      "errors": [
-        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-20",
-      "return_date": "2027-02-04",
-      "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "BER: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-20",
-      "return_date": "2027-02-05",
-      "errors": [
-        "WAW: IndexError: list index out of range",
-        "WRO: IndexError: list index out of range",
-        "PRG: IndexError: list index out of range"
-      ],
-      "excluded_options": 0,
-      "options": []
-    },
-    {
-      "outbound_date": "2027-01-21",
-      "return_date": "2027-02-03",
-      "errors": [
-        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
         "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
         "BER: IndexError: list index out of range",
         "PRG: AttributeError: 'NoneType' object has no attribute 'text'"
@@ -187,13 +686,85 @@
       "options": []
     },
     {
+      "outbound_date": "2027-01-19",
+      "return_date": "2027-02-04",
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
+        "PRG: AttributeError: 'NoneType' object has no attribute 'text'"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-19",
+      "return_date": "2027-02-05",
+      "errors": [
+        "WAW: IndexError: list index out of range",
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-20",
+      "return_date": "2027-02-03",
+      "errors": [
+        "WAW: IndexError: list index out of range",
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-20",
+      "return_date": "2027-02-04",
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-20",
+      "return_date": "2027-02-05",
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
+        "BER: IndexError: list index out of range",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
+      "outbound_date": "2027-01-21",
+      "return_date": "2027-02-03",
+      "errors": [
+        "WAW: AttributeError: 'NoneType' object has no attribute 'text'",
+        "WRO: IndexError: list index out of range",
+        "BER: AttributeError: 'NoneType' object has no attribute 'text'",
+        "PRG: IndexError: list index out of range"
+      ],
+      "excluded_options": 0,
+      "options": []
+    },
+    {
       "outbound_date": "2027-01-21",
       "return_date": "2027-02-04",
       "errors": [
         "WAW: IndexError: list index out of range",
-        "WRO: AttributeError: 'NoneType' object has no attribute 'text'",
-        "BER: AttributeError: 'NoneType' object has no attribute 'text'",
-        "PRG: IndexError: list index out of range"
+        "WRO: IndexError: list index out of range",
+        "BER: IndexError: list index out of range",
+        "PRG: AttributeError: 'NoneType' object has no attribute 'text'"
       ],
       "excluded_options": 0,
       "options": []
