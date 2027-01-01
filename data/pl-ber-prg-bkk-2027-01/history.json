@@ -2564,6 +2564,57 @@
       },
       "options_count": 4,
       "price_level": null
+    },
+    {
+      "fetched_at": "2027-01-01T14:48:26+00:00",
+      "return_date": "2027-02-03",
+      "min_price": 12105,
+      "min_price_airlines": [
+        "Emirates"
+      ],
+      "min_price_origin": "PRG",
+      "min_price_destination": "BKK",
+      "min_price_baggage_flag": "included",
+      "min_price_long_trip": true,
+      "min_price_by_origin": {
+        "PRG": 12105
+      },
+      "options_count": 2,
+      "price_level": null
+    },
+    {
+      "fetched_at": "2027-01-01T14:48:26+00:00",
+      "return_date": "2027-02-04",
+      "min_price": 12105,
+      "min_price_airlines": [
+        "Emirates"
+      ],
+      "min_price_origin": "PRG",
+      "min_price_destination": "BKK",
+      "min_price_baggage_flag": "included",
+      "min_price_long_trip": true,
+      "min_price_by_origin": {
+        "PRG": 12105
+      },
+      "options_count": 2,
+      "price_level": null
+    },
+    {
+      "fetched_at": "2027-01-01T14:48:26+00:00",
+      "return_date": "2027-02-05",
+      "min_price": 12146,
+      "min_price_airlines": [
+        "Etihad"
+      ],
+      "min_price_origin": "PRG",
+      "min_price_destination": "BKK",
+      "min_price_baggage_flag": "fare-dependent",
+      "min_price_long_trip": false,
+      "min_price_by_origin": {
+        "PRG": 12146
+      },
+      "options_count": 4,
+      "price_level": null
     }
   ]
 }
