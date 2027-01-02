@@ -67,7 +67,7 @@
     "checked_bags_needed": 3,
     "return_details_top_n": 3
   },
-  "fetched_at": "2027-01-01T14:48:26+00:00",
+  "fetched_at": "2027-01-02T13:24:56+00:00",
   "passengers_total": 3,
   "price_note": "Prices are round-trip totals for all passengers, as shown by Google Flights.",
   "only_carriers": [
@@ -103,7 +103,7 @@
         }
       ],
       "price_insights": null,
-      "excluded_options": 11,
+      "excluded_options": 8,
       "options": [
         {
           "price": 12105,
@@ -255,8 +255,8 @@
           "duration_label": "Longer trip: outbound 21h20 (over 16 h)"
         },
         {
-          "price": 14856,
-          "price_per_person": 4952,
+          "price": 14872,
+          "price_per_person": 4957,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -330,6 +330,85 @@
           "return_leg": null,
           "long_trip": false,
           "duration_label": null
+        },
+        {
+          "price": 15481,
+          "price_per_person": 5160,
+          "origin": "PRG",
+          "origin_name": "Letiště Václava Havla Praha",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 14:45",
+          "arrival_time": "2027-01-20 12:55",
+          "total_duration_minutes": 970,
+          "stops": 1,
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DXB",
+              "departure_time": "2027-01-19 14:45",
+              "arrival_time": "2027-01-19 23:40",
+              "airline": "Emirates",
+              "flight_number": "EK 140",
+              "duration_minutes": 355,
+              "airplane": "Airbus A380",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [
+                "Qantas"
+              ],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1125 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 03:50",
+              "arrival_time": "2027-01-20 12:55",
+              "airline": "Emirates",
+              "flight_number": "EK 376",
+              "duration_minutes": 365,
+              "airplane": "Airbus A380",
+              "overnight": true,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1157 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 250,
+              "overnight": false
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "extensions": [],
+          "google_best": false,
+          "return_leg": null,
+          "long_trip": true,
+          "duration_label": "Longer trip: outbound 16h10 (over 16 h)"
         }
       ]
     },
@@ -350,11 +429,11 @@
         }
       ],
       "price_insights": null,
-      "excluded_options": 11,
+      "excluded_options": 10,
       "options": [
         {
-          "price": 12105,
-          "price_per_person": 4035,
+          "price": 13180,
+          "price_per_person": 4393,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -430,8 +509,8 @@
           "duration_label": "Longer trip: outbound 21h20 (over 16 h)"
         },
         {
-          "price": 13195,
-          "price_per_person": 4398,
+          "price": 13211,
+          "price_per_person": 4404,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -505,6 +584,85 @@
           "return_leg": null,
           "long_trip": false,
           "duration_label": null
+        },
+        {
+          "price": 16556,
+          "price_per_person": 5519,
+          "origin": "PRG",
+          "origin_name": "Letiště Václava Havla Praha",
+          "destination": "BKK",
+          "departure_time": "2027-01-19 14:45",
+          "arrival_time": "2027-01-20 12:55",
+          "total_duration_minutes": 970,
+          "stops": 1,
+          "airlines": [
+            "Emirates"
+          ],
+          "legs": [
+            {
+              "from": "PRG",
+              "to": "DXB",
+              "departure_time": "2027-01-19 14:45",
+              "arrival_time": "2027-01-19 23:40",
+              "airline": "Emirates",
+              "flight_number": "EK 140",
+              "duration_minutes": 355,
+              "airplane": "Airbus A380",
+              "overnight": false,
+              "operated_by": null,
+              "also_sold_by": [
+                "Qantas"
+              ],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1125 kg"
+              ]
+            },
+            {
+              "from": "DXB",
+              "to": "BKK",
+              "departure_time": "2027-01-20 03:50",
+              "arrival_time": "2027-01-20 12:55",
+              "airline": "Emirates",
+              "flight_number": "EK 376",
+              "duration_minutes": 365,
+              "airplane": "Airbus A380",
+              "overnight": true,
+              "operated_by": null,
+              "also_sold_by": [],
+              "extensions": [
+                "Above average legroom (32 in)",
+                "Wi-Fi for a fee",
+                "In-seat power & USB outlets",
+                "On-demand video",
+                "Carbon emissions estimate: 1157 kg"
+              ]
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "DXB",
+              "name": "Dubai International Airport",
+              "duration_minutes": 250,
+              "overnight": false
+            }
+          ],
+          "baggage": [
+            {
+              "airline": "Emirates",
+              "status": "included",
+              "note": "Economy fares include checked baggage (20-30 kg by fare)."
+            }
+          ],
+          "baggage_flag": "included",
+          "extensions": [],
+          "google_best": false,
+          "return_leg": null,
+          "long_trip": true,
+          "duration_label": "Longer trip: outbound 16h10 (over 16 h)"
         }
       ]
     },
@@ -525,11 +683,11 @@
         }
       ],
       "price_insights": null,
-      "excluded_options": 10,
+      "excluded_options": 9,
       "options": [
         {
-          "price": 12146,
-          "price_per_person": 4049,
+          "price": 12162,
+          "price_per_person": 4054,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -605,8 +763,8 @@
           "duration_label": null
         },
         {
-          "price": 13181,
-          "price_per_person": 4394,
+          "price": 13180,
+          "price_per_person": 4393,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
           "destination": "BKK",
@@ -682,82 +840,7 @@
           "duration_label": "Longer trip: outbound 21h20 (over 16 h)"
         },
         {
-          "price": 14985,
-          "price_per_person": 4995,
-          "origin": "PRG",
-          "origin_name": "Letiště Václava Havla Praha",
-          "destination": "BKK",
-          "departure_time": "2027-01-19 14:25",
-          "arrival_time": "2027-01-20 19:40",
-          "total_duration_minutes": 1395,
-          "stops": 1,
-          "airlines": [
-            "Qatar Airways"
-          ],
-          "legs": [
-            {
-              "from": "PRG",
-              "to": "DOH",
-              "departure_time": "2027-01-19 14:25",
-              "arrival_time": "2027-01-19 22:20",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 292",
-              "duration_minutes": 355,
-              "airplane": "Boeing 787",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 945 kg"
-              ]
-            },
-            {
-              "from": "DOH",
-              "to": "BKK",
-              "departure_time": "2027-01-20 09:25",
-              "arrival_time": "2027-01-20 19:40",
-              "airline": "Qatar Airways",
-              "flight_number": "QR 826",
-              "duration_minutes": 375,
-              "airplane": "Boeing 777",
-              "overnight": false,
-              "operated_by": null,
-              "also_sold_by": [],
-              "extensions": [
-                "Average legroom (31 in)",
-                "In-seat power & USB outlets",
-                "On-demand video",
-                "Carbon emissions estimate: 1260 kg"
-              ]
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "DOH",
-              "name": "Hamad International Airport",
-              "duration_minutes": 665,
-              "overnight": false
-            }
-          ],
-          "baggage": [
-            {
-              "airline": "Qatar Airways",
-              "status": "included",
-              "note": "Economy usually includes 1 checked bag (23-25 kg)."
-            }
-          ],
-          "baggage_flag": "included",
-          "extensions": [],
-          "google_best": false,
-          "return_leg": null,
-          "long_trip": true,
-          "duration_label": "Longer trip: outbound 23h15 (over 16 h)"
-        },
-        {
-          "price": 16557,
+          "price": 16556,
           "price_per_person": 5519,
           "origin": "PRG",
           "origin_name": "Letiště Václava Havla Praha",
